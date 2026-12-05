@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img">
+  <rect width="640" height="400" fill="#F6F3EC"/>
+  <g stroke="#DCD6C9" stroke-width="1" opacity=".55">
+    <path d="M0 80h640M0 160h640M0 240h640M0 320h640"/>
+    <path d="M80 0v400M160 0v400M240 0v400M320 0v400M400 0v400M480 0v400M560 0v400"/>
+  </g>
+  
+  <text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.6" fill="#0E7C5A" font-weight="500">WI-FI DIRECT</text>
+  <text x="56" y="108" font-family="Georgia, serif" font-size="36" fill="#17171B">Chat without</text>
+  <text x="56" y="146" font-family="Georgia, serif" font-size="36" font-style="italic" fill="#17171B">the internet.</text>
+  <g stroke="#0E7C5A" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M78 214a44 44 0 0 1 62 0"/>
+    <path d="M94 232a22 22 0 0 1 30 0"/>
+    <circle cx="109" cy="250" r="4" fill="#0E7C5A" stroke="none"/>
+  </g>
+  <rect x="330" y="70" width="240" height="64" rx="20" fill="#0E7C5A"/>
+  <text x="352" y="108" font-family="ui-sans-serif, system-ui" font-size="16" fill="#fff">Hey, you online?</text>
+  <rect x="380" y="156" width="210" height="64" rx="20" fill="#FFFFFF" stroke="#DCD6C9"/>
+  <text x="402" y="194" font-family="ui-sans-serif, system-ui" font-size="16" fill="#17171B">No Wi-Fi needed.</text>
+  <rect x="330" y="252" width="256" height="64" rx="20" fill="#FFFFFF" stroke="#DCD6C9"/>
+  <text x="352" y="290" font-family="ui-sans-serif, system-ui" font-size="16" fill="#17171B">Nearby devices only.</text>
+  <text x="56" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#17171B" font-weight="500">ANDROID · JAVA · OFFLINE</text>
+
+</svg>

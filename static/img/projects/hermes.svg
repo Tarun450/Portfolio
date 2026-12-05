@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img">
+  <rect width="640" height="400" fill="#F6F3EC"/>
+  <g stroke="#DCD6C9" stroke-width="1" opacity=".55">
+    <path d="M0 80h640M0 160h640M0 240h640M0 320h640"/>
+    <path d="M80 0v400M160 0v400M240 0v400M320 0v400M400 0v400M480 0v400M560 0v400"/>
+  </g>
+  
+  <text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.6" fill="#0E7C5A" font-weight="500">AGENT SETUP</text>
+  <text x="56" y="108" font-family="Georgia, serif" font-size="36" fill="#17171B">Hermes</text>
+  <text x="56" y="146" font-family="Georgia, serif" font-size="36" font-style="italic" fill="#17171B">on a phone.</text>
+  <circle cx="440" cy="180" r="66" fill="none" stroke="#0E7C5A" stroke-width="2"/>
+  <circle cx="440" cy="180" r="44" fill="#D8EEE4"/>
+  <circle cx="440" cy="180" r="16" fill="#0E7C5A"/>
+  <g stroke="#0E7C5A" stroke-width="1.6" opacity=".7">
+    <path d="M440 114v22M440 224v22M374 180h22M484 180h22"/>
+    <path d="M393 133l16 16M471 211l16 16M487 133l-16 16M409 211l-16 16"/>
+  </g>
+  <g fill="#0E7C5A"><circle cx="440" cy="112" r="5"/><circle cx="440" cy="248" r="5"/><circle cx="372" cy="180" r="5"/><circle cx="508" cy="180" r="5"/></g>
+  <text x="56" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#17171B" font-weight="500">TERMUX · CLOUDFLARE WORKERS AI</text>
+
+</svg>

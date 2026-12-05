@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local environment files
+.env
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# NOTE: data/*.json is intentionally NOT ignored — the committed
+# activity.json / tracker.json / visitors.json are what the deployed
+# site renders. Committing a fresh activity.json is the "daily upload".

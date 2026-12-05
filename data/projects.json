@@ -1,0 +1,150 @@
+{
+  "featured": [
+    "scam-simulator",
+    "wifi-chat",
+    "metrolist",
+    "reddit-finder",
+    "n8n-android",
+    "olive-oak"
+  ],
+  "projects": [
+    {
+      "slug": "scam-simulator",
+      "title": "Real-Time Scam Simulator",
+      "status": "Awarded",
+      "year": "2025",
+      "summary": "An awareness tool that simulates digital arrest scams so people — especially elderly users — can recognise fraud techniques safely.",
+      "desc": "A simulated mobile operating-system interface with AI-powered calls and messages, built to walk users through a scam scenario without any real risk. A vulnerability score shows how a user responded and turns the experience into a teaching moment about social engineering.",
+      "stack": ["Web interface", "AI calls & messages", "Social engineering"],
+      "links": { "repo": null, "live": null },
+      "thumb": "projects/scam.svg",
+      "badge": "3rd place · Genz Pulse 2025",
+      "featured": true,
+      "highlight": "Team leader of a four-member team at the MVGR Genz Pulse Hackathon, conducted with HackerRank."
+    },
+    {
+      "slug": "wifi-chat",
+      "title": "WiFi Chat",
+      "status": "In progress",
+      "year": "2025",
+      "summary": "An Android messaging app that lets nearby devices talk over Wi-Fi Direct — no internet connection required.",
+      "desc": "Built around Android's Wi-Fi Direct APIs, the app discovers nearby peers and opens a local messaging channel between them. The initial working stage is complete: device discovery, connection setup, and message exchange.",
+      "stack": ["Android", "Java", "Wi-Fi Direct"],
+      "links": { "repo": "https://github.com/Tarun450/wifi-chat", "live": null },
+      "thumb": "projects/wifi.svg",
+      "badge": null,
+      "featured": true,
+      "highlight": "Offline-first messaging concept for places without reliable connectivity."
+    },
+    {
+      "slug": "metrolist",
+      "title": "Metrolist — UI Redesign",
+      "status": "In progress",
+      "year": "2026",
+      "summary": "A customized fork of the open-source Metrolist music app, redesigned with a Spotify-inspired interface while keeping its backend intact.",
+      "desc": "The goal is a full visual overhaul — a consistent design system, custom UI components, and an Obsidian & Emerald theme — without touching playback, the database, or the existing APIs. Stage 2A theme tokens are done; the redesign continues component by component.",
+      "stack": ["Android", "Kotlin", "Design systems"],
+      "links": { "repo": "https://github.com/Tarun450/Metrolist", "live": null },
+      "thumb": "projects/metrolist.svg",
+      "badge": "Open source fork",
+      "featured": true,
+      "highlight": "Preserves upstream functionality while rebuilding the interface from the ground up."
+    },
+    {
+      "slug": "reddit-finder",
+      "title": "Reddit Opportunity Finder",
+      "status": "In progress",
+      "year": "2026",
+      "summary": "An automation workflow that finds useful opportunities on Reddit, filters duplicates, and delivers results to Telegram and Google Sheets.",
+      "desc": "Collects relevant Reddit posts, processes them with AI, avoids duplicate links, and sends curated results through Telegram. A manual review step stays in the loop by design — the workflow assists a human rather than replacing one.",
+      "stack": ["n8n", "AI processing", "Telegram API", "Google Sheets"],
+      "links": { "repo": "https://github.com/Tarun450/reddit-oppurtunity-finder", "live": null },
+      "thumb": "projects/reddit.svg",
+      "badge": null,
+      "featured": true,
+      "highlight": "Human-in-the-loop automation with deduplication built in."
+    },
+    {
+      "slug": "n8n-android",
+      "title": "n8n on Android",
+      "status": "Experiment",
+      "year": "2026",
+      "summary": "Running n8n automation workflows on an Android phone using Termux and a Debian proot environment.",
+      "desc": "A technical setup that installs Node.js and n8n inside a Debian proot on Android, serves the workflow editor on localhost, and connects MCP tooling through the Antigravity CLI. It explores how far a phone can go as an automation host.",
+      "stack": ["Termux", "Debian proot", "Node.js", "n8n", "MCP"],
+      "links": { "repo": "https://github.com/Tarun450/N8N-on-Android", "live": null },
+      "thumb": "projects/n8n.svg",
+      "badge": null,
+      "featured": true,
+      "highlight": "Turns an Android device into a self-hosted automation server."
+    },
+    {
+      "slug": "olive-oak",
+      "title": "Olive & Oak — Menu Card",
+      "status": "Live",
+      "year": "2026",
+      "summary": "A static restaurant menu website deployed on GitHub Pages — a real-world UI/UX demo and freelance portfolio piece.",
+      "desc": "A warm, typography-led menu card for a restaurant: sections, prices, and dish descriptions arranged for quick scanning on a phone. Built as a static site and deployed through GitHub Pages.",
+      "stack": ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+      "links": { "repo": "https://github.com/Tarun450/olive-oak-menu", "live": "https://tarun450.github.io/olive-oak-menu/" },
+      "thumb": "projects/olive.svg",
+      "badge": "Live",
+      "featured": true,
+      "highlight": "Deployed and publicly accessible — designed as a freelance demo."
+    },
+    {
+      "slug": "hermes-mobile",
+      "title": "Hermes Agent Mobile Setup",
+      "status": "Experiment",
+      "year": "2026",
+      "summary": "A setup project exploring how to run and use Hermes Agent on Android through Termux and Debian proot.",
+      "desc": "Documents the environment: Termux, Debian proot, Hermes Agent configuration, Cloudflare Workers AI models, and agent skills. It's an exploration of mobile agent deployment, not a promise that every model works on every device.",
+      "stack": ["Termux", "Debian proot", "Hermes Agent", "Cloudflare Workers AI"],
+      "links": { "repo": "https://github.com/Tarun450/Hermes-Agent-Mobile-Setup", "live": null },
+      "thumb": "projects/hermes.svg",
+      "badge": null,
+      "featured": false,
+      "highlight": "Agent skills and model configuration on a phone."
+    },
+    {
+      "slug": "echosense",
+      "title": "EchoSense-AI",
+      "status": "Details pending",
+      "year": "2026",
+      "summary": "An AI project in early exploration. Functionality, stack, and repository are not published yet.",
+      "desc": "Kept intentionally light until the details are verified. This card exists so the project has a home; it will be expanded once the build is documented.",
+      "stack": ["AI"],
+      "links": { "repo": null, "live": null },
+      "thumb": null,
+      "badge": "Unpublished",
+      "featured": false,
+      "highlight": "Details pending — no claims made."
+    }
+  ],
+  "experiments": [
+    {
+      "title": "Local LLM command assistant",
+      "desc": "A Linux CLI helper that explains commands before running them."
+    },
+    {
+      "title": "Portable AI environment",
+      "desc": "An AI toolchain that runs from USB storage on any machine."
+    },
+    {
+      "title": "Open-source alternative finder",
+      "desc": "An AI-powered way to discover self-hostable alternatives to paid tools."
+    },
+    {
+      "title": "GitHub Android discovery",
+      "desc": "A tool for finding interesting Android projects on GitHub."
+    },
+    {
+      "title": "AI video editing automation",
+      "desc": "Reverse-engineering editing styles and turning them into reusable workflows."
+    },
+    {
+      "title": "Music recommendations for Metrolist",
+      "desc": "Research into recommendation approaches for the Metrolist fork."
+    }
+  ]
+}

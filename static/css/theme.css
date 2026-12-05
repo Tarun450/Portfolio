@@ -1,0 +1,272 @@
+/* ============================================================
+   Theme tokens, reset, typography
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+
+  /* surfaces */
+  --paper: #f6f3ec;
+  --surface: #ffffff;
+  --surface-2: #fbfaf6;
+
+  /* text */
+  --ink: #17171b;
+  --ink-soft: #3b3b44;
+  --muted: #6b6b75;
+
+  /* lines */
+  --line: #e2ddd2;
+  --line-strong: #cfc8b9;
+
+  /* accent */
+  --accent: #0e7c5a;
+  --accent-ink: #ffffff;
+  --accent-soft: #dcefe6;
+  --amber: #a16207;
+  --amber-soft: #f5e9d2;
+  --blue: #1d4ed8;
+  --blue-soft: #dde7fb;
+  --danger: #b91c1c;
+
+  /* effects */
+  --shadow-sm: 0 1px 2px rgba(23, 23, 27, 0.05), 0 8px 24px -14px rgba(23, 23, 27, 0.18);
+  --shadow-lg: 0 2px 4px rgba(23, 23, 27, 0.05), 0 28px 70px -28px rgba(23, 23, 27, 0.28);
+
+  /* shape */
+  --radius: 18px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  /* type */
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* layout */
+  --maxw: 1180px;
+  --sidebar: 296px;
+  --gutter: clamp(20px, 4vw, 52px);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --speed: 220ms;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper: #0b0d10;
+  --surface: #12151a;
+  --surface-2: #161a20;
+
+  --ink: #ecedf1;
+  --ink-soft: #c9ccd4;
+  --muted: #98a0ab;
+
+  --line: #232830;
+  --line-strong: #343b46;
+
+  --accent: #34d399;
+  --accent-ink: #06281d;
+  --accent-soft: #103227;
+  --amber: #fbbf24;
+  --amber-soft: #2e2410;
+  --blue: #93b4ff;
+  --blue-soft: #16233d;
+  --danger: #f87171;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -14px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.4), 0 28px 70px -28px rgba(0, 0, 0, 0.75);
+}
+
+/* ---------- reset ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+html.no-theme-transition,
+html.no-theme-transition * {
+  transition: none !important;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.08;
+  color: var(--ink);
+}
+
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 0;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ---------- typography helpers ---------- */
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.serif-italic {
+  font-family: var(--font-display);
+  font-style: italic;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.lead {
+  font-size: 1.06rem;
+  color: var(--ink-soft);
+  max-width: 62ch;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 200;
+  transform: translateY(-200%);
+  background: var(--ink);
+  color: var(--paper);
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: transform var(--speed) var(--ease);
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+/* ---------- reveal on scroll ---------- */
+
+.reveal {
+  transition: opacity 600ms var(--ease), transform 600ms var(--ease);
+}
+
+/* Only hide when JS is running, so content is never lost without it. */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.js .reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal,
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }}

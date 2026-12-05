@@ -1,0 +1,20 @@
+{
+  "platform": "LeetCode",
+  "username": "Tarun_4509",
+  "url": "https://leetcode.com/u/Tarun_4509/",
+  "reported_total": 50,
+  "goal": 100,
+  "note": "The count below is self-reported history, not a live sync. Connect the LeetCode API to make it live.",
+  "topics_done": [
+    "Arrays",
+    "Strings",
+    "Sorting",
+    "Searching",
+    "Recursion"
+  ],
+  "topics_learning": [
+    "Divide and Conquer",
+    "Dynamic Programming"
+  ],
+  "focus": "Currently moving from pattern practice into dynamic programming and divide-and-conquer problems."
+}

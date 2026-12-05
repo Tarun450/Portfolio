@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="page" style="padding-top: 40px;">
+  <span class="eyebrow">404</span>
+  <h1 class="page-title">That page took a different route.</h1>
+  <p class="page-sub">
+    The URL doesn't match anything on this site. The sidebar and bottom navigation still work.
+  </p>
+  <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px;">
+    <a class="btn btn-primary" href="{{ url_for('home') }}">Back home</a>
+    <a class="btn btn-ghost" href="{{ url_for('projects_page') }}">See projects</a>
+  </div>
+</div>
+{% endblock %}

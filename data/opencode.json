@@ -1,0 +1,72 @@
+{
+  "summary": "I use OpenCode as my main AI coding environment and experiment constantly with agents, model routing, and automation. This is a record of what I've explored and built — with honest status labels.",
+  "entries": [
+    {
+      "title": "Video editing skills",
+      "kind": "Skill",
+      "status": "Exploring",
+      "desc": "Reverse-engineering editing styles — cuts, pacing, captions, motion — and turning them into reusable OpenCode skills.",
+      "tags": ["OpenCode", "Skills", "Video"]
+    },
+    {
+      "title": "Model routing & free providers",
+      "kind": "Workflow",
+      "status": "Exploring",
+      "desc": "Testing OmniRoute and FreeLLM API to route requests across multiple model providers from one workflow.",
+      "tags": ["OmniRoute", "FreeLLM", "Providers"]
+    },
+    {
+      "title": "Hermes Agent on Android",
+      "kind": "Project",
+      "status": "Building",
+      "desc": "Running Hermes Agent inside Termux + Debian proot, with Cloudflare Workers AI models and agent skills.",
+      "tags": ["Hermes Agent", "Termux", "Cloudflare"]
+    },
+    {
+      "title": "n8n + MCP automation",
+      "kind": "Project",
+      "status": "Building",
+      "desc": "Self-hosting n8n on Android and wiring Model Context Protocol tools into automation workflows.",
+      "tags": ["n8n", "MCP", "Automation"]
+    },
+    {
+      "title": "MCP integrations",
+      "kind": "Learning",
+      "status": "Learning",
+      "desc": "Studying the Model Context Protocol through Anthropic's Skilljar course and applying it to local tool servers.",
+      "tags": ["MCP", "Anthropic"]
+    },
+    {
+      "title": "Superpowers plugin skills",
+      "kind": "Skill",
+      "status": "Exploring",
+      "desc": "Trying out plugin-provided skills and understanding how they extend the agent's toolset.",
+      "tags": ["OpenCode", "Plugins"]
+    },
+    {
+      "title": "LocalVideoAgent",
+      "kind": "Concept",
+      "status": "Planned",
+      "desc": "A video-review and editing workflow driven by AI coding agents — still in the planning stage.",
+      "tags": ["OpenCode", "Video", "Agents"]
+    },
+    {
+      "title": "Metrolist UI with AI assistance",
+      "kind": "Project",
+      "status": "Building",
+      "desc": "Using OpenCode to navigate and customize a real open-source Android codebase, component by component.",
+      "tags": ["Android", "Open source", "UI"]
+    }
+  ],
+  "tools": [
+    "OpenCode",
+    "OmniRoute",
+    "FreeLLM API",
+    "Hermes Agent",
+    "n8n",
+    "MCP",
+    "Cloudflare Workers AI",
+    "Antigravity",
+    "Termux"
+  ]
+}

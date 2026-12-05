@@ -1,0 +1,121 @@
+{
+  "name": "Tarun Tripuragiri",
+  "display_name": "Tarun",
+  "handle": "Tarun450",
+  "initials": "TT",
+  "title": "Developer",
+  "tagline": "Computer Science student building useful software, AI tools, and web apps.",
+  "location": "Andhra Pradesh, India",
+  "age": 20,
+  "education": {
+    "degree": "B.Tech, Computer Science and Engineering",
+    "college": "Maharaj Vijayaram Gajapathi Raju College of Engineering (MVGR)",
+    "year": "3rd year",
+    "graduation": "2028",
+    "cgpa": "7.15"
+  },
+  "intro": "I'm a Computer Science Engineering student who likes building things that actually get used — web apps, Android experiments, and AI-powered workflows. I learn by taking projects apart, understanding how they work, and shipping small improvements.",
+  "bio": [
+    "I started programming in 2023, mostly out of curiosity about how the software I used every day was put together. That curiosity turned into a habit: pick a project, build a small version of it, break it, and learn why it broke.",
+    "Most of my work sits where web development meets AI tooling. I've built Android experiments, automation workflows, and UI customizations of open-source apps. I'm comfortable reading unfamiliar codebases and changing them carefully rather than starting from zero.",
+    "I'm still early in this journey and I'd rather show honest progress than claim expertise. The projects below are real, the statuses are accurate, and the experiments section is clearly separated from finished work."
+  ],
+  "focus": [
+    "Full-stack web development",
+    "AI-powered applications",
+    "AI automation & agents",
+    "Developer productivity tools",
+    "Open-source software",
+    "Android development"
+  ],
+  "links": {
+    "github": "https://github.com/Tarun450",
+    "discord": "https://discord.com/users/1416301358042054737",
+    "leetcode": "https://leetcode.com/u/Tarun_4509/"
+  },
+  "skills": {
+    "Languages": [
+      { "name": "Java", "level": "good" },
+      { "name": "C", "level": "good" },
+      { "name": "Python", "level": "intermediate" },
+      { "name": "JavaScript", "level": "intermediate" },
+      { "name": "HTML", "level": "intermediate" },
+      { "name": "CSS", "level": "intermediate" },
+      { "name": "C++", "level": "beginner" },
+      { "name": "SQL", "level": "beginner" }
+    ],
+    "Frameworks & web": [
+      { "name": "React", "level": "intermediate" },
+      { "name": "Node.js", "level": "intermediate" },
+      { "name": "Tailwind CSS", "level": "intermediate" },
+      { "name": "REST APIs", "level": "intermediate" },
+      { "name": "Firebase", "level": "beginner" },
+      { "name": "Android Studio", "level": "beginner" }
+    ],
+    "AI & automation": [
+      { "name": "OpenCode", "level": "intermediate" },
+      { "name": "Model Context Protocol", "level": "learning" },
+      { "name": "n8n", "level": "learning" },
+      { "name": "Hermes Agent", "level": "learning" },
+      { "name": "OmniRoute", "level": "learning" },
+      { "name": "Cloudflare Workers AI", "level": "beginner" }
+    ],
+    "Tools & platforms": [
+      { "name": "Git & GitHub", "level": "intermediate" },
+      { "name": "Linux / Termux", "level": "intermediate" },
+      { "name": "Gradle", "level": "beginner" },
+      { "name": "VS Code", "level": "good" },
+      { "name": "Antigravity", "level": "learning" }
+    ]
+  },
+  "timeline": [
+    {
+      "year": "2023",
+      "title": "Started programming",
+      "desc": "Began with Java and C, learning fundamentals through small programs and practice problems."
+    },
+    {
+      "year": "2024",
+      "title": "Web development & DSA",
+      "desc": "Moved into HTML, CSS, JavaScript and React while building a daily Data Structures and Algorithms habit."
+    },
+    {
+      "year": "2025",
+      "title": "3rd place — MVGR Genz Pulse Hackathon",
+      "desc": "Led a four-member team to build the Real-Time Scam Simulator, an awareness tool for digital arrest scams."
+    },
+    {
+      "year": "2026",
+      "title": "AI tooling & open-source work",
+      "desc": "Exploring AI agents, automation workflows, and UI customization of open-source Android apps."
+    }
+  ],
+  "certs": [
+    { "name": "Python Essentials", "issuer": "Cisco" },
+    { "name": "Introduction to Model Context Protocol", "issuer": "Anthropic · Skilljar" }
+  ],
+  "achievements": [
+    {
+      "title": "3rd Place — MVGR Genz Pulse Hackathon",
+      "year": "2025",
+      "detail": "Team leader of a four-member team. Built the Real-Time Scam Simulator. Conducted in collaboration with HackerRank."
+    }
+  ],
+  "learning": [
+    { "topic": "Dynamic Programming", "status": "learning", "note": "Pattern practice on LeetCode" },
+    { "topic": "Divide and Conquer", "status": "learning", "note": "Recursion-first problem solving" },
+    { "topic": "Full-stack development", "status": "building", "note": "React + Node + APIs" },
+    { "topic": "AI agents & automation", "status": "building", "note": "MCP, n8n, Hermes Agent" },
+    { "topic": "Open-source contribution", "status": "exploring", "note": "Reading and customizing real codebases" },
+    { "topic": "Cybersecurity fundamentals", "status": "exploring", "note": "Networking and social-engineering awareness" },
+    { "topic": "Video editing automation", "status": "exploring", "note": "Reverse-engineering editing styles" }
+  ],
+  "interests": [
+    "AI & automation",
+    "Open source",
+    "Cybersecurity",
+    "Android development",
+    "Video editing",
+    "Content creation"
+  ]
+}

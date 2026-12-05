@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img">
+  <rect width="640" height="400" fill="#F6F3EC"/>
+  <g stroke="#DCD6C9" stroke-width="1" opacity=".55">
+    <path d="M0 80h640M0 160h640M0 240h640M0 320h640"/>
+    <path d="M80 0v400M160 0v400M240 0v400M320 0v400M400 0v400M480 0v400M560 0v400"/>
+  </g>
+  
+  <text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.6" fill="#0E7C5A" font-weight="500">AUTOMATION</text>
+  <text x="56" y="108" font-family="Georgia, serif" font-size="36" fill="#17171B">Find</text>
+  <text x="56" y="146" font-family="Georgia, serif" font-size="36" font-style="italic" fill="#17171B">opportunities.</text>
+  <g font-family="ui-sans-serif, system-ui" font-size="12" fill="#17171B">
+    <rect x="56" y="196" width="118" height="42" rx="10" fill="#FFFFFF" stroke="#DCD6C9"/>
+    <text x="72" y="222">Reddit posts</text>
+    <rect x="208" y="196" width="118" height="42" rx="10" fill="#FFFFFF" stroke="#DCD6C9"/>
+    <text x="224" y="222">AI filter</text>
+    <rect x="360" y="196" width="118" height="42" rx="10" fill="#FFFFFF" stroke="#DCD6C9"/>
+    <text x="376" y="222">Dedupe</text>
+    <rect x="512" y="196" width="96" height="42" rx="10" fill="#0E7C5A"/>
+    <text x="528" y="222" fill="#fff">Telegram</text>
+  </g>
+  <g stroke="#0E7C5A" stroke-width="2" fill="none">
+    <path d="M174 217h34M326 217h34M478 217h34"/>
+  </g>
+  <g fill="#0E7C5A"><circle cx="192" cy="217" r="3"/><circle cx="344" cy="217" r="3"/><circle cx="496" cy="217" r="3"/></g>
+  <text x="56" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6" fill="#8A867D" font-weight="500">HUMAN REVIEW STAYS IN THE LOOP</text>
+  <text x="56" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#17171B" font-weight="500">N8N · TELEGRAM · SHEETS</text>
+
+</svg>
