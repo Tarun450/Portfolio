@@ -4,7 +4,7 @@
   "handle": "Tarun450",
   "initials": "TT",
   "title": "Developer",
-  "tagline": "Computer Science student building useful software, AI tools, and web apps.",
+  "tagline": "Student and Developer",
   "location": "Andhra Pradesh, India",
   "age": 20,
   "education": {
@@ -35,37 +35,112 @@
   },
   "skills": {
     "Languages": [
-      { "name": "Java", "level": "good" },
-      { "name": "C", "level": "good" },
-      { "name": "Python", "level": "intermediate" },
-      { "name": "JavaScript", "level": "intermediate" },
-      { "name": "HTML", "level": "intermediate" },
-      { "name": "CSS", "level": "intermediate" },
-      { "name": "C++", "level": "beginner" },
-      { "name": "SQL", "level": "beginner" }
+      {
+        "name": "Java",
+        "level": "Good"
+      },
+      {
+        "name": "C",
+        "level": "good"
+      },
+      {
+        "name": "Python",
+        "level": "intermediate"
+      },
+      {
+        "name": "JavaScript",
+        "level": "intermediate"
+      },
+      {
+        "name": "HTML",
+        "level": "Good"
+      },
+      {
+        "name": "CSS",
+        "level": "Good"
+      },
+      {
+        "name": "C++",
+        "level": "Intermediate"
+      },
+      {
+        "name": "SQL",
+        "level": "beginner"
+      }
     ],
     "Frameworks & web": [
-      { "name": "React", "level": "intermediate" },
-      { "name": "Node.js", "level": "intermediate" },
-      { "name": "Tailwind CSS", "level": "intermediate" },
-      { "name": "REST APIs", "level": "intermediate" },
-      { "name": "Firebase", "level": "beginner" },
-      { "name": "Android Studio", "level": "beginner" }
+      {
+        "name": "React",
+        "level": "intermediate"
+      },
+      {
+        "name": "Node.js",
+        "level": "intermediate"
+      },
+      {
+        "name": "Tailwind CSS",
+        "level": "intermediate"
+      },
+      {
+        "name": "REST APIs",
+        "level": "Beginner"
+      },
+      {
+        "name": "Firebase",
+        "level": "Beginner"
+      },
+      {
+        "name": "Android Studio",
+        "level": "beginner"
+      }
     ],
     "AI & automation": [
-      { "name": "OpenCode", "level": "intermediate" },
-      { "name": "Model Context Protocol", "level": "learning" },
-      { "name": "n8n", "level": "learning" },
-      { "name": "Hermes Agent", "level": "learning" },
-      { "name": "OmniRoute", "level": "learning" },
-      { "name": "Cloudflare Workers AI", "level": "beginner" }
+      {
+        "name": "OpenCode",
+        "level": "Good"
+      },
+      {
+        "name": "Model Context Protocol",
+        "level": "Intermediate"
+      },
+      {
+        "name": "n8n",
+        "level": "Good"
+      },
+      {
+        "name": "Hermes Agent",
+        "level": "learning"
+      },
+      {
+        "name": "OmniRoute",
+        "level": "Good"
+      },
+      {
+        "name": "Cloudflare Workers AI",
+        "level": "beginner"
+      }
     ],
     "Tools & platforms": [
-      { "name": "Git & GitHub", "level": "intermediate" },
-      { "name": "Linux / Termux", "level": "intermediate" },
-      { "name": "Gradle", "level": "beginner" },
-      { "name": "VS Code", "level": "good" },
-      { "name": "Antigravity", "level": "learning" }
+      {
+        "name": "Git & GitHub",
+        "level": "Good"
+      },
+      {
+        "name": "Linux / Termux",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Gradle",
+        "level": "Beginner"
+      },
+      {
+        "name": "VS Code",
+        "level": "Good"
+      },
+      {
+        "name": "Antigravity",
+        "level": "Good"
+      }
     ]
   },
   "timeline": [
@@ -91,8 +166,14 @@
     }
   ],
   "certs": [
-    { "name": "Python Essentials", "issuer": "Cisco" },
-    { "name": "Introduction to Model Context Protocol", "issuer": "Anthropic · Skilljar" }
+    {
+      "name": "Python Essentials",
+      "issuer": "Cisco"
+    },
+    {
+      "name": "Introduction to Model Context Protocol",
+      "issuer": "Anthropic · Skilljar"
+    }
   ],
   "achievements": [
     {
@@ -102,13 +183,41 @@
     }
   ],
   "learning": [
-    { "topic": "Dynamic Programming", "status": "learning", "note": "Pattern practice on LeetCode" },
-    { "topic": "Divide and Conquer", "status": "learning", "note": "Recursion-first problem solving" },
-    { "topic": "Full-stack development", "status": "building", "note": "React + Node + APIs" },
-    { "topic": "AI agents & automation", "status": "building", "note": "MCP, n8n, Hermes Agent" },
-    { "topic": "Open-source contribution", "status": "exploring", "note": "Reading and customizing real codebases" },
-    { "topic": "Cybersecurity fundamentals", "status": "exploring", "note": "Networking and social-engineering awareness" },
-    { "topic": "Video editing automation", "status": "exploring", "note": "Reverse-engineering editing styles" }
+    {
+      "topic": "Dynamic Programming",
+      "status": "learning",
+      "note": "Pattern practice on LeetCode"
+    },
+    {
+      "topic": "Divide and Conquer",
+      "status": "learning",
+      "note": "Recursion-first problem solving"
+    },
+    {
+      "topic": "Full-stack development",
+      "status": "building",
+      "note": "React + Node + APIs"
+    },
+    {
+      "topic": "AI agents & automation",
+      "status": "building",
+      "note": "MCP, n8n, Hermes Agent"
+    },
+    {
+      "topic": "Open-source contribution",
+      "status": "exploring",
+      "note": "Reading and customizing real codebases"
+    },
+    {
+      "topic": "Cybersecurity fundamentals",
+      "status": "exploring",
+      "note": "Networking and social-engineering awareness"
+    },
+    {
+      "topic": "Video editing automation",
+      "status": "exploring",
+      "note": "Reverse-engineering editing styles"
+    }
   ],
   "interests": [
     "AI & automation",
