@@ -53,18 +53,18 @@ def card(x: int, y: int, w: int, h: int, fill: str = "#FFFFFF", r: int = 18) -> 
 # ---------------------------------------------------------------- scam simulator
 scam = frame(
     f"""
-  {card(232, 46, 176, 312, "#FFFFFF", 26)}
-  <rect x="248" y="62" width="144" height="280" rx="16" fill="#FAF8F3"/>
-  <rect x="296" y="70" width="48" height="7" rx="3.5" fill="{INK}" opacity=".18"/>
-  <circle cx="320" cy="150" r="34" fill="{RED_SOFT}"/>
-  <path d="M320 134v22" stroke="{RED}" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="320" cy="170" r="3.4" fill="{RED}"/>
-  {label("INCOMING CALL", 268, 208, 10, MUTED)}
-  <text x="320" y="236" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="{INK}">Unknown number</text>
-  <rect x="266" y="258" width="108" height="26" rx="13" fill="{GREEN}"/>
-  <text x="320" y="275" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="11" fill="#fff">Answer</text>
-  <rect x="266" y="292" width="108" height="26" rx="13" fill="none" stroke="{LINE}"/>
-  <text x="320" y="309" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="11" fill="{MUTED}">Decline</text>
+  {card(380, 46, 176, 312, "#FFFFFF", 26)}
+  <rect x="396" y="62" width="144" height="280" rx="16" fill="#FAF8F3"/>
+  <rect x="444" y="70" width="48" height="7" rx="3.5" fill="{INK}" opacity=".18"/>
+  <circle cx="468" cy="150" r="34" fill="{RED_SOFT}"/>
+  <path d="M468 134v22" stroke="{RED}" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="468" cy="170" r="3.4" fill="{RED}"/>
+  {label("INCOMING CALL", 416, 208, 10, MUTED)}
+  <text x="468" y="236" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="{INK}">Unknown number</text>
+  <rect x="414" y="258" width="108" height="26" rx="13" fill="{GREEN}"/>
+  <text x="468" y="275" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="11" fill="#fff">Answer</text>
+  <rect x="414" y="292" width="108" height="26" rx="13" fill="none" stroke="{LINE}"/>
+  <text x="468" y="309" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="11" fill="{MUTED}">Decline</text>
   {label("SCAM SIMULATION", 56, 64, 12, GREEN)}
   <text x="56" y="106" font-family="Georgia, serif" font-size="34" fill="{INK}">Digital arrest</text>
   <text x="56" y="142" font-family="Georgia, serif" font-size="34" font-style="italic" fill="{INK}">awareness.</text>
