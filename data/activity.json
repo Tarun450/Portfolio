@@ -1,33 +1,20 @@
 {
-  "generated": "2026-12-05",
-  "generated_at": "2026-12-05T13:07:21+05:30",
+  "generated": "2026-12-06",
+  "generated_at": "2026-12-06T20:35:10+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 1.4,
-    "coding_hours": 0.5,
-    "keys_pressed": 1193,
-    "lines": 7990,
-    "active_days": 1,
-    "best_day": "2026-12-05"
+    "hours": 6.6,
+    "coding_hours": 2.4,
+    "keys_pressed": 4862,
+    "lines": 20045,
+    "active_days": 2,
+    "best_day": "2026-12-06"
   },
   "days": [
-    {
-      "date": "2025-12-06",
-      "weekday": "Sat",
-      "long_date": "December 6, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "weekday": "Sun",
@@ -4811,19 +4798,19 @@
       "date": "2026-12-05",
       "weekday": "Sat",
       "long_date": "December 5, 2026",
-      "hours": 1.4,
-      "hours_label": "1.4h",
-      "coding_hours": 0.5,
-      "keys_pressed": 1193,
-      "lines": 0,
+      "hours": 2.3,
+      "hours_label": "2.3h",
+      "coding_hours": 0.8,
+      "keys_pressed": 2067,
+      "lines": 11844,
       "tools": [
         {
           "name": "Chrome",
-          "label": "47m"
+          "label": "1.2h"
         },
         {
           "name": "OpenCode",
-          "label": "29m"
+          "label": "47m"
         },
         {
           "name": "FreeLLMAPI",
@@ -4831,14 +4818,70 @@
         },
         {
           "name": "Windows Terminal",
-          "label": "1m"
+          "label": "2m"
         },
         {
           "name": "File Explorer",
-          "label": "1m"
+          "label": "2m"
         }
       ],
-      "languages": [],
+      "languages": [
+        {
+          "name": "HTML/CSS",
+          "label": "3,737 lines"
+        },
+        {
+          "name": "Python",
+          "label": "1,591 lines"
+        },
+        {
+          "name": "JavaScript",
+          "label": "785 lines"
+        }
+      ],
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "Sun",
+      "long_date": "December 6, 2026",
+      "hours": 4.3,
+      "hours_label": "4.3h",
+      "coding_hours": 1.6,
+      "keys_pressed": 2795,
+      "lines": 211,
+      "tools": [
+        {
+          "name": "Chrome",
+          "label": "1.4h"
+        },
+        {
+          "name": "OpenCode",
+          "label": "1.4h"
+        },
+        {
+          "name": "Antigravity IDE",
+          "label": "38m"
+        },
+        {
+          "name": "VS Code",
+          "label": "13m"
+        },
+        {
+          "name": "File Explorer",
+          "label": "9m"
+        }
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "label": "12 lines"
+        },
+        {
+          "name": "HTML/CSS",
+          "label": "1 lines"
+        }
+      ],
       "level": 1
     }
   ]
