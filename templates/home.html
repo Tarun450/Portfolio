@@ -1,168 +1,144 @@
 {% extends "base.html" %}
-{% from "_macros.html" import project_card, status_chip %}
+{% from "_macros.html" import project_card %}
 
-{% block page_css %}
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
-{% endblock %}
+{% block page_css %}{% endblock %}
 
 {% block content %}
-<div class="page">
 
-  <!-- ============ hero ============ -->
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-copy">
-      <span class="eyebrow">Portfolio — 2026</span>
-      <h1 class="hero-title" id="hero-title">Tarun <br><em>Tripuragiri</em></h1>
-      <p class="hero-intro">{{ profile.intro }}</p>
+<!-- ============ hero ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-main enter">
+    <div><span class="eyebrow">Portfolio — 2026</span></div>
+    <h1 class="hero-name" id="hero-title">Tarun <br><em>Tripuragiri</em></h1>
+    <p class="hero-lede">{{ profile.intro }}</p>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="{{ url_for('projects_page') }}">View projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-line" href="#contact">Get in touch</a>
+      <a class="btn btn-line btn-icon" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg><span class="btn-icon-label">GitHub</span>
+      </a>
+    </div>
+  </div>
 
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="{{ url_for('projects_page') }}">
-          View projects
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-ghost" href="#contact">Get in touch</a>
-        <a class="btn btn-ghost btn-icon" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>
-          <span class="btn-icon-label">GitHub</span>
-        </a>
+  <dl class="facts enter enter-3">
+    <div class="fact"><dt class="fact-k">Based in</dt><dd class="fact-v">{{ profile.location }}</dd></div>
+    <div class="fact"><dt class="fact-k">Studying</dt><dd class="fact-v">B.Tech CSE · {{ profile.education.year }}</dd></div>
+    <div class="fact"><dt class="fact-k">Graduating</dt><dd class="fact-v">{{ profile.education.graduation }}</dd></div>
+  </dl>
+
+  <div class="hero-side enter enter-2">
+    <div class="console" role="img" aria-label="Terminal showing Tarun's profile summary">
+      <div class="console-bar">
+        <span class="cdot"></span><span class="cdot"></span><span class="cdot"></span>
+        <span class="console-title">tarun@portfolio:~</span>
       </div>
-
-      <div class="hero-facts">
-        <div class="hero-fact">
-          <span class="hero-fact-label">Based in</span>
-          <span class="hero-fact-value">{{ profile.location }}</span>
-        </div>
-        <div class="hero-fact">
-          <span class="hero-fact-label">Studying</span>
-          <span class="hero-fact-value">B.Tech CSE · {{ profile.education.year }}</span>
-        </div>
-        <div class="hero-fact">
-          <span class="hero-fact-label">Graduating</span>
-          <span class="hero-fact-value">{{ profile.education.graduation }}</span>
-        </div>
+      <div class="console-body">
+        <div><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></div>
+        <div class="t-out">tarun — developer, CS student</div>
+        <div><span class="t-prompt">$</span> <span class="t-cmd">cat focus.txt</span></div>
+        <div class="t-out"><span class="t-key">web</span> · <span class="t-key">ai</span> · <span class="t-key">automation</span></div>
+        <div><span class="t-prompt">$</span> <span class="t-cmd">ls projects/</span></div>
+        <div class="t-out">scam-simulator/&nbsp; wifi-chat/</div>
+        <div class="t-out">metrolist/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; reddit-finder/</div>
+        <div class="t-out">n8n-android/&nbsp;&nbsp;&nbsp; olive-oak/</div>
+        <div><span class="t-prompt">$</span> <span class="t-cmd">open activity</span> <span class="t-cursor" aria-hidden="true"></span></div>
       </div>
     </div>
+  </div>
+</section>
 
-    <div class="hero-side">
-      <div class="terminal" role="img" aria-label="Terminal showing Tarun's profile summary">
-        <div class="terminal-bar">
-          <span class="terminal-dot"></span>
-          <span class="terminal-dot"></span>
-          <span class="terminal-dot"></span>
-          <span class="terminal-title">tarun@portfolio:~</span>
-        </div>
-        <div class="terminal-body">
-          <div><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></div>
-          <div class="t-out">tarun — developer, CS student</div>
-          <div><span class="t-prompt">$</span> <span class="t-cmd">cat focus.txt</span></div>
-          <div class="t-out"><span class="t-key">web</span> · <span class="t-key">ai</span> · <span class="t-key">automation</span></div>
-          <div><span class="t-prompt">$</span> <span class="t-cmd">ls projects/</span></div>
-          <div class="t-out">scam-simulator/&nbsp; wifi-chat/</div>
-          <div class="t-out">metrolist/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; reddit-finder/</div>
-          <div class="t-out">n8n-android/&nbsp;&nbsp;&nbsp; olive-oak/</div>
-          <div><span class="t-prompt">$</span> <span class="t-cmd">open activity</span> <span class="t-cursor" aria-hidden="true"></span></div>
-        </div>
-      </div>
+<!-- ============ about ============ -->
+<section class="sec reveal" id="about" aria-labelledby="about-title">
+  <div class="sec-head">
+    <span class="sec-no" aria-hidden="true">01</span>
+    <div class="sec-title-group">
+      <h2 class="sec-h" id="about-title">About</h2>
     </div>
-  </section>
+  </div>
 
-  <!-- ============ about ============ -->
-  <section class="section reveal" id="about" aria-labelledby="about-title">
-    <div class="section-head">
-      <div class="section-heading">
-        <span class="section-index">01</span>
-        <h2 class="section-title" id="about-title">About</h2>
-      </div>
-    </div>
-
-    <div class="about-grid">
-      <div class="about-prose">
+  <div class="about">
+    <div>
+      <div class="prose">
         {% for para in profile.bio %}
           <p>{{ para }}</p>
         {% endfor %}
-        <div class="tag-row" style="padding-top: 4px;">
-          {% for f in profile.focus %}<span class="chip">{{ f }}</span>{% endfor %}
+      </div>
+      <div class="tag-row" style="padding-top: 18px;">
+        {% for f in profile.focus %}<span class="chip">{{ f }}</span>{% endfor %}
+      </div>
+    </div>
+
+    <div class="spec">
+      <div class="spec-head">Education</div>
+      <div class="spec-school">{{ profile.education.college }}</div>
+      <dl class="spec-rows">
+        <div class="spec-row"><dt class="spec-k">Degree</dt><dd class="spec-v">{{ profile.education.degree }}</dd></div>
+        <div class="spec-row"><dt class="spec-k">Year</dt><dd class="spec-v">{{ profile.education.year }}</dd></div>
+        <div class="spec-row"><dt class="spec-k">Graduating</dt><dd class="spec-v">{{ profile.education.graduation }}</dd></div>
+        <div class="spec-row"><dt class="spec-k">CGPA</dt><dd class="spec-v">{{ profile.education.cgpa }}</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ skills ============ -->
+<section class="sec reveal" id="skills" aria-labelledby="skills-title">
+  <div class="sec-head">
+    <span class="sec-no" aria-hidden="true">02</span>
+    <div class="sec-title-group">
+      <h2 class="sec-h" id="skills-title">Skills</h2>
+      <p class="sec-sub">Honest levels — what I can actually work with today, not a wish list.</p>
+    </div>
+  </div>
+  <div class="skills">
+    {% for group, items in profile.skills.items() %}
+      <div class="skillgroup">
+        <div class="sg-head">
+          <h3 class="sg-name">{{ group }}</h3>
+          <span class="sg-count">{{ items|length }} items</span>
         </div>
+        <ul class="sg-list">
+          {% for s in items %}
+            <li class="sg-row"><span class="sg-skill">{{ s.name }}</span><span class="sg-level" data-level="{{ s.level }}">{{ s.level }}</span></li>
+          {% endfor %}
+        </ul>
       </div>
+    {% endfor %}
+  </div>
+</section>
 
-      <div class="card edu-card">
-        <span class="mono muted">Education</span>
-        <div class="edu-school">{{ profile.education.college }}</div>
-        <dl class="edu-meta">
-          <div class="edu-row"><dt>Degree</dt><dd>{{ profile.education.degree }}</dd></div>
-          <div class="edu-row"><dt>Year</dt><dd>{{ profile.education.year }}</dd></div>
-          <div class="edu-row"><dt>Graduating</dt><dd>{{ profile.education.graduation }}</dd></div>
-          <div class="edu-row"><dt>CGPA</dt><dd>{{ profile.education.cgpa }}</dd></div>
-        </dl>
-      </div>
+<!-- ============ featured projects ============ -->
+<section class="sec reveal" id="work" aria-labelledby="work-title">
+  <div class="sec-head">
+    <span class="sec-no" aria-hidden="true">03</span>
+    <div class="sec-title-group">
+      <h2 class="sec-h" id="work-title">Featured projects</h2>
     </div>
-  </section>
+    <a class="sec-link" href="{{ url_for('projects_page') }}">All projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <div class="project-grid">
+    {% for p in featured %}
+      {{ project_card(p) }}
+    {% endfor %}
+  </div>
+</section>
 
-  <!-- ============ skills ============ -->
-  <section class="section reveal" id="skills" aria-labelledby="skills-title">
-    <div class="section-head">
-      <div class="section-heading">
-        <span class="section-index">02</span>
-        <h2 class="section-title" id="skills-title">Skills</h2>
-      </div>
-      <p class="section-sub">Honest levels — what I can actually work with today, not a wish list.</p>
+<!-- ============ achievements ============ -->
+<section class="sec reveal" id="achievements" aria-labelledby="ach-title">
+  <div class="sec-head">
+    <span class="sec-no" aria-hidden="true">04</span>
+    <div class="sec-title-group">
+      <h2 class="sec-h" id="ach-title">Experience &amp; achievements</h2>
     </div>
+  </div>
 
-    <div class="skills-grid">
-      {% for group, items in profile.skills.items() %}
-        <div class="card skill-card">
-          <div class="skill-head">
-            <h3 class="skill-group">{{ group }}</h3>
-            <span class="skill-count">{{ items|length }} items</span>
-          </div>
-          <ul class="skill-list">
-            {% for s in items %}
-              <li class="skill-row">
-                <span>{{ s.name }}</span>
-                <span class="skill-level" data-level="{{ s.level }}">{{ s.level }}</span>
-              </li>
-            {% endfor %}
-          </ul>
-        </div>
-      {% endfor %}
-    </div>
-  </section>
-
-  <!-- ============ featured projects ============ -->
-  <section class="section reveal" id="work" aria-labelledby="work-title">
-    <div class="section-head">
-      <div class="section-heading">
-        <span class="section-index">03</span>
-        <h2 class="section-title" id="work-title">Featured projects</h2>
-      </div>
-      <a class="section-link" href="{{ url_for('projects_page') }}">
-        All projects
-        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-    </div>
-
-    <div class="project-grid">
-      {% for p in featured %}
-        {{ project_card(p) }}
-      {% endfor %}
-    </div>
-  </section>
-
-  <!-- ============ achievements ============ -->
-  <section class="section reveal" id="achievements" aria-labelledby="ach-title">
-    <div class="section-head">
-      <div class="section-heading">
-        <span class="section-index">04</span>
-        <h2 class="section-title" id="ach-title">Experience &amp; achievements</h2>
-      </div>
-    </div>
-
-    <div class="split-2">
-      <div class="ach-card">
-        <span class="mono muted">Hackathon · 2025</span>
-        <div class="ach-place">3<span class="muted" style="font-size: .45em; letter-spacing: 0;">rd</span> place</div>
-        <h3 class="ach-title">{{ profile.achievements[0].title }}</h3>
-        <p class="ach-detail">{{ profile.achievements[0].detail }}</p>
+  <div class="split">
+    <div class="stack-left">
+      <div class="award">
+        <span class="award-kicker">Hackathon · 2025</span>
+        <div class="award-place">3<sup>rd</sup> place</div>
+        <h3 class="award-title">{{ profile.achievements[0].title }}</h3>
+        <p class="award-detail">{{ profile.achievements[0].detail }}</p>
         <div class="tag-row">
           <span class="chip chip-accent">Team lead</span>
           <span class="chip">4 members</span>
@@ -171,161 +147,157 @@
         </div>
       </div>
 
-      <div class="cert-stack">
+      <div>
         <span class="mono muted">Certifications</span>
-        {% for c in profile.certs %}
-          <div class="cert-card">
-            <span class="cert-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.5 7 22l5-3 5 3-1.2-8.5"/></svg>
-            </span>
+        <div class="certs">
+          {% for c in profile.certs %}
+            <div class="cert">
+              <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.5 7 22l5-3 5 3-1.2-8.5"/></svg></span>
+              <div>
+                <div class="cert-name">{{ c.name }}</div>
+                <div class="cert-issuer">{{ c.issuer }}</div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-panel">
+      <div class="tl-head">Timeline</div>
+      <div class="timeline">
+        {% for t in profile.timeline %}
+          <div class="tl-item {% if loop.last %}is-now{% endif %}">
+            <span class="tl-year">{{ t.year }}</span>
             <div>
-              <div class="cert-name">{{ c.name }}</div>
-              <div class="cert-issuer">{{ c.issuer }}</div>
+              <div class="tl-title">{{ t.title }}</div>
+              <p class="tl-desc">{{ t.desc }}</p>
             </div>
           </div>
         {% endfor %}
-
-        <div class="card card-tight" style="margin-top: 4px;">
-          <div class="mono muted" style="margin-bottom: 10px;">Timeline</div>
-          <div class="timeline">
-            {% for t in profile.timeline %}
-              <div class="timeline-item {{ 'is-now' if loop.last }}">
-                <span class="timeline-year">{{ t.year }}</span>
-                <div>
-                  <div class="timeline-title">{{ t.title }}</div>
-                  <p class="timeline-desc">{{ t.desc }}</p>
-                </div>
-              </div>
-            {% endfor %}
-          </div>
-        </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ github ============ -->
-  <section class="section reveal" id="github" aria-labelledby="gh-title">
-    <div class="section-head">
-      <div class="section-heading">
-        <span class="section-index">05</span>
-        <h2 class="section-title" id="gh-title">GitHub</h2>
-      </div>
-      <a class="section-link" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">@Tarun450 ↗</a>
+<!-- ============ github ============ -->
+<section class="sec reveal" id="github" aria-labelledby="gh-title">
+  <div class="sec-head">
+    <span class="sec-no" aria-hidden="true">05</span>
+    <div class="sec-title-group">
+      <h2 class="sec-h" id="gh-title">GitHub</h2>
     </div>
+    <a class="sec-link" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">@Tarun450 ↗</a>
+  </div>
 
-    <div class="card gh-card">
-      {% if github %}
-        <div class="gh-stats">
-          <div class="gh-stat">
-            <span class="gh-stat-value">{{ github.user.public_repos }}</span>
-            <span class="gh-stat-label">Public repos</span>
-          </div>
-          <div class="gh-stat">
-            <span class="gh-stat-value">{{ github.user.followers }}</span>
-            <span class="gh-stat-label">Followers</span>
-          </div>
-          <div class="gh-stat">
-            <span class="gh-stat-value">{{ github.repos|length }}</span>
-            <span class="gh-stat-label">Recent projects</span>
-          </div>
+  <div class="gh">
+    {% if github %}
+      <div class="gh-stats">
+        <div class="gh-stat">
+          <span class="gh-num">{{ github.user.public_repos }}</span>
+          <span class="gh-label">Public repos</span>
         </div>
-        <div class="repo-list">
-          {% for r in github.repos %}
-            <a class="repo-row" href="{{ r.html_url }}" target="_blank" rel="noopener noreferrer">
-              <span class="repo-name">{{ r.name }}</span>
-              <span class="repo-meta">
-                {% if r.language %}<span>{{ r.language }}</span>{% endif %}
-                <span>★ {{ r.stars }}</span>
-              </span>
-            </a>
-          {% endfor %}
+        <div class="gh-stat">
+          <span class="gh-num">{{ github.user.followers }}</span>
+          <span class="gh-label">Followers</span>
         </div>
-      {% else %}
-        <p class="gh-fallback">
-          Live GitHub stats are temporarily unavailable. The profile and projects are still linked below —
-          this section fills in automatically when the public API responds.
-        </p>
-        <a class="btn btn-ghost btn-sm" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer" style="align-self: flex-start;">
-          Open github.com/Tarun450
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-        </a>
-      {% endif %}
-    </div>
-  </section>
-
-  <!-- ============ learning ============ -->
-  <section class="section reveal" id="learning" aria-labelledby="learning-title">
-    <div class="section-head">
-      <div class="section-heading">
-        <span class="section-index">06</span>
-        <h2 class="section-title" id="learning-title">Learning journey</h2>
-      </div>
-      <p class="section-sub">What I'm actively working through right now.</p>
-    </div>
-
-    <div class="learning-grid">
-      {% for l in profile.learning %}
-        <div class="learning-item">
-          <span class="chip {{ 'chip-accent' if l.status == 'building' else ('chip-amber' if l.status == 'learning' else 'chip-blue') }}">{{ l.status }}</span>
-          <span class="learning-topic">{{ l.topic }}</span>
-          <span class="learning-note">{{ l.note }}</span>
+        <div class="gh-stat">
+          <span class="gh-num">{{ github.repos|length }}</span>
+          <span class="gh-label">Recent projects</span>
         </div>
-      {% endfor %}
-    </div>
-  </section>
-
-  <!-- ============ interests ============ -->
-  <section class="section reveal" id="interests" aria-labelledby="interests-title">
-    <div class="section-head">
-      <div class="section-heading">
-        <span class="section-index">07</span>
-        <h2 class="section-title" id="interests-title">Interests</h2>
       </div>
-    </div>
-    <div class="interests-row">
-      {% for i in profile.interests %}
-        <span class="interest">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>
-          {{ i }}
-        </span>
-      {% endfor %}
-    </div>
-  </section>
-
-  <!-- ============ contact ============ -->
-  <section class="section reveal" id="contact" aria-labelledby="contact-title">
-    <div class="contact-card">
-      <span class="eyebrow">Contact</span>
-      <h2 class="contact-title" id="contact-title">Let's build something <em class="serif-italic">useful.</em></h2>
-      <p class="lead">
-        I'm open to collaborations, open-source work, and interesting problems. The fastest way to reach me
-        is GitHub or Discord — no contact form, no fake inbox.
+      <div class="repos">
+        {% for r in github.repos %}
+          <a class="repo" href="{{ r.html_url }}" target="_blank" rel="noopener noreferrer">
+            <span class="repo-name">{{ r.name }}</span>
+            <span class="repo-meta">
+              {% if r.language %}<span>{{ r.language }}</span>{% endif %}
+              <span>★ {{ r.stars }}</span>
+            </span>
+          </a>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="gh-fallback">
+        Live GitHub stats are temporarily unavailable. The profile and projects are still linked below —
+        this section fills in automatically when the public API responds.
       </p>
-      <div class="contact-links">
-        <a class="contact-link" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>
-          <span>
-            <span class="contact-link-name">GitHub</span><br>
-            <span class="contact-link-handle">@Tarun450</span>
-          </span>
-        </a>
-        <a class="contact-link" href="{{ profile.links.discord }}" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.6 9.6 0 0 1-3.3-.6L3 21l1.7-4.5A8.4 8.4 0 1 1 21 11.5z"/><path d="M8 10h.01M16 10h.01"/></svg>
-          <span>
-            <span class="contact-link-name">Discord</span><br>
-            <span class="contact-link-handle">Profile link</span>
-          </span>
-        </a>
-        <a class="contact-link" href="{{ profile.links.leetcode }}" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 3 6 11l4 4 8-8"/><path d="m10 15 3 3 8-8"/></svg>
-          <span>
-            <span class="contact-link-name">LeetCode</span><br>
-            <span class="contact-link-handle">Tarun_4509</span>
-          </span>
-        </a>
-      </div>
-    </div>
-  </section>
+      <a class="btn btn-line btn-sm" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer" style="align-self: flex-start;">
+        Open github.com/Tarun450
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+      </a>
+    {% endif %}
+  </div>
+</section>
 
-</div>
+<!-- ============ learning ============ -->
+<section class="sec reveal" id="learning" aria-labelledby="learning-title">
+  <div class="sec-head">
+    <span class="sec-no" aria-hidden="true">06</span>
+    <div class="sec-title-group">
+      <h2 class="sec-h" id="learning-title">Learning journey</h2>
+      <p class="sec-sub">What I'm actively working through right now.</p>
+    </div>
+  </div>
+  <div class="learn">
+    {% for l in profile.learning %}
+      <div class="learn-item">
+        <span class="chip {% if l.status == 'building' %}chip-good{% elif l.status == 'learning' %}chip-warn{% else %}chip-info{% endif %}">{{ l.status }}</span>
+        <span class="learn-topic">{{ l.topic }}</span>
+        <span class="learn-note">{{ l.note }}</span>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============ interests ============ -->
+<section class="sec reveal" id="interests" aria-labelledby="interests-title">
+  <div class="sec-head">
+    <span class="sec-no" aria-hidden="true">07</span>
+    <div class="sec-title-group">
+      <h2 class="sec-h" id="interests-title">Interests</h2>
+    </div>
+  </div>
+  <div class="interests">
+    {% for i in profile.interests %}
+      <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>{{ i }}</span>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ============ contact ============ -->
+<section class="sec reveal" id="contact" aria-labelledby="contact-title">
+  <div class="contact">
+    <span class="eyebrow">Contact</span>
+    <h2 class="contact-title" id="contact-title">Let's build something <em>useful.</em></h2>
+    <p class="contact-lede">
+      I'm open to collaborations, open-source work, and interesting problems. The fastest way to reach me
+      is GitHub or Discord — no contact form, no fake inbox.
+    </p>
+    <div class="contact-links">
+      <a class="clink" href="{{ profile.links.github }}" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>
+        <span>
+          <span class="clink-name">GitHub</span><br>
+          <span class="clink-handle">@Tarun450</span>
+        </span>
+      </a>
+      <a class="clink" href="{{ profile.links.discord }}" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.6 9.6 0 0 1-3.3-.6L3 21l1.7-4.5A8.4 8.4 0 1 1 21 11.5z"/><path d="M8 10h.01M16 10h.01"/></svg>
+        <span>
+          <span class="clink-name">Discord</span><br>
+          <span class="clink-handle">Profile link</span>
+        </span>
+      </a>
+      <a class="clink" href="{{ profile.links.leetcode }}" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 3 6 11l4 4 8-8"/><path d="m10 15 3 3 8-8"/></svg>
+        <span>
+          <span class="clink-name">LeetCode</span><br>
+          <span class="clink-handle">Tarun_4509</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
 {% endblock %}

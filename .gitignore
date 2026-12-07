@@ -14,3 +14,8 @@ Thumbs.db
 # NOTE: data/*.json is intentionally NOT ignored — the committed
 # activity.json / tracker.json / visitors.json are what the deployed
 # site renders. Committing a fresh activity.json is the "daily upload".
+
+# Local tooling / generated preview artifacts (not deployed)
+node_modules/
+.taste-skill/
+preview/shots/

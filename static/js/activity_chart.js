@@ -5,10 +5,10 @@
   var range = "30";
 
   var SERIES = {
-    keys: "#f59e0b",
-    lines: "#3b82f6",
-    hours: "#8b5cf6",
-    coding: "#10b981"
+    keys: "#a33311",
+    lines: "#274b8c",
+    hours: "#7a4a05",
+    coding: "#1b5a42"
   };
 
   function cssVar(name) {
@@ -50,6 +50,15 @@
 
   function applyTheme() {
     if (!chart) return;
+    SERIES.keys = cssVar("--accent") || SERIES.keys;
+    SERIES.lines = cssVar("--info") || SERIES.lines;
+    SERIES.hours = cssVar("--warn") || SERIES.hours;
+    SERIES.coding = cssVar("--good") || SERIES.coding;
+    chart.data.datasets[0].pointBackgroundColor = SERIES.keys;
+    chart.data.datasets[0].pointBorderColor = SERIES.keys;
+    chart.data.datasets[1].borderColor = SERIES.lines;
+    chart.data.datasets[2].borderColor = SERIES.hours;
+    chart.data.datasets[3].borderColor = SERIES.coding;
     var text = cssVar("--ink");
     var muted = cssVar("--muted");
     var grid = cssVar("--line");
@@ -102,6 +111,10 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    if (typeof Chart !== "undefined") {
+      Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+      Chart.defaults.font.size = 11;
+    }
     var canvas = document.getElementById("activityChart");
     if (!canvas || typeof Chart === "undefined") return;
     if (typeof initialDaysData === "undefined" || !initialDaysData.length) return;
