@@ -1,5 +1,16 @@
 {
   "scan_root": "C:/Users/tarun/Documents",
   "authors": ["tharuntripuragiri@gmail.com"],
-  "timezone": "Asia/Kolkata"
+  "timezone": "Asia/Kolkata",
+  "tools": ["VS Code", "Antigravity", "Unsloth", "OpenCode", "Android Studio"],
+  "tool_title_rules": {
+    "unsloth": "Unsloth",
+    "opencode": "OpenCode"
+  },
+  "app_aliases": {
+    "antigravity ide.exe": "Antigravity",
+    "antigravity.exe": "Antigravity",
+    "antigravity ide": "Antigravity"
+  },
+  "coding_apps": ["Antigravity"]
 }

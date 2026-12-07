@@ -19,7 +19,9 @@ Optional config: data/tracker.json
       "scan_root": "C:/Users/you/code",
       "timezone": "Asia/Kolkata",
       "coding_apps": ["Fleet", "Zed"],
-      "app_aliases": { "zed.exe": "Zed" }
+      "app_aliases": { "zed.exe": "Zed" },
+      "tools": ["VS Code", "OpenCode"],
+      "tool_title_rules": { "unsloth": "Unsloth" }
     }
 
 Every key is optional; without it the script auto-discovers git repos under
@@ -166,15 +168,19 @@ def split_by_day(start: datetime, end: datetime, tz) -> list[tuple[date, float]]
     return pieces
 
 
-def clip(events: list[tuple[float, float, object]],
-         active: list[tuple[float, float]] | None) -> list[tuple[float, float, object]]:
-    """Intersect events with active (not-AFK) intervals. None means always active."""
+def clip(events: list[tuple], active: list[tuple[float, float]] | None) -> list[tuple]:
+    """Intersect events with active (not-AFK) intervals. None means always active.
+
+    Events are tuples of (start, end, *payload) and stay in that shape.
+    """
     if active is None:
         return events
     events = sorted(events, key=lambda e: e[0])
-    out: list[tuple[float, float, object]] = []
+    out: list[tuple] = []
     j = 0
-    for start, end, payload in events:
+    for event in events:
+        start, end = event[0], event[1]
+        payload = event[2:]
         while j < len(active) and active[j][1] <= start:
             j += 1
         k = j
@@ -183,7 +189,7 @@ def clip(events: list[tuple[float, float, object]],
             overlap_start = max(start, a_start)
             overlap_end = min(end, a_end)
             if overlap_end > overlap_start:
-                out.append((overlap_start, overlap_end, payload))
+                out.append((overlap_start, overlap_end, *payload))
             k += 1
     return out
 
@@ -246,7 +252,9 @@ def aw_events(base: str, bucket_id: str, start: datetime, end: datetime) -> list
 
 
 def collect_activitywatch(base: str, start: datetime, end: datetime, tz,
-                          coding_apps: set[str], aliases: dict[str, str]):
+                          coding_apps: set[str], aliases: dict[str, str],
+                          tool_filter: set[str] | None = None,
+                          title_rules: dict[str, str] | None = None):
     buckets = aw_buckets(base)
 
     window_buckets = [b for b in buckets.values() if b.get("type") == "currentwindow"]
@@ -257,7 +265,7 @@ def collect_activitywatch(base: str, start: datetime, end: datetime, tz,
     ]
 
     # --- window events (app + title)
-    windows: list[tuple[float, float, str]] = []
+    windows: list[tuple[float, float, str, str]] = []
     for bucket in window_buckets:
         for event in aw_events(base, bucket["id"], start, end):
             try:
@@ -267,10 +275,12 @@ def collect_activitywatch(base: str, start: datetime, end: datetime, tz,
                 continue
             if duration <= 0:
                 continue
-            app = normalise_app((event.get("data") or {}).get("app", ""), aliases)
+            data = event.get("data") or {}
+            app = normalise_app(data.get("app", ""), aliases)
+            title = str(data.get("title") or "")
             windows.append((event_start.timestamp(),
                             event_start.timestamp() + duration,
-                            app))
+                            app, title))
 
     # --- AFK intervals (not-afk only)
     active: list[tuple[float, float]] | None = None
@@ -314,7 +324,7 @@ def collect_activitywatch(base: str, start: datetime, end: datetime, tz,
             ):
                 active_by_day[day] += seconds
     else:
-        for event_start, event_end, _app in windows:
+        for event_start, event_end, _app, _title in windows:
             for day, seconds in split_by_day(
                 datetime.fromtimestamp(event_start, tz),
                 datetime.fromtimestamp(event_end, tz),
@@ -325,13 +335,25 @@ def collect_activitywatch(base: str, start: datetime, end: datetime, tz,
     tool_seconds: dict[date, dict[str, float]] = defaultdict(lambda: defaultdict(float))
     coding_seconds: dict[date, float] = defaultdict(float)
 
-    for event_start, event_end, app in clip(windows, active):
+    def tool_name(app: str, title: str) -> str:
+        """Map a window to the tool we show. Title rules win (Unsloth runs in a browser)."""
+        low = title.lower()
+        for needle, label in (title_rules or {}).items():
+            if needle in low:
+                return label
+        return app
+
+    for event_start, event_end, app, title in clip(windows, active):
+        name = tool_name(app, title)
+        if tool_filter is not None and name not in tool_filter:
+            name = None
         for day, seconds in split_by_day(
             datetime.fromtimestamp(event_start, tz),
             datetime.fromtimestamp(event_end, tz),
             tz,
         ):
-            tool_seconds[day][app] += seconds
+            if name is not None:
+                tool_seconds[day][name] += seconds
             if app in coding_apps:
                 coding_seconds[day] += seconds
 
@@ -468,7 +490,9 @@ def git_activity(repos: list[Path], start: date, end: date, tz, authors: list[st
 
 def build_payload(days: int, aw_url: str, repos: list[Path], tz,
                   coding_apps: set[str], aliases: dict[str, str],
-                  authors: list[str]) -> dict:
+                  authors: list[str],
+                  tool_filter: set[str] | None = None,
+                  title_rules: dict[str, str] | None = None) -> dict:
     end_day = date.today()
     start_day = end_day - timedelta(days=days - 1)
     start_dt = datetime.combine(start_day, time.min, tz)
@@ -478,7 +502,7 @@ def build_payload(days: int, aw_url: str, repos: list[Path], tz,
         aw_url,
         start_dt.astimezone(tz),
         end_dt.astimezone(tz),
-        tz, coding_apps, aliases,
+        tz, coding_apps, aliases, tool_filter, title_rules,
     )
     git_lines, git_langs, skipped = git_activity(repos, start_day, end_day, tz, authors)
 
@@ -581,6 +605,7 @@ def main() -> int:
     parser.add_argument("--days", type=int, default=365, help="days of history (default: 365)")
     parser.add_argument("--dry-run", action="store_true", help="print the summary, write nothing")
     parser.add_argument("--allow-empty", action="store_true", help="write even if no activity was found")
+    parser.add_argument("--tools", help="comma-separated tool whitelist, e.g. \"VS Code,OpenCode\"")
     parser.add_argument("--out", type=Path, default=OUT, help="output file (default: data/activity.json)")
     args = parser.parse_args()
 
@@ -589,6 +614,15 @@ def main() -> int:
 
     aliases = {str(k).lower(): v for k, v in (config.get("app_aliases") or {}).items()}
     coding_apps = set(CODING_APPS) | {str(a) for a in (config.get("coding_apps") or [])}
+
+    raw_tools = args.tools if args.tools else config.get("tools")
+    if isinstance(raw_tools, str):
+        raw_tools = raw_tools.split(",")
+    tool_filter = {str(t).strip() for t in (raw_tools or []) if str(t).strip()} or None
+    title_rules = {
+        str(k).lower(): str(v)
+        for k, v in (config.get("tool_title_rules") or {}).items()
+    }
 
     repos = [Path(p).expanduser() for p in (args.repo or config.get("repos") or [])]
     if not repos:
@@ -606,7 +640,7 @@ def main() -> int:
     try:
         result = build_payload(
             max(1, args.days), args.aw_url.rstrip("/"), repos, tz, coding_apps, aliases,
-            authors,
+            authors, tool_filter, title_rules,
         )
     except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError) as exc:
         print(f"! ActivityWatch is not reachable at {args.aw_url}  ({exc})")

@@ -117,7 +117,7 @@ and the page switches to a green "Live" chip automatically.
    this folder.
 
 Useful flags: `--days 365`, `--dry-run`, `--repo PATH` (repeatable), `--scan-root PATH`,
-`--aw-url URL`, `--out FILE`.
+`--aw-url URL`, `--tools "VS Code,OpenCode"`, `--out FILE`.
 
 If ActivityWatch is not running, the script **exits without writing**, so the site never
 shows invented numbers. If it finds no activity at all, it also refuses unless you pass
@@ -132,7 +132,9 @@ shows invented numbers. If it finds no activity at all, it also refuses unless y
   "authors": ["you@example.com"],
   "timezone": "Asia/Kolkata",
   "coding_apps": ["Zed", "Fleet"],
-  "app_aliases": { "zed.exe": "Zed" }
+  "app_aliases": { "zed.exe": "Zed" },
+  "tools": ["VS Code", "Antigravity", "Unsloth", "OpenCode", "Android Studio"],
+  "tool_title_rules": { "unsloth": "Unsloth", "opencode": "OpenCode" }
 }
 ```
 
@@ -142,6 +144,15 @@ filter their lines would be counted as yours. It defaults to your `git config us
 
 `coding_apps` extends the built-in editor/terminal list used for "coding time"; `app_aliases`
 maps executable names to friendly labels.
+
+`tools` is a whitelist for the "Time per tool" list on the day cards and day modal. When set,
+every other app (browser, explorer, chat…) is dropped and only those names are written to
+`data/activity.json`. Leave it out to show the top 5 apps of every day instead.
+
+`tool_title_rules` maps a window-title substring to a tool name. This is what lets tools that run
+inside another window show up on their own: Unsloth in a browser tab, OpenCode in a terminal.
+The rule is checked before the app name, and then the whitelist is applied. Override the
+whitelist per run with `--tools "VS Code,Android Studio"`.
 
 ### How each number is produced
 

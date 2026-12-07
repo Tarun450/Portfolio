@@ -1,195 +1,212 @@
 {% extends "base.html" %}
 
-{% block page_css %}{% endblock %}
+{% block page_css %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/activity.css') }}">
+{% endblock %}
 
 {% block content %}
 {% set is_demo = activity.get('demo', true) %}
-{% set status_kind = {'Building': 'good', 'Exploring': 'warn', 'Planned': 'warn', 'Completed': 'info', 'Learning': 'info'} %}
-{% set active_label = 'active day' if activity.summary.active_days == 1 else 'active days' %}
+<div class="page">
 
-<header class="page-head">
-  <div class="page-head-main">
-    <span class="eyebrow">Activity</span>
-    <h1 class="page-title">What I'm actually doing</h1>
-    <p class="page-sub">
-      Coding telemetry, DSA progress, and AI-tool experiments — with a clear label on what's live
-      and what's sample data.
-    </p>
-  </div>
-  <div class="page-head-side">
+  <header class="activity-head">
+    <div>
+      <span class="eyebrow">Activity</span>
+      <h1 class="page-title">What I'm actually doing</h1>
+      <p class="page-sub" style="margin-top: 8px;">
+        Coding telemetry, DSA progress, and AI-tool experiments — with a clear label on what's live
+        and what's sample data.
+      </p>
+    </div>
     {% if is_demo %}
-      <span class="chip chip-warn">Demo data</span>
+      <span class="chip chip-amber">Demo data</span>
     {% elif can_sync %}
-      <span class="chip chip-good"><span class="chip-dot" aria-hidden="true"></span>Live · ActivityWatch + git</span>
-      <button type="button" class="btn btn-line btn-sm" data-sync-activity>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
-        <span data-sync-label>Refresh data</span>
-      </button>
+      <div class="activity-actions">
+        <span class="chip chip-accent"><span class="chip-dot" aria-hidden="true"></span>Live · ActivityWatch + git</span>
+        <button type="button" class="sync-btn" data-sync-activity>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
+          <span data-sync-label>Refresh data</span>
+        </button>
+      </div>
     {% else %}
-      <span class="chip chip-good"><span class="chip-dot" aria-hidden="true"></span>Live · ActivityWatch + git</span>
-      <span class="sync-note">Updated {{ activity.generated }}</span>
+      <div class="activity-actions">
+        <span class="chip chip-accent"><span class="chip-dot" aria-hidden="true"></span>Live · ActivityWatch + git</span>
+        <span class="sync-note">Updated {{ activity.generated }}</span>
+      </div>
     {% endif %}
-  </div>
-</header>
+  </header>
 
-<div class="stats reveal">
-  <div class="stat">
-    <span class="stat-k">Active time</span>
-    <span class="stat-v">{{ activity.summary.hours }}<small>h</small></span>
-    <span class="stat-sub">Last 30 days · {{ activity.summary.active_days }} {{ active_label }}</span>
-  </div>
-  <div class="stat">
-    <span class="stat-k">Coding time</span>
-    <span class="stat-v">{{ activity.summary.coding_hours }}<small>h</small></span>
-    <span class="stat-sub">Last 30 days · focused editor time</span>
-  </div>
-  <div class="stat">
-    <span class="stat-k">Keys pressed</span>
-    <span class="stat-v">{{ "{:,}".format(activity.summary.keys_pressed) }}</span>
-    <span class="stat-sub">Last 30 days</span>
-  </div>
-  <div class="stat">
-    <span class="stat-k">Lines written</span>
-    <span class="stat-v">{{ "{:,}".format(activity.summary.lines) }}</span>
-    <span class="stat-sub">Last 30 days</span>
-  </div>
-</div>
-
-<div class="folder reveal">
-  <div class="folder-nav" role="tablist" aria-label="Activity sections">
-    <button class="folder-tab" role="tab" id="tab-coding" aria-controls="panel-coding" aria-selected="true" tabindex="0">Coding activity</button>
-    <button class="folder-tab" role="tab" id="tab-dsa" aria-controls="panel-dsa" aria-selected="false" tabindex="-1">DSA</button>
-    <button class="folder-tab" role="tab" id="tab-opencode" aria-controls="panel-opencode" aria-selected="false" tabindex="-1">OpenCode</button>
+  <div class="stat-tiles reveal">
+    <div class="stat-tile">
+      <span class="stat-label">Active time</span>
+      <span class="stat-value">{{ activity.summary.hours }}<span style="font-size:.45em; color:var(--muted);">h</span></span>
+      <span class="stat-sub">Last 30 days · {{ activity.summary.active_days }} active day{{ "" if activity.summary.active_days == 1 else "s" }}</span>
+    </div>
+    <div class="stat-tile">
+      <span class="stat-label">Coding time</span>
+      <span class="stat-value">{{ activity.summary.coding_hours }}<span style="font-size:.45em; color:var(--muted);">h</span></span>
+      <span class="stat-sub">Last 30 days · focused editor time</span>
+    </div>
+    <div class="stat-tile">
+      <span class="stat-label">Keys pressed</span>
+      <span class="stat-value">{{ "{:,}".format(activity.summary.keys_pressed) }}</span>
+      <span class="stat-sub">Last 30 days</span>
+    </div>
+    <div class="stat-tile">
+      <span class="stat-label">Lines written</span>
+      <span class="stat-value">{{ "{:,}".format(activity.summary.lines) }}</span>
+      <span class="stat-sub">Last 30 days</span>
+    </div>
   </div>
 
-  <div class="fpanels">
-    <!-- ================= coding ================= -->
-    <section class="fpanel" role="tabpanel" id="panel-coding" aria-labelledby="tab-coding" tabindex="0">
-      <div class="hm-card card">
-        <div class="hm-head">
-          <span class="hm-title">Daily heatmap</span>
-          <span class="hm-legend" aria-hidden="true">
-            Less
-            <span class="hm-cell" data-level="0"></span><span class="hm-cell" data-level="1"></span><span class="hm-cell" data-level="2"></span><span class="hm-cell" data-level="3"></span><span class="hm-cell" data-level="4"></span>
-            More
-          </span>
-        </div>
+  <div class="folder reveal">
+    <div class="folder-nav" role="tablist" aria-label="Activity sections">
+      <button class="folder-tab" role="tab" id="tab-coding" aria-controls="panel-coding" aria-selected="true" tabindex="0">Coding activity</button>
+      <button class="folder-tab" role="tab" id="tab-dsa" aria-controls="panel-dsa" aria-selected="false" tabindex="-1">DSA</button>
+      <button class="folder-tab" role="tab" id="tab-opencode" aria-controls="panel-opencode" aria-selected="false" tabindex="-1">OpenCode</button>
+    </div>
 
-        {% if heatmap.weeks %}
-          <div class="hm-scroll">
-            <div class="hm-inner">
-              <div class="hm-months" aria-hidden="true">
-                {% for m in heatmap.months %}
-                  <span class="hm-month" style="width: {{ m.span * 14 }}px">{{ m.label }}</span>
-                {% endfor %}
-              </div>
-              <div class="hm-grid" role="group" aria-label="Daily coding activity, darker means more keys and lines">
-                {% for week in heatmap.weeks %}
-                  <div class="hm-week">
-                    {% for day in week %}
-                      {% if day %}
-                        <button type="button"
-                                class="hm-cell{{ ' has-detail' if day.level > 0 }}"
-                                data-level="{{ day.level }}"
-                                data-date="{{ day.date }}"
-                                data-time="{{ day.hours_label }} active"
-                                data-long-date="{{ day.long_date }}"
-                                aria-label="{{ day.long_date }}: {{ day.hours_label }} active, {{ day.keys_pressed }} keys, {{ day.lines }} lines"
-                                tabindex="-1"></button>
-                      {% else %}
-                        <span class="hm-cell" style="visibility: hidden;"></span>
-                      {% endif %}
-                    {% endfor %}
-                  </div>
-                {% endfor %}
-              </div>
-            </div>
+    <div class="fpanels">
+      <!-- ================= coding ================= -->
+      <section class="fpanel" role="tabpanel" id="panel-coding" aria-labelledby="tab-coding" tabindex="0">
+        <div class="hm-card card">
+          <div class="hm-head">
+            <span class="hm-title">Daily heatmap</span>
+            <span class="hm-legend" aria-hidden="true">
+              Less
+              <span class="hm-cell" data-level="0"></span>
+              <span class="hm-cell" data-level="1"></span>
+              <span class="hm-cell" data-level="2"></span>
+              <span class="hm-cell" data-level="3"></span>
+              <span class="hm-cell" data-level="4"></span>
+              More
+            </span>
           </div>
-          <div class="hm-caption" hidden></div>
-          <div class="hm-tip" hidden></div>
-        {% else %}
-          <p class="hm-empty">
-            No activity recorded yet. Install <a href="https://activitywatch.net/downloads/" target="_blank" rel="noopener noreferrer">ActivityWatch</a>,
-            let it run, then sync with <code>python scripts/sync_activity.py</code>.
-          </p>
-        {% endif %}
-      </div>
 
-      <div class="chart-card card">
-        <div class="chart-head">
-          <span class="chart-title">Trend</span>
-          <div class="ranges" role="group" aria-label="Chart range">
-            <button type="button" class="range-pill" data-range="30" aria-pressed="true">30d</button>
-            <button type="button" class="range-pill" data-range="90" aria-pressed="false">90d</button>
-            <button type="button" class="range-pill" data-range="all" aria-pressed="false">All</button>
-          </div>
-        </div>
-        <div class="chart-wrap">
-          <canvas id="activityChart" aria-label="Line chart of keys pressed, lines written, hours and coding hours" role="img"></canvas>
-        </div>
-      </div>
-
-      <div class="idx-carousel">
-        <div class="idx-head">
-          <span class="chart-title">Latest day cards</span>
-          <div class="idx-arrows">
-            <button class="idx-arrow idx-arrow--prev" type="button" aria-label="Previous day card">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
-            </button>
-            <button class="idx-arrow idx-arrow--next" type="button" aria-label="Next day card">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-            </button>
-          </div>
-        </div>
-        <div class="idx-cards">
-          {% for d in latest %}
-            <article class="idx-card">
-              <header class="idx-strip">
-                <span class="mono">{{ d.date }}</span>
-                <span>{{ d.weekday }}</span>
-              </header>
-              <div class="idx-body">
-                <ul class="day-list">
-                  <li>Active for <span class="mono">{{ d.hours }}h</span>.</li>
-                  <li>Coding for <span class="mono">{{ d.coding_hours }}h</span>.</li>
-                  <li>Pressed <span class="mono">{{ d.keys_pressed|int }}</span> keys.</li>
-                  <li>Wrote <span class="mono">{{ d.lines|int }}</span> lines.</li>
-                </ul>
-                {% if d.tools %}
-                  <div class="tool-breakdown">
-                    <div class="tool-title">Time per tool</div>
-                    <ul class="tool-list">
-                      {% for t in d.tools[:4] %}
-                        <li><span class="tool-name">{{ t.name }}</span><span class="tool-time mono">{{ t.label }}</span></li>
+          {% if heatmap.weeks %}
+            <div class="hm-scroll">
+              <div class="hm-inner">
+                <div class="hm-months" aria-hidden="true">
+                  {% for m in heatmap.months %}
+                    <span class="hm-month" style="width: {{ m.span * 18 }}px">{{ m.label }}</span>
+                  {% endfor %}
+                </div>
+                <div class="hm-grid" role="group" aria-label="Daily coding activity, darker means more keys and lines">
+                  {% for week in heatmap.weeks %}
+                    <div class="hm-week">
+                      {% for day in week %}
+                        {% if day %}
+                          <button type="button"
+                                  class="hm-cell {{ 'has-detail' if day.level > 0 }}"
+                                  data-level="{{ day.level }}"
+                                  data-date="{{ day.date }}"
+                                  data-time="{{ day.hours_label }} active"
+                                  data-long-date="{{ day.long_date }}"
+                                  aria-label="{{ day.long_date }}: {{ day.hours_label }} active, {{ day.keys_pressed }} keys, {{ day.lines }} lines"
+                                  tabindex="-1"></button>
+                        {% else %}
+                          <span class="hm-cell" style="visibility: hidden;"></span>
+                        {% endif %}
                       {% endfor %}
-                    </ul>
-                  </div>
-                {% endif %}
-                <div style="margin-top: 12px;">
-                  <button type="button" class="hm-view" data-open-day="{{ d.date }}">View day</button>
+                    </div>
+                  {% endfor %}
                 </div>
               </div>
-            </article>
-          {% endfor %}
+            </div>
+          {% else %}
+            <p class="hm-empty">
+              No activity recorded yet. Install <a href="https://activitywatch.net/downloads/" target="_blank" rel="noopener noreferrer">ActivityWatch</a>,
+              let it run, then sync with <code>python scripts/sync_activity.py</code>.
+            </p>
+          {% endif %}
+
+          <div class="hm-caption" hidden></div>
+          <div class="hm-tip" hidden></div>
         </div>
-      </div>
 
-      <p class="note">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
-        <span>
-          Synced {{ activity.generated }} from ActivityWatch and local git history — hours and tools from
-          your desktop activity, lines from your commits. It refreshes automatically when this page is
-          opened (or run <code>python scripts/sync_activity.py</code>).
-        </span>
-      </p>
-    </section>
+        <div class="chart-card card">
+          <div class="chart-head">
+            <span class="chart-title">Trend</span>
+            <div class="range-pills" role="group" aria-label="Chart range">
+              <button type="button" class="range-pill" data-range="30" aria-pressed="true">30d</button>
+              <button type="button" class="range-pill" data-range="90" aria-pressed="false">90d</button>
+              <button type="button" class="range-pill" data-range="all" aria-pressed="false">All</button>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="activityChart" aria-label="Line chart of keys pressed, lines written, hours and coding hours" role="img"></canvas>
+          </div>
+        </div>
 
-    <!-- ================= DSA ================= -->
-    <section class="fpanel is-inactive" role="tabpanel" id="panel-dsa" aria-labelledby="tab-dsa" tabindex="0">
-      {% if dsa %}
+        <div class="idx-carousel">
+          <div class="idx-head">
+            <span class="chart-title">Latest day cards</span>
+            <div class="idx-arrows">
+              <button class="idx-arrow idx-arrow--prev" type="button" aria-label="Previous day card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>
+              </button>
+              <button class="idx-arrow idx-arrow--next" type="button" aria-label="Next day card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="idx-cards">
+            {% for d in latest %}
+              <article class="idx-card">
+                <header class="idx-strip">
+                  <span class="mono">{{ d.date }}</span>
+                  <span>{{ d.weekday }}</span>
+                </header>
+                <div class="idx-body">
+                  <ul class="day-list">
+                    <li>Active for <span class="mono">{{ d.hours }}h</span>.</li>
+                    <li>Coding for <span class="mono">{{ d.coding_hours }}h</span>.</li>
+                    <li>Pressed <span class="mono">{{ "{:,}".format(d.keys_pressed) }}</span> keys.</li>
+                    <li>Wrote <span class="mono">{{ "{:,}".format(d.lines) }}</span> lines.</li>
+                  </ul>
+                  {% if d.tools %}
+                    <div class="tool-breakdown">
+                      <div class="tool-title">Time per tool</div>
+                      <ul class="tool-list">
+                        {% for t in d.tools[:5] %}
+                          <li><span class="tool-name">{{ t.name }}</span><span class="tool-time mono">{{ t.label }}</span></li>
+                        {% endfor %}
+                      </ul>
+                    </div>
+                  {% endif %}
+                  <div style="margin-top: 12px;">
+                    <button type="button" class="hm-view" data-open-day="{{ d.date }}">View day</button>
+                  </div>
+                </div>
+              </article>
+            {% else %}
+              <p class="idx-empty">No active days yet — day cards appear once the tracker records a session.</p>
+            {% endfor %}
+          </div>
+        </div>
+
+        <p class="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          {% if is_demo %}
+            <span>
+              This dataset is generated demo data so the page can be designed and tested. Replace
+              <code>data/activity.json</code> with a real tracker export (ActivityWatch, WakaTime, or your own
+              agent) and the heatmap, chart, and day cards update automatically.
+            </span>
+          {% else %}
+            <span>
+              Synced {{ activity.generated }} from ActivityWatch and local git history — hours and tools from
+              your desktop activity, lines from your commits. It refreshes automatically when this page is
+              opened (or run <code>python scripts/sync_activity.py</code>).
+            </span>
+          {% endif %}
+        </p>
+      </section>
+
+      <!-- ================= DSA ================= -->
+      <section class="fpanel is-inactive" role="tabpanel" id="panel-dsa" aria-labelledby="tab-dsa" tabindex="0">
         <div class="dsa-grid">
           <div class="dsa-main">
-            <span class="mono muted">{{ dsa.platform }} · {{ dsa.username }}</span>
+            <span class="mono muted">LeetCode · {{ dsa.username }}</span>
             <div class="dsa-big">{{ dsa.reported_total }}<span>+</span></div>
             <p class="dsa-caption">problems solved — self-reported history</p>
 
@@ -199,15 +216,15 @@
                 <span>Goal {{ dsa.goal }}</span>
               </div>
               <div class="goal-track" role="progressbar" aria-valuemin="0" aria-valuemax="{{ dsa.goal }}" aria-valuenow="{{ dsa.reported_total }}" aria-label="LeetCode goal progress">
-                <div class="goal-fill" style="width: {{ (dsa.reported_total / dsa.goal * 100)|int }}%;"></div>
+                <div class="goal-fill" style="width: {{ (dsa.reported_total / dsa.goal * 100) | round(0, 'floor') }}%;"></div>
               </div>
             </div>
 
             <p class="dsa-caption">{{ dsa.focus }}</p>
 
-            <a class="btn btn-line btn-sm" href="{{ dsa.url }}" target="_blank" rel="noopener noreferrer">
+            <a class="btn btn-ghost btn-sm" href="{{ dsa.url }}" target="_blank" rel="noopener noreferrer" style="align-self: flex-start;">
               LeetCode profile
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
             </a>
           </div>
 
@@ -215,37 +232,37 @@
             <div class="topic-group">
               <span class="topic-label">Topics explored</span>
               <div class="topic-list">
-                {% for t in dsa.topics_done %}<span class="topic is-done">{{ t }}</span>{% endfor %}
+                {% for t in dsa.topics_done %}
+                  <span class="topic is-done">{{ t }}</span>
+                {% endfor %}
               </div>
             </div>
             <div class="topic-group">
               <span class="topic-label">Currently learning</span>
               <div class="topic-list">
-                {% for t in dsa.topics_learning %}<span class="topic is-learning">{{ t }}</span>{% endfor %}
+                {% for t in dsa.topics_learning %}
+                  <span class="topic is-learning">{{ t }}</span>
+                {% endfor %}
               </div>
             </div>
-            <p class="note">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+            <p class="note" style="margin-top: 4px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
               <span>{{ dsa.note }}</span>
             </p>
           </div>
         </div>
-      {% else %}
-        <p class="empty-state">No DSA data available. Connect LeetCode to populate this section.</p>
-      {% endif %}
-    </section>
+      </section>
 
-    <!-- ================= OpenCode ================= -->
-    <section class="fpanel is-inactive" role="tabpanel" id="panel-opencode" aria-labelledby="tab-opencode" tabindex="0">
-      {% if opencode %}
-        <p class="lead">{{ opencode.summary }}</p>
+      <!-- ================= OpenCode ================= -->
+      <section class="fpanel is-inactive" role="tabpanel" id="panel-opencode" aria-labelledby="tab-opencode" tabindex="0">
+        <p class="lead" style="max-width: 68ch;">{{ opencode.summary }}</p>
 
         <div class="oc-grid">
           {% for e in opencode.entries %}
             <article class="oc-card">
               <div class="oc-top">
                 <span class="mono muted">{{ e.kind }}</span>
-                <span class="chip chip-{{ status_kind.get(e.status, 'info') }}">{{ e.status }}</span>
+                <span class="chip {{ 'chip-accent' if e.status == 'Building' else ('chip-amber' if e.status in ['Exploring', 'Planned'] else 'chip-blue') }}">{{ e.status }}</span>
               </div>
               <h3 class="oc-title">{{ e.title }}</h3>
               <p class="oc-desc">{{ e.desc }}</p>
@@ -262,19 +279,18 @@
             {% for t in opencode.tools %}<span class="chip">{{ t }}</span>{% endfor %}
           </div>
         </div>
-      {% else %}
-        <p class="empty-state">No OpenCode data available.</p>
-      {% endif %}
-    </section>
+      </section>
+    </div>
   </div>
 </div>
 
+<!-- ================= day modal ================= -->
 <div class="tool-modal" id="toolModal" aria-hidden="true">
   <div class="tool-modal-card" role="dialog" aria-modal="true" aria-labelledby="toolModalTitle">
     <div class="tool-modal-head">
       <span id="toolModalTitle">Day card</span>
       <button class="tool-modal-close" type="button" aria-label="Close day card">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
     </div>
     <div class="tool-modal-body"></div>
