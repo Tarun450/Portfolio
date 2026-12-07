@@ -2,9 +2,9 @@
   "scan_root": "C:/Users/tarun/Documents",
   "authors": ["tharuntripuragiri@gmail.com"],
   "timezone": "Asia/Kolkata",
-  "tools": ["VS Code", "Antigravity", "Unsloth", "OpenCode", "Android Studio"],
+  "tools": ["VS Code", "Antigravity", "Unsloth AI Studio", "OpenCode", "Android Studio"],
   "tool_title_rules": {
-    "unsloth": "Unsloth",
+    "unsloth": "Unsloth AI Studio",
     "opencode": "OpenCode"
   },
   "app_aliases": {

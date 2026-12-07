@@ -133,8 +133,8 @@ shows invented numbers. If it finds no activity at all, it also refuses unless y
   "timezone": "Asia/Kolkata",
   "coding_apps": ["Zed", "Fleet"],
   "app_aliases": { "zed.exe": "Zed" },
-  "tools": ["VS Code", "Antigravity", "Unsloth", "OpenCode", "Android Studio"],
-  "tool_title_rules": { "unsloth": "Unsloth", "opencode": "OpenCode" }
+  "tools": ["VS Code", "Antigravity", "Unsloth AI Studio", "OpenCode", "Android Studio"],
+  "tool_title_rules": { "unsloth": "Unsloth AI Studio", "opencode": "OpenCode" }
 }
 ```
 
