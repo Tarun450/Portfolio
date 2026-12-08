@@ -1,33 +1,20 @@
 {
-  "generated": "2026-12-07",
-  "generated_at": "2026-12-07T21:47:08+05:30",
+  "generated": "2026-12-08",
+  "generated_at": "2026-12-08T21:34:32+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 9.9,
-    "coding_hours": 4.2,
-    "keys_pressed": 6912,
-    "lines": 25160,
-    "active_days": 3,
+    "hours": 11.9,
+    "coding_hours": 4.7,
+    "keys_pressed": 8736,
+    "lines": 27839,
+    "active_days": 4,
     "best_day": "2026-12-06"
   },
   "days": [
-    {
-      "date": "2025-12-08",
-      "weekday": "Mon",
-      "long_date": "December 8, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0
-    },
     {
       "date": "2025-12-09",
       "weekday": "Tue",
@@ -4854,12 +4841,12 @@
       "hours": 2.1,
       "hours_label": "2.1h",
       "coding_hours": 0.9,
-      "keys_pressed": 1515,
-      "lines": 5041,
+      "keys_pressed": 1519,
+      "lines": 5057,
       "tools": [
         {
           "name": "OpenCode",
-          "label": "36m"
+          "label": "37m"
         },
         {
           "name": "Antigravity",
@@ -4882,6 +4869,45 @@
         {
           "name": "JavaScript",
           "label": "17 lines"
+        }
+      ],
+      "level": 1
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "Tue",
+      "long_date": "December 8, 2026",
+      "hours": 2.0,
+      "hours_label": "2.0h",
+      "coding_hours": 0.5,
+      "keys_pressed": 1820,
+      "lines": 2663,
+      "tools": [
+        {
+          "name": "Antigravity",
+          "label": "30m"
+        },
+        {
+          "name": "Unsloth AI Studio",
+          "label": "8m"
+        },
+        {
+          "name": "VS Code",
+          "label": "1m"
+        },
+        {
+          "name": "OpenCode",
+          "label": "0m"
+        }
+      ],
+      "languages": [
+        {
+          "name": "HTML/CSS",
+          "label": "2,662 lines"
+        },
+        {
+          "name": "Python",
+          "label": "1 lines"
         }
       ],
       "level": 1
