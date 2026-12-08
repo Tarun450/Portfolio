@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" data-preview>
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,281 +11,556 @@
   <link rel="icon" href="../static/img/avatar.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,400..700;1,100..125,400..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,400..700;1,100..125,400..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
   <link rel="stylesheet" href="assets/style.css">
   <script>
     (function () {
       try {
         var t = localStorage.getItem("tt_theme");
         if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
-      } catch (e) {}
+      } catch (e) { }
       document.documentElement.classList.add("no-theme-transition");
       document.documentElement.classList.add("js");
     })();
   </script>
 </head>
+
 <body class="page-home">
-<a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-<div class="shell">
-  <aside class="rail">
-    <div class="me">
-      <img class="me-photo" src="../static/img/avatar.png" width="92" height="92" alt="Portrait of Tarun Tripuragiri">
-      <div>
-        <div class="me-name">Tarun Tripuragiri</div>
-        <div class="me-role">Student and Developer</div>
-      </div>
-      <button class="themebtn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
-        <span class="tt-sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></span>
-        <span class="tt-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
-      </button>
-    </div>
-
-    <div class="rail-block" aria-label="Currently">
-      <div class="rail-label">Currently</div>
-      <div class="rail-list">
-        <div class="rail-item">Learning dynamic programming</div>
-        <div class="rail-item">Redesigning Metrolist's UI</div>
-      </div>
-    </div>
-
-    <nav class="rail-nav" aria-label="Main">
-      <a class="rail-link active" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>Home</a><a class="rail-link" href="projects.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Projects</a><a class="rail-link" href="activity.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Activity</a><a class="rail-link" href="index.html#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="m4 7 8 6 8-6"/></svg>Contact</a><a class="rail-link" href="https://github.com/Tarun450" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>GitHub<span class="rail-arrow" aria-hidden="true">↗</span></a>
-    </nav>
-
-    <div class="rail-foot" aria-label="Visitors" title="Visitors">
-      <span class="vc-eye" aria-hidden="true"></span>
-      <span data-visitor-count>–</span>
-    </div>
-  </aside>
-  <main class="main" id="main">
-
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-main enter">
-        <div><span class="eyebrow">Portfolio — 2026</span></div>
-        <h1 class="hero-name" id="hero-title">Tarun <br><em>Tripuragiri</em></h1>
-        <p class="hero-lede">I'm a Computer Science Engineering student who likes building things that actually get used — web apps, Android experiments, and AI-powered workflows. I learn by taking projects apart, understanding how they work, and shipping small improvements.</p>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="projects.html">View projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn-line" href="#contact">Get in touch</a>
-          <a class="btn btn-line btn-icon" href="https://github.com/Tarun450" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg><span class="btn-icon-label">GitHub</span>
-          </a>
-        </div>
-      </div>
-
-      <dl class="facts enter enter-3">
-        <div class="fact"><dt class="fact-k">Based in</dt><dd class="fact-v">Andhra Pradesh, India</dd></div><div class="fact"><dt class="fact-k">Studying</dt><dd class="fact-v">B.Tech CSE · 3rd year</dd></div><div class="fact"><dt class="fact-k">Graduating</dt><dd class="fact-v">2028</dd></div>
-      </dl>
-
-      <div class="hero-side enter enter-2">
-        
-        <div class="console" role="img" aria-label="Terminal showing Tarun's profile summary">
-          <div class="console-bar">
-            <span class="cdot"></span><span class="cdot"></span><span class="cdot"></span>
-            <span class="console-title">tarun@portfolio:~</span>
-          </div>
-          <div class="console-body">
-            <div><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></div>
-            <div class="t-out">tarun — developer, CS student</div>
-            <div><span class="t-prompt">$</span> <span class="t-cmd">cat focus.txt</span></div>
-            <div class="t-out"><span class="t-key">web</span> · <span class="t-key">ai</span> · <span class="t-key">automation</span></div>
-            <div><span class="t-prompt">$</span> <span class="t-cmd">ls projects/</span></div>
-            <div class="t-out">scam-simulator/&nbsp; wifi-chat/</div>
-            <div class="t-out">metrolist/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; reddit-finder/</div>
-            <div class="t-out">n8n-android/&nbsp;&nbsp;&nbsp; olive-oak/</div>
-            <div><span class="t-prompt">$</span> <span class="t-cmd">open activity</span> <span class="t-cursor" aria-hidden="true"></span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec reveal" id="about" aria-labelledby="about-title">
-      <div class="sec-head">
-        <span class="sec-no" aria-hidden="true">01</span>
-        <div class="sec-title-group">
-          <h2 class="sec-h" id="about-title">About</h2>
-        </div>
-      </div>
-
-      <div class="about">
+  <div class="shell">
+    <aside class="rail">
+      <div class="me">
+        <img class="me-photo" src="../static/img/avatar.png" width="92" height="92" alt="Portrait of Tarun Tripuragiri">
         <div>
-          <div class="prose">
-            <p>I started programming in 2023, mostly out of curiosity about how the software I used every day was put together. That curiosity turned into a habit: pick a project, build a small version of it, break it, and learn why it broke.</p><p>Most of my work sits where web development meets AI tooling. I've built Android experiments, automation workflows, and UI customizations of open-source apps. I'm comfortable reading unfamiliar codebases and changing them carefully rather than starting from zero.</p><p>I'm still early in this journey and I'd rather show honest progress than claim expertise. The projects below are real, the statuses are accurate, and the experiments section is clearly separated from finished work.</p>
-          </div>
-          <div class="tag-row" style="padding-top: 18px;">
-            <span class="chip">Full-stack web development</span><span class="chip">AI-powered applications</span><span class="chip">AI automation &amp; agents</span><span class="chip">Developer productivity tools</span><span class="chip">Open-source software</span><span class="chip">Android development</span>
-          </div>
+          <div class="me-name">Tarun Tripuragiri</div>
+          <div class="me-role">Student and Developer</div>
         </div>
-
-        <div class="spec">
-          <div class="spec-head">Education</div>
-          <div class="spec-school">Maharaj Vijayaram Gajapathi Raju College of Engineering (MVGR)</div>
-          <dl class="spec-rows">
-            <div class="spec-row"><dt class="spec-k">Degree</dt><dd class="spec-v">B.Tech, Computer Science and Engineering</dd></div>
-            <div class="spec-row"><dt class="spec-k">Year</dt><dd class="spec-v">3rd year</dd></div>
-            <div class="spec-row"><dt class="spec-k">Graduating</dt><dd class="spec-v">2028</dd></div>
-            <div class="spec-row"><dt class="spec-k">CGPA</dt><dd class="spec-v">7.15</dd></div>
-          </dl>
-        </div>
+        <button class="themebtn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <span class="tt-sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg></span>
+          <span class="tt-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg></span>
+        </button>
       </div>
-    </section>
 
-    <section class="sec reveal" id="skills" aria-labelledby="skills-title">
-      <div class="sec-head">
-        <span class="sec-no" aria-hidden="true">02</span>
-        <div class="sec-title-group">
-          <h2 class="sec-h" id="skills-title">Skills</h2>
-          <p class="sec-sub">Honest levels — what I can actually work with today, not a wish list.</p>
-        </div>
-      </div>
-      <div class="skills">
-        <div class="skillgroup">
-          <div class="sg-head">
-            <h3 class="sg-name">Languages</h3>
-            <span class="sg-count">8 items</span>
-          </div>
-          <ul class="sg-list"><li class="sg-row"><span class="sg-skill">Java</span><span class="sg-level" data-level="good">Good</span></li><li class="sg-row"><span class="sg-skill">C</span><span class="sg-level" data-level="good">good</span></li><li class="sg-row"><span class="sg-skill">Python</span><span class="sg-level" data-level="intermediate">intermediate</span></li><li class="sg-row"><span class="sg-skill">JavaScript</span><span class="sg-level" data-level="intermediate">intermediate</span></li><li class="sg-row"><span class="sg-skill">HTML</span><span class="sg-level" data-level="good">Good</span></li><li class="sg-row"><span class="sg-skill">CSS</span><span class="sg-level" data-level="good">Good</span></li><li class="sg-row"><span class="sg-skill">C++</span><span class="sg-level" data-level="intermediate">Intermediate</span></li><li class="sg-row"><span class="sg-skill">SQL</span><span class="sg-level" data-level="beginner">beginner</span></li></ul>
-        </div>
-        <div class="skillgroup">
-          <div class="sg-head">
-            <h3 class="sg-name">Frameworks &amp; web</h3>
-            <span class="sg-count">6 items</span>
-          </div>
-          <ul class="sg-list"><li class="sg-row"><span class="sg-skill">React</span><span class="sg-level" data-level="intermediate">intermediate</span></li><li class="sg-row"><span class="sg-skill">Node.js</span><span class="sg-level" data-level="intermediate">intermediate</span></li><li class="sg-row"><span class="sg-skill">Tailwind CSS</span><span class="sg-level" data-level="intermediate">intermediate</span></li><li class="sg-row"><span class="sg-skill">REST APIs</span><span class="sg-level" data-level="beginner">Beginner</span></li><li class="sg-row"><span class="sg-skill">Firebase</span><span class="sg-level" data-level="beginner">Beginner</span></li><li class="sg-row"><span class="sg-skill">Android Studio</span><span class="sg-level" data-level="beginner">beginner</span></li></ul>
-        </div>
-        <div class="skillgroup">
-          <div class="sg-head">
-            <h3 class="sg-name">AI &amp; automation</h3>
-            <span class="sg-count">6 items</span>
-          </div>
-          <ul class="sg-list"><li class="sg-row"><span class="sg-skill">OpenCode</span><span class="sg-level" data-level="good">Good</span></li><li class="sg-row"><span class="sg-skill">Model Context Protocol</span><span class="sg-level" data-level="intermediate">Intermediate</span></li><li class="sg-row"><span class="sg-skill">n8n</span><span class="sg-level" data-level="good">Good</span></li><li class="sg-row"><span class="sg-skill">Hermes Agent</span><span class="sg-level" data-level="learning">learning</span></li><li class="sg-row"><span class="sg-skill">OmniRoute</span><span class="sg-level" data-level="good">Good</span></li><li class="sg-row"><span class="sg-skill">Cloudflare Workers AI</span><span class="sg-level" data-level="beginner">beginner</span></li></ul>
-        </div>
-        <div class="skillgroup">
-          <div class="sg-head">
-            <h3 class="sg-name">Tools &amp; platforms</h3>
-            <span class="sg-count">5 items</span>
-          </div>
-          <ul class="sg-list"><li class="sg-row"><span class="sg-skill">Git &amp; GitHub</span><span class="sg-level" data-level="good">Good</span></li><li class="sg-row"><span class="sg-skill">Linux / Termux</span><span class="sg-level" data-level="intermediate">Intermediate</span></li><li class="sg-row"><span class="sg-skill">Gradle</span><span class="sg-level" data-level="beginner">Beginner</span></li><li class="sg-row"><span class="sg-skill">VS Code</span><span class="sg-level" data-level="good">Good</span></li><li class="sg-row"><span class="sg-skill">Antigravity</span><span class="sg-level" data-level="good">Good</span></li></ul>
-        </div></div>
-    </section>
-
-    <section class="sec reveal" id="work" aria-labelledby="work-title">
-      <div class="sec-head">
-        <span class="sec-no" aria-hidden="true">03</span>
-        <div class="sec-title-group">
-          <h2 class="sec-h" id="work-title">Featured projects</h2>
-        </div>
-        <a class="sec-link" href="projects.html">All projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-      <div class="project-grid">
-        <article class="pcard reveal"><div class="pcard-media"><img src="../static/img/projects/scam.svg" alt="Preview artwork for Real-Time Scam Simulator" loading="lazy" width="640" height="400"></div><div class="pcard-body"><div class="pcard-top">  <span class="chip chip-good"><span class="chip-dot" aria-hidden="true"></span>Awarded</span>  <span class="pcard-year">2025</span></div><h3 class="pcard-title">Real-Time Scam Simulator</h3><p class="pcard-summary">An awareness tool that simulates digital arrest scams so people — especially elderly users — can recognise fraud techniques safely.</p><div class="tag-row"><span class="chip">Web interface</span><span class="chip">AI calls &amp; messages</span><span class="chip">Social engineering</span></div><div class="pcard-foot">  <div class="plinks"><span class="plink is-pending">Links pending</span></div>  <span class="chip">3rd place · Genz Pulse 2025</span></div></div></article><article class="pcard reveal"><div class="pcard-media"><img src="../static/img/projects/wifi.svg" alt="Preview artwork for WiFi Chat" loading="lazy" width="640" height="400"></div><div class="pcard-body"><div class="pcard-top">  <span class="chip chip-info"><span class="chip-dot" aria-hidden="true"></span>In progress</span>  <span class="pcard-year">2025</span></div><h3 class="pcard-title">WiFi Chat</h3><p class="pcard-summary">An Android messaging app that lets nearby devices talk over Wi-Fi Direct — no internet connection required.</p><div class="tag-row"><span class="chip">Android</span><span class="chip">Java</span><span class="chip">Wi-Fi Direct</span></div><div class="pcard-foot">  <div class="plinks"><a class="plink" href="https://github.com/Tarun450/wifi-chat" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>Code</a></div></div></div></article><article class="pcard reveal"><div class="pcard-media"><img src="../static/img/projects/metrolist.svg" alt="Preview artwork for Metrolist — UI Redesign" loading="lazy" width="640" height="400"></div><div class="pcard-body"><div class="pcard-top">  <span class="chip chip-info"><span class="chip-dot" aria-hidden="true"></span>In progress</span>  <span class="pcard-year">2026</span></div><h3 class="pcard-title">Metrolist — UI Redesign</h3><p class="pcard-summary">A customized fork of the open-source Metrolist music app, redesigned with a Spotify-inspired interface while keeping its backend intact.</p><div class="tag-row"><span class="chip">Android</span><span class="chip">Kotlin</span><span class="chip">Design systems</span></div><div class="pcard-foot">  <div class="plinks"><a class="plink" href="https://github.com/Tarun450/Metrolist" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>Code</a></div>  <span class="chip">Open source fork</span></div></div></article><article class="pcard reveal"><div class="pcard-media"><img src="../static/img/projects/reddit.svg" alt="Preview artwork for Reddit Opportunity Finder" loading="lazy" width="640" height="400"></div><div class="pcard-body"><div class="pcard-top">  <span class="chip chip-info"><span class="chip-dot" aria-hidden="true"></span>In progress</span>  <span class="pcard-year">2026</span></div><h3 class="pcard-title">Reddit Opportunity Finder</h3><p class="pcard-summary">An automation workflow that finds useful opportunities on Reddit, filters duplicates, and delivers results to Telegram and Google Sheets.</p><div class="tag-row"><span class="chip">n8n</span><span class="chip">AI processing</span><span class="chip">Telegram API</span><span class="chip">Google Sheets</span></div><div class="pcard-foot">  <div class="plinks"><a class="plink" href="https://github.com/Tarun450/reddit-oppurtunity-finder" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>Code</a></div></div></div></article><article class="pcard reveal"><div class="pcard-media"><img src="../static/img/projects/n8n.svg" alt="Preview artwork for n8n on Android" loading="lazy" width="640" height="400"></div><div class="pcard-body"><div class="pcard-top">  <span class="chip chip-warn"><span class="chip-dot" aria-hidden="true"></span>Experiment</span>  <span class="pcard-year">2026</span></div><h3 class="pcard-title">n8n on Android</h3><p class="pcard-summary">Running n8n automation workflows on an Android phone using Termux and a Debian proot environment.</p><div class="tag-row"><span class="chip">Termux</span><span class="chip">Debian proot</span><span class="chip">Node.js</span><span class="chip">n8n</span><span class="chip">MCP</span></div><div class="pcard-foot">  <div class="plinks"><a class="plink" href="https://github.com/Tarun450/N8N-on-Android" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>Code</a></div></div></div></article><article class="pcard reveal"><div class="pcard-media"><img src="../static/img/projects/olive.svg" alt="Preview artwork for Olive &amp; Oak — Menu Card" loading="lazy" width="640" height="400"></div><div class="pcard-body"><div class="pcard-top">  <span class="chip chip-good"><span class="chip-dot" aria-hidden="true"></span>Live</span>  <span class="pcard-year">2026</span></div><h3 class="pcard-title">Olive &amp; Oak — Menu Card</h3><p class="pcard-summary">A static restaurant menu website deployed on GitHub Pages — a real-world UI/UX demo and freelance portfolio piece.</p><div class="tag-row"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">GitHub Pages</span></div><div class="pcard-foot">  <div class="plinks"><a class="plink" href="https://tarun450.github.io/olive-oak-menu/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>Live</a><a class="plink" href="https://github.com/Tarun450/olive-oak-menu" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>Code</a></div>  <span class="chip">Live</span></div></div></article>
-      </div>
-    </section>
-
-    <section class="sec reveal" id="achievements" aria-labelledby="ach-title">
-      <div class="sec-head">
-        <span class="sec-no" aria-hidden="true">04</span>
-        <div class="sec-title-group">
-          <h2 class="sec-h" id="ach-title">Experience &amp; achievements</h2>
+      <div class="rail-block" aria-label="Currently">
+        <div class="rail-label">Currently</div>
+        <div class="rail-list">
+          <div class="rail-item">Learning dynamic programming</div>
+          <div class="rail-item">Local LLM command assistant</div>
         </div>
       </div>
 
-      <div class="split">
-        <div class="stack-left">
-          <div class="award">
-            <span class="award-kicker">Hackathon · 2025</span>
-            <div class="award-place">3<sup>rd</sup> place</div>
-            <h3 class="award-title">3rd Place — MVGR Genz Pulse Hackathon</h3>
-            <p class="award-detail">Team leader of a four-member team. Built the Real-Time Scam Simulator. Conducted in collaboration with HackerRank.</p>
-            <div class="tag-row">
-              <span class="chip chip-accent">Team lead</span>
-              <span class="chip">4 members</span>
-              <span class="chip">HackerRank</span>
-              <span class="chip">MVGR</span>
+      <nav class="rail-nav" aria-label="Main">
+        <a class="rail-link active" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 10.5 12 3l9 7.5" />
+            <path d="M5 9.5V21h14V9.5" />
+          </svg>Home</a><a class="rail-link" href="projects.html"><svg viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+          </svg>Projects</a><a class="rail-link" href="activity.html"><svg viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 12h4l3-8 4 16 3-8h4" />
+          </svg>Activity</a><a class="rail-link" href="index.html#contact"><svg viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 5h16v14H4z" />
+            <path d="m4 7 8 6 8-6" />
+          </svg>Contact</a><a class="rail-link" href="https://github.com/Tarun450" target="_blank"
+          rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <path
+              d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21" />
+          </svg>GitHub<span class="rail-arrow" aria-hidden="true">↗</span></a>
+      </nav>
+
+      <div class="rail-foot" aria-label="Visitors" title="Visitors">
+        <span class="vc-eye" aria-hidden="true"></span>
+        <span data-visitor-count>–</span>
+      </div>
+    </aside>
+    <main class="main" id="main">
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-main enter">
+          <div><span class="eyebrow">Portfolio — 2026</span></div>
+          <h1 class="hero-name" id="hero-title">Tarun <br><em>Tripuragiri</em></h1>
+          <p class="hero-lede">I'm a Computer Science Engineering student who likes building things that actually get
+            used — web apps, Android experiments, and AI-powered workflows. I learn by taking projects apart,
+            understanding how they work, and shipping small improvements.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="projects.html">View projects <svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg></a>
+            <a class="btn btn-line" href="#contact">Get in touch</a>
+            <a class="btn btn-line btn-icon" href="https://github.com/Tarun450" target="_blank"
+              rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                aria-hidden="true">
+                <path
+                  d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21" />
+              </svg><span class="btn-icon-label">GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <dl class="facts enter enter-3">
+          <div class="fact">
+            <dt class="fact-k">Based in</dt>
+            <dd class="fact-v">Andhra Pradesh, India</dd>
+          </div>
+          <div class="fact">
+            <dt class="fact-k">Studying</dt>
+            <dd class="fact-v">B.Tech CSE · 3rd year</dd>
+          </div>
+          <div class="fact">
+            <dt class="fact-k">Graduating</dt>
+            <dd class="fact-v">2028</dd>
+          </div>
+        </dl>
+
+        <div class="hero-side enter enter-2">
+
+          <div class="console" role="img" aria-label="Terminal showing Tarun's profile summary">
+            <div class="console-bar">
+              <span class="cdot"></span><span class="cdot"></span><span class="cdot"></span>
+              <span class="console-title">tarun@portfolio:~</span>
+            </div>
+            <div class="console-body">
+              <div><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></div>
+              <div class="t-out">tarun — developer, CS student</div>
+              <div><span class="t-prompt">$</span> <span class="t-cmd">cat focus.txt</span></div>
+              <div class="t-out"><span class="t-key">web</span> · <span class="t-key">ai</span> · <span
+                  class="t-key">automation</span></div>
+              <div><span class="t-prompt">$</span> <span class="t-cmd">ls projects/</span></div>
+              <div class="t-out">scam-simulator/&nbsp; wifi-chat/</div>
+              <div class="t-out">metrolist/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; reddit-finder/</div>
+              <div class="t-out">n8n-android/&nbsp;&nbsp;&nbsp; olive-oak/</div>
+              <div><span class="t-prompt">$</span> <span class="t-cmd">open activity</span> <span class="t-cursor"
+                  aria-hidden="true"></span></div>
             </div>
           </div>
+        </div>
+      </section>
 
+      <section class="sec reveal" id="about" aria-labelledby="about-title">
+        <div class="sec-head">
+          <span class="sec-no" aria-hidden="true">01</span>
+          <div class="sec-title-group">
+            <h2 class="sec-h" id="about-title">About</h2>
+          </div>
+        </div>
+
+        <div class="about">
           <div>
-            <span class="mono muted">Certifications</span>
-            <div class="certs">
-          <div class="cert">
-            <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.5 7 22l5-3 5 3-1.2-8.5"/></svg></span>
+            <div class="prose">
+              <p>I started programming in 2023, mostly out of curiosity about how the software I used every day was put
+                together. That curiosity turned into a habit: pick a project, build a small version of it, break it, and
+                learn why it broke.</p>
+              <p>Most of my work sits where web development meets AI tooling. I've built Android experiments, automation
+                workflows, and UI customizations of open-source apps. I'm comfortable reading unfamiliar codebases and
+                changing them carefully rather than starting from zero.</p>
+              <p>I'm still early in this journey and I'd rather show honest progress than claim expertise. The projects
+                below are real, the statuses are accurate, and the experiments section is clearly separated from
+                finished work.</p>
+            </div>
+            <div class="tag-row" style="padding-top: 18px;">
+              <span class="chip">Full-stack web development</span><span class="chip">AI-powered applications</span><span
+                class="chip">AI automation &amp; agents</span><span class="chip">Developer productivity
+                tools</span><span class="chip">Open-source software</span><span class="chip">Android development</span>
+            </div>
+          </div>
+
+          <div class="spec">
+            <div class="spec-head">Education</div>
+            <div class="spec-school">Maharaj Vijayaram Gajapathi Raju College of Engineering (MVGR)</div>
+            <dl class="spec-rows">
+              <div class="spec-row">
+                <dt class="spec-k">Degree</dt>
+                <dd class="spec-v">B.Tech, Computer Science and Engineering</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-k">Year</dt>
+                <dd class="spec-v">3rd year</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-k">Graduating</dt>
+                <dd class="spec-v">2028</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-k">CGPA</dt>
+                <dd class="spec-v">7.15</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec reveal" id="skills" aria-labelledby="skills-title">
+        <div class="sec-head">
+          <span class="sec-no" aria-hidden="true">02</span>
+          <div class="sec-title-group">
+            <h2 class="sec-h" id="skills-title">Skills</h2>
+            <p class="sec-sub">Honest levels — what I can actually work with today, not a wish list.</p>
+          </div>
+        </div>
+        <div class="skills">
+          <div class="skillgroup">
+            <div class="sg-head">
+              <h3 class="sg-name">Languages</h3>
+              <span class="sg-count">8 items</span>
+            </div>
+            <ul class="sg-list">
+              <li class="sg-row"><span class="sg-skill">Java</span><span class="sg-level" data-level="good">Good</span>
+              </li>
+              <li class="sg-row"><span class="sg-skill">C</span><span class="sg-level" data-level="good">good</span>
+              </li>
+              <li class="sg-row"><span class="sg-skill">Python</span><span class="sg-level"
+                  data-level="intermediate">intermediate</span></li>
+              <li class="sg-row"><span class="sg-skill">JavaScript</span><span class="sg-level"
+                  data-level="intermediate">intermediate</span></li>
+              <li class="sg-row"><span class="sg-skill">HTML</span><span class="sg-level" data-level="good">Good</span>
+              </li>
+              <li class="sg-row"><span class="sg-skill">CSS</span><span class="sg-level" data-level="good">Good</span>
+              </li>
+              <li class="sg-row"><span class="sg-skill">C++</span><span class="sg-level"
+                  data-level="intermediate">Intermediate</span></li>
+              <li class="sg-row"><span class="sg-skill">SQL</span><span class="sg-level"
+                  data-level="beginner">beginner</span></li>
+            </ul>
+          </div>
+          <div class="skillgroup">
+            <div class="sg-head">
+              <h3 class="sg-name">Frameworks &amp; web</h3>
+              <span class="sg-count">6 items</span>
+            </div>
+            <ul class="sg-list">
+              <li class="sg-row"><span class="sg-skill">React</span><span class="sg-level"
+                  data-level="intermediate">intermediate</span></li>
+              <li class="sg-row"><span class="sg-skill">Node.js</span><span class="sg-level"
+                  data-level="intermediate">intermediate</span></li>
+              <li class="sg-row"><span class="sg-skill">Tailwind CSS</span><span class="sg-level"
+                  data-level="intermediate">intermediate</span></li>
+              <li class="sg-row"><span class="sg-skill">REST APIs</span><span class="sg-level"
+                  data-level="beginner">Beginner</span></li>
+              <li class="sg-row"><span class="sg-skill">Firebase</span><span class="sg-level"
+                  data-level="beginner">Beginner</span></li>
+              <li class="sg-row"><span class="sg-skill">Android Studio</span><span class="sg-level"
+                  data-level="beginner">beginner</span></li>
+            </ul>
+          </div>
+          <div class="skillgroup">
+            <div class="sg-head">
+              <h3 class="sg-name">AI &amp; automation</h3>
+              <span class="sg-count">6 items</span>
+            </div>
+            <ul class="sg-list">
+              <li class="sg-row"><span class="sg-skill">OpenCode</span><span class="sg-level"
+                  data-level="good">Good</span></li>
+              <li class="sg-row"><span class="sg-skill">Model Context Protocol</span><span class="sg-level"
+                  data-level="intermediate">Intermediate</span></li>
+              <li class="sg-row"><span class="sg-skill">n8n</span><span class="sg-level" data-level="good">Good</span>
+              </li>
+              <li class="sg-row"><span class="sg-skill">Hermes Agent</span><span class="sg-level"
+                  data-level="learning">learning</span></li>
+              <li class="sg-row"><span class="sg-skill">OmniRoute</span><span class="sg-level"
+                  data-level="good">Good</span></li>
+              <li class="sg-row"><span class="sg-skill">Cloudflare Workers AI</span><span class="sg-level"
+                  data-level="beginner">beginner</span></li>
+            </ul>
+          </div>
+          <div class="skillgroup">
+            <div class="sg-head">
+              <h3 class="sg-name">Tools &amp; platforms</h3>
+              <span class="sg-count">5 items</span>
+            </div>
+            <ul class="sg-list">
+              <li class="sg-row"><span class="sg-skill">Git &amp; GitHub</span><span class="sg-level"
+                  data-level="good">Good</span></li>
+              <li class="sg-row"><span class="sg-skill">Linux / Termux</span><span class="sg-level"
+                  data-level="intermediate">Intermediate</span></li>
+              <li class="sg-row"><span class="sg-skill">Gradle</span><span class="sg-level"
+                  data-level="beginner">Beginner</span></li>
+              <li class="sg-row"><span class="sg-skill">VS Code</span><span class="sg-level"
+                  data-level="good">Good</span></li>
+              <li class="sg-row"><span class="sg-skill">Antigravity</span><span class="sg-level"
+                  data-level="good">Good</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec reveal" id="work" aria-labelledby="work-title">
+        <div class="sec-head">
+          <span class="sec-no" aria-hidden="true">03</span>
+          <div class="sec-title-group">
+            <h2 class="sec-h" id="work-title">Featured projects</h2>
+          </div>
+          <a class="sec-link" href="projects.html">All projects <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg></a>
+        </div>
+        <div class="project-grid">
+          <article class="pcard reveal">
+            <div class="pcard-media"><img src="../static/img/projects/scam.svg"
+                alt="Preview artwork for Real-Time Scam Simulator" loading="lazy" width="640" height="400"></div>
+            <div class="pcard-body">
+              <div class="pcard-top"> <span class="chip chip-good"><span class="chip-dot"
+                    aria-hidden="true"></span>Awarded</span> <span class="pcard-year">2025</span></div>
+              <h3 class="pcard-title">Real-Time Scam Simulator</h3>
+              <p class="pcard-summary">An awareness tool that simulates digital arrest scams so people — especially
+                elderly users — can recognise fraud techniques safely.</p>
+              <div class="tag-row"><span class="chip">Web interface</span><span class="chip">AI calls &amp;
+                  messages</span><span class="chip">Social engineering</span></div>
+              <div class="pcard-foot">
+                <div class="plinks"><span class="plink is-pending">Links pending</span></div> <span class="chip">3rd
+                  place · Genz Pulse 2025</span>
+              </div>
+            </div>
+          </article>
+          <article class="pcard reveal">
+            <div class="pcard-media"><img src="../static/img/projects/wifi.svg" alt="Preview artwork for WiFi Chat"
+                loading="lazy" width="640" height="400"></div>
+            <div class="pcard-body">
+              <div class="pcard-top"> <span class="chip chip-info"><span class="chip-dot" aria-hidden="true"></span>In
+                  progress</span> <span class="pcard-year">2025</span></div>
+              <h3 class="pcard-title">WiFi Chat</h3>
+              <p class="pcard-summary">An Android messaging app that lets nearby devices talk over Wi-Fi Direct — no
+                internet connection required.</p>
+              <div class="tag-row"><span class="chip">Android</span><span class="chip">Java</span><span
+                  class="chip">Wi-Fi Direct</span></div>
+              <div class="pcard-foot">
+                <div class="plinks"><a class="plink" href="https://github.com/Tarun450/wifi-chat" target="_blank"
+                    rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                      <path
+                        d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21" />
+                    </svg>Code</a></div>
+              </div>
+            </div>
+          </article>
+          <article class="pcard reveal">
+            <div class="pcard-media"><img src="../static/img/projects/metrolist.svg"
+                alt="Preview artwork for Metrolist — UI Redesign" loading="lazy" width="640" height="400"></div>
+            <div class="pcard-body">
+              <div class="pcard-top"> <span class="chip chip-info"><span class="chip-dot" aria-hidden="true"></span>In
+                  progress</span> <span class="pcard-year">2026</span></div>
+              <h3 class="pcard-title">Metrolist — UI Redesign</h3>
+              <p class="pcard-summary">A customized fork of the open-source Metrolist music app, redesigned with a
+                Spotify-inspired interface while keeping its backend intact.</p>
+              <div class="tag-row"><span class="chip">Android</span><span class="chip">Kotlin</span><span
+                  class="chip">Design systems</span></div>
+              <div class="pcard-foot">
+                <div class="plinks"><a class="plink" href="https://github.com/Tarun450/Metrolist" target="_blank"
+                    rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                      <path
+                        d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21" />
+                    </svg>Code</a></div> <span class="chip">Open source fork</span>
+              </div>
+            </div>
+          </article>
+          <article class="pcard reveal">
+            <div class="pcard-media"><img src="../static/img/projects/reddit.svg"
+                alt="Preview artwork for Reddit Opportunity Finder" loading="lazy" width="640" height="400"></div>
+            <div class="pcard-body">
+              <div class="pcard-top"> <span class="chip chip-info"><span class="chip-dot" aria-hidden="true"></span>In
+                  progress</span> <span class="pcard-year">2026</span></div>
+              <h3 class="pcard-title">Reddit Opportunity Finder</h3>
+              <p class="pcard-summary">An automation workflow that finds useful opportunities on Reddit, filters
+                duplicates, and delivers results to Telegram and Google Sheets.</p>
+              <div class="tag-row"><span class="chip">n8n</span><span class="chip">AI processing</span><span
+                  class="chip">Telegram API</span><span class="chip">Google Sheets</span></div>
+              <div class="pcard-foot">
+                <div class="plinks"><a class="plink" href="https://github.com/Tarun450/reddit-oppurtunity-finder"
+                    target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                      <path
+                        d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21" />
+                    </svg>Code</a></div>
+              </div>
+            </div>
+          </article>
+          <article class="pcard reveal">
+            <div class="pcard-media"><img src="../static/img/projects/n8n.svg" alt="Preview artwork for n8n on Android"
+                loading="lazy" width="640" height="400"></div>
+            <div class="pcard-body">
+              <div class="pcard-top"> <span class="chip chip-warn"><span class="chip-dot"
+                    aria-hidden="true"></span>Experiment</span> <span class="pcard-year">2026</span></div>
+              <h3 class="pcard-title">n8n on Android</h3>
+              <p class="pcard-summary">Running n8n automation workflows on an Android phone using Termux and a Debian
+                proot environment.</p>
+              <div class="tag-row"><span class="chip">Termux</span><span class="chip">Debian proot</span><span
+                  class="chip">Node.js</span><span class="chip">n8n</span><span class="chip">MCP</span></div>
+              <div class="pcard-foot">
+                <div class="plinks"><a class="plink" href="https://github.com/Tarun450/N8N-on-Android" target="_blank"
+                    rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                      <path
+                        d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21" />
+                    </svg>Code</a></div>
+              </div>
+            </div>
+          </article>
+          <article class="pcard reveal">
+            <div class="pcard-media"><img src="../static/img/projects/olive.svg"
+                alt="Preview artwork for Olive &amp; Oak — Menu Card" loading="lazy" width="640" height="400"></div>
+            <div class="pcard-body">
+              <div class="pcard-top"> <span class="chip chip-good"><span class="chip-dot"
+                    aria-hidden="true"></span>Live</span> <span class="pcard-year">2026</span></div>
+              <h3 class="pcard-title">Olive &amp; Oak — Menu Card</h3>
+              <p class="pcard-summary">A static restaurant menu website deployed on GitHub Pages — a real-world UI/UX
+                demo and freelance portfolio piece.</p>
+              <div class="tag-row"><span class="chip">HTML</span><span class="chip">CSS</span><span
+                  class="chip">JavaScript</span><span class="chip">GitHub Pages</span></div>
+              <div class="pcard-foot">
+                <div class="plinks"><a class="plink" href="https://tarun450.github.io/olive-oak-menu/" target="_blank"
+                    rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <path d="M15 3h6v6" />
+                      <path d="M10 14 21 3" />
+                    </svg>Live</a><a class="plink" href="https://github.com/Tarun450/olive-oak-menu" target="_blank"
+                    rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                      <path
+                        d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21" />
+                    </svg>Code</a></div> <span class="chip">Live</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="sec reveal" id="achievements" aria-labelledby="ach-title">
+        <div class="sec-head">
+          <span class="sec-no" aria-hidden="true">04</span>
+          <div class="sec-title-group">
+            <h2 class="sec-h" id="ach-title">Experience &amp; achievements</h2>
+          </div>
+        </div>
+
+        <div class="split">
+          <div class="stack-left">
+            <div class="award">
+              <span class="award-kicker">Hackathon · 2025</span>
+              <div class="award-place">3<sup>rd</sup> place</div>
+              <h3 class="award-title">3rd Place — MVGR Genz Pulse Hackathon</h3>
+              <p class="award-detail">Team leader of a four-member team. Built the Real-Time Scam Simulator. Conducted
+                in collaboration with HackerRank.</p>
+              <div class="tag-row">
+                <span class="chip chip-accent">Team lead</span>
+                <span class="chip">4 members</span>
+                <span class="chip">HackerRank</span>
+                <span class="chip">MVGR</span>
+              </div>
+            </div>
+
             <div>
-              <div class="cert-name">Python Essentials</div>
-              <div class="cert-issuer">Cisco</div>
+              <span class="mono muted">Certifications</span>
+              <div class="certs">
+                <div class="cert">
+                  <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                      <circle cx="12" cy="8" r="6" />
+                      <path d="M8.2 13.5 7 22l5-3 5 3-1.2-8.5" />
+                    </svg></span>
+                  <div>
+                    <div class="cert-name">Python Essentials</div>
+                    <div class="cert-issuer">Cisco</div>
+                  </div>
+                </div>
+                <div class="cert">
+                  <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                      <circle cx="12" cy="8" r="6" />
+                      <path d="M8.2 13.5 7 22l5-3 5 3-1.2-8.5" />
+                    </svg></span>
+                  <div>
+                    <div class="cert-name">Introduction to Model Context Protocol</div>
+                    <div class="cert-issuer">Anthropic · Skilljar</div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-          <div class="cert">
-            <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.5 7 22l5-3 5 3-1.2-8.5"/></svg></span>
-            <div>
-              <div class="cert-name">Introduction to Model Context Protocol</div>
-              <div class="cert-issuer">Anthropic · Skilljar</div>
+
+          <div class="tl-panel">
+            <div class="tl-head">Timeline</div>
+            <div class="timeline">
+              <div class="tl-item">
+                <span class="tl-year">2023</span>
+                <div>
+                  <div class="tl-title">Started programming</div>
+                  <p class="tl-desc">Began with Java and C, learning fundamentals through small programs and practice
+                    problems.</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <span class="tl-year">2024</span>
+                <div>
+                  <div class="tl-title">Web development &amp; DSA</div>
+                  <p class="tl-desc">Moved into HTML, CSS, JavaScript and React while building a daily Data Structures
+                    and Algorithms habit.</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <span class="tl-year">2025</span>
+                <div>
+                  <div class="tl-title">3rd place — MVGR Genz Pulse Hackathon</div>
+                  <p class="tl-desc">Led a four-member team to build the Real-Time Scam Simulator, an awareness tool for
+                    digital arrest scams.</p>
+                </div>
+              </div>
+              <div class="tl-item is-now">
+                <span class="tl-year">2026</span>
+                <div>
+                  <div class="tl-title">AI tooling &amp; open-source work</div>
+                  <p class="tl-desc">Exploring AI agents, automation workflows, and UI customization of open-source
+                    Android apps.</p>
+                </div>
+              </div>
             </div>
-          </div></div>
           </div>
+        </div>
+      </section>
+
+      <section class="sec reveal" id="github" aria-labelledby="gh-title">
+        <div class="sec-head">
+          <span class="sec-no" aria-hidden="true">05</span>
+          <div class="sec-title-group">
+            <h2 class="sec-h" id="gh-title">GitHub</h2>
+          </div>
+          <a class="sec-link" href="https://github.com/Tarun450" target="_blank" rel="noopener noreferrer">@Tarun450
+            ↗</a>
         </div>
 
-        <div class="tl-panel">
-          <div class="tl-head">Timeline</div>
-          <div class="timeline">
-            <div class="tl-item">
-              <span class="tl-year">2023</span>
-              <div>
-                <div class="tl-title">Started programming</div>
-                <p class="tl-desc">Began with Java and C, learning fundamentals through small programs and practice problems.</p>
-              </div>
+        <div class="gh">
+          <div class="gh-stats">
+            <div class="gh-stat">
+              <span class="gh-num">15</span>
+              <span class="gh-label">Public repos</span>
             </div>
-            <div class="tl-item">
-              <span class="tl-year">2024</span>
-              <div>
-                <div class="tl-title">Web development &amp; DSA</div>
-                <p class="tl-desc">Moved into HTML, CSS, JavaScript and React while building a daily Data Structures and Algorithms habit.</p>
-              </div>
+            <div class="gh-stat">
+              <span class="gh-num">5</span>
+              <span class="gh-label">Followers</span>
             </div>
-            <div class="tl-item">
-              <span class="tl-year">2025</span>
-              <div>
-                <div class="tl-title">3rd place — MVGR Genz Pulse Hackathon</div>
-                <p class="tl-desc">Led a four-member team to build the Real-Time Scam Simulator, an awareness tool for digital arrest scams.</p>
-              </div>
+            <div class="gh-stat">
+              <span class="gh-num">8</span>
+              <span class="gh-label">Recent projects</span>
             </div>
-            <div class="tl-item is-now">
-              <span class="tl-year">2026</span>
-              <div>
-                <div class="tl-title">AI tooling &amp; open-source work</div>
-                <p class="tl-desc">Exploring AI agents, automation workflows, and UI customization of open-source Android apps.</p>
-              </div>
-            </div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec reveal" id="github" aria-labelledby="gh-title">
-      <div class="sec-head">
-        <span class="sec-no" aria-hidden="true">05</span>
-        <div class="sec-title-group">
-          <h2 class="sec-h" id="gh-title">GitHub</h2>
-        </div>
-        <a class="sec-link" href="https://github.com/Tarun450" target="_blank" rel="noopener noreferrer">@Tarun450 ↗</a>
-      </div>
-
-      <div class="gh">
-        <div class="gh-stats">
-          <div class="gh-stat">
-            <span class="gh-num">15</span>
-            <span class="gh-label">Public repos</span>
           </div>
-          <div class="gh-stat">
-            <span class="gh-num">5</span>
-            <span class="gh-label">Followers</span>
-          </div>
-          <div class="gh-stat">
-            <span class="gh-num">8</span>
-            <span class="gh-label">Recent projects</span>
-          </div>
-        </div>
-        <div class="repos">
+          <div class="repos">
             <a class="repo" href="https://github.com/Tarun450/Portfolio" target="_blank" rel="noopener noreferrer">
               <span class="repo-name">Portfolio</span>
               <span class="repo-meta">
@@ -299,10 +575,11 @@
                 <span>★ 0</span>
               </span>
             </a>
-            <a class="repo" href="https://github.com/Tarun450/Hermes-Agent-Mobile-Setup" target="_blank" rel="noopener noreferrer">
+            <a class="repo" href="https://github.com/Tarun450/Hermes-Agent-Mobile-Setup" target="_blank"
+              rel="noopener noreferrer">
               <span class="repo-name">Hermes-Agent-Mobile-Setup</span>
               <span class="repo-meta">
-                
+
                 <span>★ 5</span>
               </span>
             </a>
@@ -313,135 +590,176 @@
                 <span>★ 0</span>
               </span>
             </a>
-            <a class="repo" href="https://github.com/Tarun450/N8N-on-Android-" target="_blank" rel="noopener noreferrer">
+            <a class="repo" href="https://github.com/Tarun450/N8N-on-Android-" target="_blank"
+              rel="noopener noreferrer">
               <span class="repo-name">N8N-on-Android-</span>
               <span class="repo-meta">
-                
+
                 <span>★ 1</span>
               </span>
             </a>
-            <a class="repo" href="https://github.com/Tarun450/reddit-oppurtunity-finder" target="_blank" rel="noopener noreferrer">
+            <a class="repo" href="https://github.com/Tarun450/reddit-oppurtunity-finder" target="_blank"
+              rel="noopener noreferrer">
               <span class="repo-name">reddit-oppurtunity-finder</span>
               <span class="repo-meta">
-                
+
                 <span>★ 0</span>
               </span>
             </a>
-            <a class="repo" href="https://github.com/Tarun450/X-tweet-AI-agent" target="_blank" rel="noopener noreferrer">
+            <a class="repo" href="https://github.com/Tarun450/X-tweet-AI-agent" target="_blank"
+              rel="noopener noreferrer">
               <span class="repo-name">X-tweet-AI-agent</span>
               <span class="repo-meta">
-                
+
                 <span>★ 0</span>
               </span>
             </a>
-            <a class="repo" href="https://github.com/Tarun450/Antigravity-CLI-on-Android-Termux-" target="_blank" rel="noopener noreferrer">
+            <a class="repo" href="https://github.com/Tarun450/Antigravity-CLI-on-Android-Termux-" target="_blank"
+              rel="noopener noreferrer">
               <span class="repo-name">Antigravity-CLI-on-Android-Termux-</span>
               <span class="repo-meta">
-                
+
                 <span>★ 0</span>
               </span>
             </a>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="sec reveal" id="learning" aria-labelledby="learning-title">
-      <div class="sec-head">
-        <span class="sec-no" aria-hidden="true">06</span>
-        <div class="sec-title-group">
-          <h2 class="sec-h" id="learning-title">Learning journey</h2>
-          <p class="sec-sub">What I'm actively working through right now.</p>
+      <section class="sec reveal" id="learning" aria-labelledby="learning-title">
+        <div class="sec-head">
+          <span class="sec-no" aria-hidden="true">06</span>
+          <div class="sec-title-group">
+            <h2 class="sec-h" id="learning-title">Learning journey</h2>
+            <p class="sec-sub">What I'm actively working through right now.</p>
+          </div>
         </div>
-      </div>
-      <div class="learn">
-        <div class="learn-item">
-          <span class="chip chip-warn">learning</span>
-          <span class="learn-topic">Dynamic Programming</span>
-          <span class="learn-note">Pattern practice on LeetCode</span>
+        <div class="learn">
+          <div class="learn-item">
+            <span class="chip chip-warn">learning</span>
+            <span class="learn-topic">Dynamic Programming</span>
+            <span class="learn-note">Pattern practice on LeetCode</span>
+          </div>
+          <div class="learn-item">
+            <span class="chip chip-warn">learning</span>
+            <span class="learn-topic">Divide and Conquer</span>
+            <span class="learn-note">Recursion-first problem solving</span>
+          </div>
+          <div class="learn-item">
+            <span class="chip chip-good">building</span>
+            <span class="learn-topic">Full-stack development</span>
+            <span class="learn-note">React + Node + APIs</span>
+          </div>
+          <div class="learn-item">
+            <span class="chip chip-good">building</span>
+            <span class="learn-topic">AI agents &amp; automation</span>
+            <span class="learn-note">MCP, n8n, Hermes Agent</span>
+          </div>
+          <div class="learn-item">
+            <span class="chip chip-info">exploring</span>
+            <span class="learn-topic">Open-source contribution</span>
+            <span class="learn-note">Reading and customizing real codebases</span>
+          </div>
+          <div class="learn-item">
+            <span class="chip chip-info">exploring</span>
+            <span class="learn-topic">Cybersecurity fundamentals</span>
+            <span class="learn-note">Networking and social-engineering awareness</span>
+          </div>
+          <div class="learn-item">
+            <span class="chip chip-info">exploring</span>
+            <span class="learn-topic">Video editing automation</span>
+            <span class="learn-note">Reverse-engineering editing styles</span>
+          </div>
         </div>
-        <div class="learn-item">
-          <span class="chip chip-warn">learning</span>
-          <span class="learn-topic">Divide and Conquer</span>
-          <span class="learn-note">Recursion-first problem solving</span>
-        </div>
-        <div class="learn-item">
-          <span class="chip chip-good">building</span>
-          <span class="learn-topic">Full-stack development</span>
-          <span class="learn-note">React + Node + APIs</span>
-        </div>
-        <div class="learn-item">
-          <span class="chip chip-good">building</span>
-          <span class="learn-topic">AI agents &amp; automation</span>
-          <span class="learn-note">MCP, n8n, Hermes Agent</span>
-        </div>
-        <div class="learn-item">
-          <span class="chip chip-info">exploring</span>
-          <span class="learn-topic">Open-source contribution</span>
-          <span class="learn-note">Reading and customizing real codebases</span>
-        </div>
-        <div class="learn-item">
-          <span class="chip chip-info">exploring</span>
-          <span class="learn-topic">Cybersecurity fundamentals</span>
-          <span class="learn-note">Networking and social-engineering awareness</span>
-        </div>
-        <div class="learn-item">
-          <span class="chip chip-info">exploring</span>
-          <span class="learn-topic">Video editing automation</span>
-          <span class="learn-note">Reverse-engineering editing styles</span>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="sec reveal" id="interests" aria-labelledby="interests-title">
-      <div class="sec-head">
-        <span class="sec-no" aria-hidden="true">07</span>
-        <div class="sec-title-group">
-          <h2 class="sec-h" id="interests-title">Interests</h2>
+      <section class="sec reveal" id="interests" aria-labelledby="interests-title">
+        <div class="sec-head">
+          <span class="sec-no" aria-hidden="true">07</span>
+          <div class="sec-title-group">
+            <h2 class="sec-h" id="interests-title">Interests</h2>
+          </div>
         </div>
-      </div>
-      <div class="interests">
-        <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>AI &amp; automation</span>
-        <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>Open source</span>
-        <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>Cybersecurity</span>
-        <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>Android development</span>
-        <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>Video editing</span>
-        <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>Content creation</span>
-      </div>
-    </section>
+        <div class="interests">
+          <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <path
+                d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" />
+            </svg>AI &amp; automation</span>
+          <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <path
+                d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" />
+            </svg>Open source</span>
+          <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <path
+                d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" />
+            </svg>Cybersecurity</span>
+          <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <path
+                d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" />
+            </svg>Android development</span>
+          <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <path
+                d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" />
+            </svg>Video editing</span>
+          <span class="interest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <path
+                d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" />
+            </svg>Content creation</span>
+        </div>
+      </section>
 
-    <section class="sec reveal" id="contact" aria-labelledby="contact-title">
-      <div class="contact">
-        <span class="eyebrow">Contact</span>
-        <h2 class="contact-title" id="contact-title">Let's build something <em>useful.</em></h2>
-        <p class="contact-lede">
-          I'm open to collaborations, open-source work, and interesting problems. The fastest way to reach me
-          is GitHub or Discord — no contact form, no fake inbox.
-        </p>
-        <div class="contact-links">
-          <a class="clink" href="https://github.com/Tarun450" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>
-            <span>
-              <span class="clink-name">GitHub</span><br>
-              <span class="clink-handle">@Tarun450</span>
-            </span>
-          </a>
-          <a class="clink" href="https://discord.com/users/1416301358042054737" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.6 9.6 0 0 1-3.3-.6L3 21l1.7-4.5A8.4 8.4 0 1 1 21 11.5z"/><path d="M8 10h.01M16 10h.01"/></svg>
-            <span>
-              <span class="clink-name">Discord</span><br>
-              <span class="clink-handle">Profile link</span>
-            </span>
-          </a>
-          <a class="clink" href="https://leetcode.com/u/Tarun_4509/" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 3 6 11l4 4 8-8"/><path d="m10 15 3 3 8-8"/></svg>
-            <span>
-              <span class="clink-name">LeetCode</span><br>
-              <span class="clink-handle">Tarun_4509</span>
-            </span>
-          </a>
+      <section class="sec reveal" id="contact" aria-labelledby="contact-title">
+        <div class="contact">
+          <span class="eyebrow">Contact</span>
+          <h2 class="contact-title" id="contact-title">Let's build something <em>useful.</em></h2>
+          <p class="contact-lede">
+            I'm open to collaborations, open-source work, and interesting problems. The fastest way to reach me
+            is GitHub or Discord — no contact form, no fake inbox.
+          </p>
+          <div class="contact-links">
+            <a class="clink" href="https://github.com/Tarun450" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                aria-hidden="true">
+                <path
+                  d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21" />
+              </svg>
+              <span>
+                <span class="clink-name">GitHub</span><br>
+                <span class="clink-handle">@Tarun450</span>
+              </span>
+            </a>
+            <a class="clink" href="https://discord.com/users/1416301358042054737" target="_blank"
+              rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                aria-hidden="true">
+                <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.6 9.6 0 0 1-3.3-.6L3 21l1.7-4.5A8.4 8.4 0 1 1 21 11.5z" />
+                <path d="M8 10h.01M16 10h.01" />
+              </svg>
+              <span>
+                <span class="clink-name">Discord</span><br>
+                <span class="clink-handle">Profile link</span>
+              </span>
+            </a>
+            <a class="clink" href="https://leetcode.com/u/Tarun_4509/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                aria-hidden="true">
+                <path d="M14 3 6 11l4 4 8-8" />
+                <path d="m10 15 3 3 8-8" />
+              </svg>
+              <span>
+                <span class="clink-name">LeetCode</span><br>
+                <span class="clink-handle">Tarun_4509</span>
+              </span>
+            </a>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
 
       <footer class="foot">
@@ -449,15 +767,31 @@
         <span>Flask &amp; Jinja · hand-written CSS</span>
         <a href="https://github.com/Tarun450" target="_blank" rel="noopener noreferrer">github.com/Tarun450</a>
       </footer>
-  </main>
-</div>
+    </main>
+  </div>
 
   <nav class="dock" aria-label="Mobile">
-    <a class="dock-link active" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg><span>Home</span></a><a class="dock-link" href="projects.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Projects</span></a><a class="dock-link" href="activity.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span>Activity</span></a><a class="dock-link" href="https://github.com/Tarun450" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg><span>GitHub</span></a>
+    <a class="dock-link active" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M3 10.5 12 3l9 7.5" />
+        <path d="M5 9.5V21h14V9.5" />
+      </svg><span>Home</span></a><a class="dock-link" href="projects.html"><svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+      </svg><span>Projects</span></a><a class="dock-link" href="activity.html"><svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M3 12h4l3-8 4 16 3-8h4" />
+      </svg><span>Activity</span></a><a class="dock-link" href="https://github.com/Tarun450" target="_blank"
+      rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" aria-hidden="true">
+        <path
+          d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.8 4a4.9 4.9 0 0 0-.1-3.7S17.6 0 15 1.7a13.4 13.4 0 0 0-7 0C5.4 0 4.3.3 4.3.3A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.7 7.8c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21" />
+      </svg><span>GitHub</span></a>
   </nav>
   <script src="assets/js/theme.js"></script>
   <script src="assets/js/nav.js"></script>
   <script src="assets/js/visitor.js"></script>
 
 </body>
+
 </html>

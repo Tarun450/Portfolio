@@ -1397,7 +1397,8 @@ button.hm-cell.is-selected { box-shadow: 0 0 0 2px var(--accent); }
 }
 .range-pill:last-child { border-right: 0; }
 .range-pill:hover { color: var(--ink); }
-.range-pill[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.range-pill[aria-pressed="true"],
+.range-pill[aria-pressed="true"]:hover { background: var(--ink); color: var(--bg); }
 .chart-wrap { position: relative; height: 290px; margin-top: 14px; }
 
 /* ---------- activity: day cards ---------- */

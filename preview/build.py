@@ -145,7 +145,7 @@ def rail(profile: dict, active: str) -> str:
       <div class="rail-label">Currently</div>
       <div class="rail-list">
         <div class="rail-item">Learning dynamic programming</div>
-        <div class="rail-item">Redesigning Metrolist's UI</div>
+        <div class="rail-item">Local LLM command assistant</div>
       </div>
     </div>
 
