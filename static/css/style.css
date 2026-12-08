@@ -257,8 +257,6 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   width: 46px;
   height: 46px;
   object-fit: cover;
-  border: 1px solid var(--line-2);
-  border-radius: var(--r);
   filter: saturate(0.85);
   flex: none;
 }
@@ -317,7 +315,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   width: 5px;
   height: 5px;
   margin-top: 6px;
-  background: var(--accent);
+  background: #22c55e;
   flex: none;
 }
 
