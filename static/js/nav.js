@@ -56,6 +56,31 @@ document.addEventListener("DOMContentLoaded", function () {
     syncFromHash();
     window.addEventListener("hashchange", syncFromHash);
 
+    homeLink.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      history.replaceState(null, "", window.location.pathname);
+      setSectionActive("home");
+    });
+
+    if (projectsLink) {
+      projectsLink.addEventListener("click", function (e) {
+        e.preventDefault();
+        projectsEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        history.replaceState(null, "", "#projects");
+        setSectionActive("projects");
+      });
+    }
+
+    if (contactLink) {
+      contactLink.addEventListener("click", function (e) {
+        e.preventDefault();
+        contactEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        history.replaceState(null, "", "#contact");
+        setSectionActive("contact");
+      });
+    }
+
     if ("IntersectionObserver" in window) {
       var sectionObserver = new IntersectionObserver(
         function (entries) {
