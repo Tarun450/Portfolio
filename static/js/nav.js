@@ -33,33 +33,46 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!el.classList.contains("is-in")) io.observe(el);
   });
 
-  // Highlight Contact in sidebar when on #contact or scrolled to #contact
+  // Highlight Home / Projects / Contact in sidebar on index.html
+  var projectsEl = document.getElementById("projects");
   var contactEl = document.getElementById("contact");
   var homeLink = document.querySelector('.rail-link[href$="index.html"], .rail-link[href="/"]');
+  var projectsLink = document.querySelector('.rail-link[href$="#projects"]');
   var contactLink = document.querySelector('.rail-link[href$="#contact"]');
 
-  function setContactActive(isContact) {
-    if (!homeLink || !contactLink) return;
-    homeLink.classList.toggle("active", !isContact);
-    contactLink.classList.toggle("active", isContact);
+  function setSectionActive(section) {
+    if (homeLink) homeLink.classList.toggle("active", section === "home");
+    if (projectsLink) projectsLink.classList.toggle("active", section === "projects");
+    if (contactLink) contactLink.classList.toggle("active", section === "contact");
   }
 
-  if (contactEl && homeLink && contactLink) {
-    if (window.location.hash === "#contact") setContactActive(true);
-    window.addEventListener("hashchange", function () {
-      setContactActive(window.location.hash === "#contact");
-    });
+  function syncFromHash() {
+    if (window.location.hash === "#contact") setSectionActive("contact");
+    else if (window.location.hash === "#projects") setSectionActive("projects");
+    else setSectionActive("home");
+  }
+
+  if (contactEl && projectsEl && homeLink) {
+    syncFromHash();
+    window.addEventListener("hashchange", syncFromHash);
 
     if ("IntersectionObserver" in window) {
-      var contactObserver = new IntersectionObserver(
+      var sectionObserver = new IntersectionObserver(
         function (entries) {
           entries.forEach(function (entry) {
-            setContactActive(entry.isIntersecting);
+            if (!entry.isIntersecting) return;
+            if (entry.target === contactEl) setSectionActive("contact");
+            else if (entry.target === projectsEl) setSectionActive("projects");
           });
         },
-        { threshold: 0.25 }
+        { threshold: 0.2 }
       );
-      contactObserver.observe(contactEl);
+      sectionObserver.observe(projectsEl);
+      sectionObserver.observe(contactEl);
     }
+
+    window.addEventListener("scroll", function () {
+      if (window.scrollY < 200) setSectionActive("home");
+    }, { passive: true });
   }
 });
