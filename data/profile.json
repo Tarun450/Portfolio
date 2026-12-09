@@ -189,9 +189,9 @@
       "note": "Pattern practice on LeetCode"
     },
     {
-      "topic": "Divide and Conquer",
+      "topic": "Greedy",
       "status": "learning",
-      "note": "Recursion-first problem solving"
+      "note": "Local optimal decisions"
     },
     {
       "topic": "Full-stack development",
