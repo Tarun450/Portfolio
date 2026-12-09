@@ -105,20 +105,6 @@
       "badge": null,
       "featured": false,
       "highlight": "Agent skills and model configuration on a phone."
-    },
-    {
-      "slug": "echosense",
-      "title": "EchoSense-AI",
-      "status": "Details pending",
-      "year": "2026",
-      "summary": "An AI project in early exploration. Functionality, stack, and repository are not published yet.",
-      "desc": "Kept intentionally light until the details are verified. This card exists so the project has a home; it will be expanded once the build is documented.",
-      "stack": ["AI"],
-      "links": { "repo": null, "live": null },
-      "thumb": null,
-      "badge": "Unpublished",
-      "featured": false,
-      "highlight": "Details pending — no claims made."
     }
   ],
   "experiments": [
