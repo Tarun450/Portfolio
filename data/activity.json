@@ -1,33 +1,20 @@
 {
-  "generated": "2026-12-08",
-  "generated_at": "2026-12-08T21:34:32+05:30",
+  "generated": "2026-12-09",
+  "generated_at": "2026-12-09T21:07:22+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 11.9,
-    "coding_hours": 4.7,
-    "keys_pressed": 8736,
-    "lines": 27839,
-    "active_days": 4,
+    "hours": 16.5,
+    "coding_hours": 6.1,
+    "keys_pressed": 12231,
+    "lines": 28526,
+    "active_days": 5,
     "best_day": "2026-12-06"
   },
   "days": [
-    {
-      "date": "2025-12-09",
-      "weekday": "Tue",
-      "long_date": "December 9, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0
-    },
     {
       "date": "2025-12-10",
       "weekday": "Wed",
@@ -4877,19 +4864,19 @@
       "date": "2026-12-08",
       "weekday": "Tue",
       "long_date": "December 8, 2026",
-      "hours": 2.0,
-      "hours_label": "2.0h",
-      "coding_hours": 0.5,
-      "keys_pressed": 1820,
-      "lines": 2663,
+      "hours": 2.3,
+      "hours_label": "2.3h",
+      "coding_hours": 0.6,
+      "keys_pressed": 2098,
+      "lines": 2712,
       "tools": [
         {
           "name": "Antigravity",
-          "label": "30m"
+          "label": "32m"
         },
         {
           "name": "Unsloth AI Studio",
-          "label": "8m"
+          "label": "16m"
         },
         {
           "name": "VS Code",
@@ -4897,7 +4884,7 @@
         },
         {
           "name": "OpenCode",
-          "label": "0m"
+          "label": "1m"
         }
       ],
       "languages": [
@@ -4908,6 +4895,45 @@
         {
           "name": "Python",
           "label": "1 lines"
+        }
+      ],
+      "level": 1
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "Wed",
+      "long_date": "December 9, 2026",
+      "hours": 4.3,
+      "hours_label": "4.3h",
+      "coding_hours": 1.3,
+      "keys_pressed": 3217,
+      "lines": 638,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "label": "49m"
+        },
+        {
+          "name": "Antigravity",
+          "label": "29m"
+        },
+        {
+          "name": "VS Code",
+          "label": "1m"
+        },
+        {
+          "name": "Unsloth AI Studio",
+          "label": "0m"
+        }
+      ],
+      "languages": [
+        {
+          "name": "HTML/CSS",
+          "label": "382 lines"
+        },
+        {
+          "name": "JavaScript",
+          "label": "185 lines"
         }
       ],
       "level": 1
