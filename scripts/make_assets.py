@@ -206,6 +206,48 @@ hermes = frame(
 """
 )
 
+# ---------------------------------------------------------------- ai creator agent
+ai_creator = frame(
+    f"""
+  {label("EDITORIAL PIPELINE", 56, 64, 12, GREEN)}
+  <text x="56" y="112" font-family="Georgia, serif" font-size="34" fill="{INK}">One post,</text>
+  <text x="56" y="148" font-family="Georgia, serif" font-size="34" font-style="italic" fill="{INK}">or nothing.</text>
+  <g font-family="ui-sans-serif, system-ui" font-size="11" fill="{INK}">
+    <rect x="56" y="186" width="104" height="34" rx="9" fill="#FFFFFF" stroke="{LINE}"/>
+    <text x="68" y="208">Hacker News</text>
+    <rect x="170" y="186" width="76" height="34" rx="9" fill="#FFFFFF" stroke="{LINE}"/>
+    <text x="182" y="208">GitHub</text>
+    <rect x="56" y="230" width="104" height="34" rx="9" fill="#FFFFFF" stroke="{LINE}"/>
+    <text x="68" y="252">arXiv cs.AI</text>
+    <rect x="170" y="230" width="76" height="34" rx="9" fill="#FFFFFF" stroke="{LINE}"/>
+    <text x="182" y="252">Security</text>
+  </g>
+  <rect x="56" y="286" width="180" height="36" rx="18" fill="{GREEN_SOFT}"/>
+  <text x="146" y="309" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="12" fill="{GREEN}">quality gate</text>
+  <g stroke="{GREEN}" stroke-width="2" fill="none">
+    <path d="M146 268v12"/>
+    <path d="M242 304h94"/>
+  </g>
+  <path d="M330 298l9 6-9 6" fill="{GREEN}"/>
+  {card(350, 56, 230, 300, "#0E1116", 22)}
+  <rect x="366" y="72" width="198" height="26" rx="8" fill="#1A1F27"/>
+  <circle cx="380" cy="85" r="4" fill="#EF4444"/><circle cx="394" cy="85" r="4" fill="#F59E0B"/><circle cx="408" cy="85" r="4" fill="#22C55E"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#9BE7C4">
+    <text x="374" y="130">candidates 28</text>
+    <text x="374" y="154">avg score 8.8</text>
+    <text x="374" y="178">risk low</text>
+    <text x="374" y="202">banned 23</text>
+    <text x="374" y="226">overlap &lt; 50%</text>
+    <text x="374" y="250">source ok</text>
+  </g>
+  <rect x="366" y="268" width="198" height="1" fill="#2A303A"/>
+  <text x="374" y="300" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#9BE7C4">publish</text>
+  <rect x="366" y="316" width="198" height="5" rx="2.5" fill="#FFFFFF" opacity=".14"/>
+  <rect x="366" y="316" width="154" height="5" rx="2.5" fill="{GREEN}"/>
+  {label("N8N · LLM · X API", 56, 356, 11, INK)}
+"""
+)
+
 # ---------------------------------------------------------------- avatar
 avatar = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Tarun Tripuragiri monogram">
   <defs>
@@ -243,6 +285,7 @@ files = {
     PROJ / "n8n.svg": n8n,
     PROJ / "olive.svg": olive,
     PROJ / "hermes.svg": hermes,
+    PROJ / "ai-creator.svg": ai_creator,
     IMG / "avatar.svg": avatar,
     IMG / "og-cover.svg": og,
 }

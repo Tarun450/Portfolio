@@ -5,7 +5,7 @@
     "metrolist",
     "reddit-finder",
     "n8n-android",
-    "olive-oak"
+    "ai-creator-agent"
   ],
   "projects": [
     {
@@ -159,6 +159,28 @@
       "badge": null,
       "featured": false,
       "highlight": "Agent skills and model configuration on a phone."
+    },
+    {
+      "slug": "ai-creator-agent",
+      "title": "AI Creator Agent",
+      "status": "Completed",
+      "year": "2026",
+      "summary": "An n8n workflow that turns four tech feeds into one daily post for X — and publishes nothing when a draft fails its quality gate.",
+      "desc": "A single workflow you import into n8n: it pulls candidates from Hacker News, GitHub, arXiv and a security feed, removes duplicates, and has a model write one post in a fixed editorial voice. A deterministic gate then checks self-scores, factual risk, banned phrasing, hashtags, length and overlap with earlier posts before anything reaches X. It runs locally or on a hosted n8n instance, and rejected drafts are logged rather than published.",
+      "stack": [
+        "n8n",
+        "LLM APIs",
+        "X API",
+        "JavaScript"
+      ],
+      "links": {
+        "repo": "https://github.com/Tarun450/AI-creator-agent",
+        "live": null
+      },
+      "thumb": "projects/ai-creator.svg",
+      "badge": "Open source · MIT",
+      "featured": true,
+      "highlight": "The gate is code the model can't argue past — if a post fails a check, that day publishes nothing."
     }
   ],
   "experiments": [
