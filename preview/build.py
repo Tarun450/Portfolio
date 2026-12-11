@@ -876,9 +876,8 @@ def build_activity() -> str:
           <p class="note">
             {icon('info')}
             <span>
-              Synced {esc(activity['generated'])} from ActivityWatch and local git history — hours and tools from
-              your desktop activity, lines from your commits. It refreshes automatically when this page is
-              opened (or run <code>python scripts/sync_activity.py</code>).
+                Synced {esc(activity['generated'])} from ActivityWatch and local git history — hours and tools from
+              my desktop activity, lines from  commits.
             </span>
           </p>
         </section>
