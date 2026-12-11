@@ -73,8 +73,8 @@
     },
     {
       "slug": "reddit-finder",
-      "title": "Reddit Opportunity Finder",
-      "status": "In progress",
+      "title": "Reddit Pulse",
+      "status": "Live",
       "year": "2026",
       "summary": "An automation workflow that finds useful opportunities on Reddit, filters duplicates, and delivers results to Telegram and Google Sheets.",
       "desc": "Collects relevant Reddit posts, processes them with AI, avoids duplicate links, and sends curated results through Telegram. A manual review step stays in the loop by design — the workflow assists a human rather than replacing one.",
@@ -85,7 +85,7 @@
         "Google Sheets"
       ],
       "links": {
-        "repo": "https://github.com/Tarun450/reddit-oppurtunity-finder",
+        "repo": "https://github.com/Tarun450/Reddit-pulse",
         "live": null
       },
       "thumb": "projects/reddit.svg",

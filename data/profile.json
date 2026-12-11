@@ -4,7 +4,7 @@
   "handle": "Tarun450",
   "initials": "TT",
   "title": "Developer",
-  "tagline": "Student and Developer",
+  "tagline": "Student, Developer & Content Creator",
   "location": "Andhra Pradesh, India",
   "age": 20,
   "education": {
@@ -109,7 +109,7 @@
       },
       {
         "name": "Hermes Agent",
-        "level": "learning"
+        "level": "Good"
       },
       {
         "name": "OmniRoute",
@@ -189,11 +189,6 @@
       "note": "Pattern practice on LeetCode"
     },
     {
-      "topic": "Greedy",
-      "status": "learning",
-      "note": "Local optimal decisions"
-    },
-    {
       "topic": "Full-stack development",
       "status": "building",
       "note": "React + Node + APIs"
@@ -201,7 +196,7 @@
     {
       "topic": "AI agents & automation",
       "status": "building",
-      "note": "MCP, n8n, Hermes Agent"
+      "note": "MCP, n8n, Opencode"
     },
     {
       "topic": "Open-source contribution",
