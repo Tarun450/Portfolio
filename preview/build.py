@@ -690,7 +690,7 @@ def build_activity() -> str:
     dsa = load("dsa.json")
     opencode = load("opencode.json")
     heatmap = build_heatmap(activity["days"])
-    active = [d for d in activity["days"] if d["level"] > 0]
+    active = [d for d in activity["days"] if d.get("active", d["level"] > 0)]
     latest = list(reversed(active[-7:]))
     s = activity["summary"]
 
@@ -704,7 +704,9 @@ def build_activity() -> str:
         cells = []
         for day in week:
             if day:
-                cls = "hm-cell" + (" has-detail" if day["level"] > 0 else "")
+                cls = "hm-cell" + (
+                    " has-detail" if day.get("active", day["level"] > 0) else ""
+                )
                 cells.append(
                     f'<button type="button" class="{cls}" data-level="{day["level"]}" '
                     f'data-date="{day["date"]}" data-time="{esc(day["hours_label"])} active" '

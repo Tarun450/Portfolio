@@ -12,6 +12,8 @@ import random
 from datetime import date, timedelta
 from pathlib import Path
 
+from levels import apply_levels
+
 random.seed(42)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -108,19 +110,8 @@ def main():
             else:
                 languages = []
 
-        # intensity level for the heatmap (0-4) from keys + lines
-        score = keys / 1000 + lines / 1000
-        if score <= 0:
-            level = 0
-        elif score < 18:
-            level = 1
-        elif score < 34:
-            level = 2
-        elif score < 50:
-            level = 3
-        else:
-            level = 4
-
+        # intensity level is filled in by apply_levels() after the loop,
+        # from tracked hours — never from keys/lines.
         days.append(
             {
                 "date": d.isoformat(),
@@ -133,9 +124,10 @@ def main():
                 "lines": lines,
                 "tools": tools,
                 "languages": languages,
-                "level": level,
             }
         )
+
+    apply_levels(days)
 
     # long_date formatting is platform dependent with %-d; rebuild portably
     for day in days:

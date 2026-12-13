@@ -99,12 +99,12 @@
                 <span class="hm-month" style="width: {{ m.span * 18 }}px">{{ m.label }}</span>
                 {% endfor %}
               </div>
-              <div class="hm-grid" role="group" aria-label="Daily coding activity, darker means more keys and lines">
+              <div class="hm-grid" role="group" aria-label="Daily coding activity, darker means more hours tracked">
                 {% for week in heatmap.weeks %}
                 <div class="hm-week">
                   {% for day in week %}
                   {% if day %}
-                  <button type="button" class="hm-cell {{ 'has-detail' if day.level > 0 }}" data-level="{{ day.level }}"
+                  <button type="button" class="hm-cell {{ 'has-detail' if day.active or day.level > 0 }}" data-level="{{ day.level }}"
                     data-date="{{ day.date }}" data-time="{{ day.hours_label }} active"
                     data-long-date="{{ day.long_date }}"
                     aria-label="{{ day.long_date }}: {{ day.hours_label }} active, {{ day.keys_pressed }} keys, {{ day.lines }} lines"

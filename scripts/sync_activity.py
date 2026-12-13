@@ -41,6 +41,8 @@ from collections import defaultdict
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
+from levels import apply_levels
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = DATA / "activity.json"
@@ -205,19 +207,6 @@ def fmt_hours(hours: float) -> str:
     if hours >= 1:
         return f"{hours:.1f}h"
     return f"{int(round(hours * 60))}m"
-
-
-def level_for(keys: int, lines: int) -> int:
-    score = keys / 1000 + lines / 1000
-    if score <= 0:
-        return 0
-    if score < 18:
-        return 1
-    if score < 34:
-        return 2
-    if score < 50:
-        return 3
-    return 4
 
 
 def normalise_app(raw: str, aliases: dict[str, str]) -> str:
@@ -546,9 +535,10 @@ def build_payload(days: int, aw_url: str, repos: list[Path], tz,
             "languages": [
                 {"name": name, "label": f"{count:,} lines"} for name, count in languages
             ],
-            "level": level_for(int(keys), int(lines)),
         })
         day += timedelta(days=1)
+
+    apply_levels(entries)
 
     last30 = entries[-30:]
     summary = {

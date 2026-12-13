@@ -38,13 +38,6 @@
   --warn: #7a4a05;
   --warn-soft: #f2e5c9;
 
-  /* heatmap ramp */
-  --lv0: #e8e3d7;
-  --lv1: #c6dfd1;
-  --lv2: #8fc0a6;
-  --lv3: #4d9a76;
-  --lv4: #1b5a42;
-
   /* type */
   --font: "Archivo", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -90,12 +83,6 @@
   --info-soft: #16203a;
   --warn: #e7bb6a;
   --warn-soft: #2c2413;
-
-  --lv0: #1b2027;
-  --lv1: #173a2d;
-  --lv2: #206347;
-  --lv3: #2e8c63;
-  --lv4: #55c393;
 
   --shadow-pop: 0 32px 70px -28px rgba(0, 0, 0, 0.8);
 }
@@ -1313,13 +1300,9 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   border-radius: 1px;
   padding: 0;
   display: block;
-  background: var(--lv0);
   transition: box-shadow var(--dur) var(--ease), transform var(--dur) var(--ease);
 }
-.hm-cell[data-level="1"] { background: var(--lv1); }
-.hm-cell[data-level="2"] { background: var(--lv2); }
-.hm-cell[data-level="3"] { background: var(--lv3); }
-.hm-cell[data-level="4"] { background: var(--lv4); }
+/* background and the 0-4 intensity ramp live in activity.css */
 button.hm-cell:hover { box-shadow: 0 0 0 1.5px var(--ink); }
 button.hm-cell.is-selected { box-shadow: 0 0 0 2px var(--accent); }
 .hm-cell:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }

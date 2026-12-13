@@ -1,16 +1,16 @@
 {
   "generated": "2026-12-13",
-  "generated_at": "2026-12-13T21:37:47+05:30",
+  "generated_at": "2026-12-13T21:54:26+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 30.4,
-    "coding_hours": 10.5,
-    "keys_pressed": 26977,
-    "lines": 35165,
+    "hours": 30.7,
+    "coding_hours": 10.7,
+    "keys_pressed": 27356,
+    "lines": 35203,
     "active_days": 9,
     "best_day": "2026-12-13"
   },
@@ -26,7 +26,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-15",
@@ -39,7 +40,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-16",
@@ -52,7 +54,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-17",
@@ -65,7 +68,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-18",
@@ -78,7 +82,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-19",
@@ -91,7 +96,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-20",
@@ -104,7 +110,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-21",
@@ -117,7 +124,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-22",
@@ -130,7 +138,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-23",
@@ -143,7 +152,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-24",
@@ -156,7 +166,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-25",
@@ -169,7 +180,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-26",
@@ -182,7 +194,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-27",
@@ -195,7 +208,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-28",
@@ -208,7 +222,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-29",
@@ -221,7 +236,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-30",
@@ -234,7 +250,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2025-12-31",
@@ -247,7 +264,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-01",
@@ -260,7 +278,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-02",
@@ -273,7 +292,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-03",
@@ -286,7 +306,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-04",
@@ -299,7 +320,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-05",
@@ -312,7 +334,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-06",
@@ -325,7 +348,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-07",
@@ -338,7 +362,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-08",
@@ -351,7 +376,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-09",
@@ -364,7 +390,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-10",
@@ -377,7 +404,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-11",
@@ -390,7 +418,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-12",
@@ -403,7 +432,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-13",
@@ -416,7 +446,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-14",
@@ -429,7 +460,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-15",
@@ -442,7 +474,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-16",
@@ -455,7 +488,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-17",
@@ -468,7 +502,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-18",
@@ -481,7 +516,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-19",
@@ -494,7 +530,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-20",
@@ -507,7 +544,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-21",
@@ -520,7 +558,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-22",
@@ -533,7 +572,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-23",
@@ -546,7 +586,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-24",
@@ -559,7 +600,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-25",
@@ -572,7 +614,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-26",
@@ -585,7 +628,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-27",
@@ -598,7 +642,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-28",
@@ -611,7 +656,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-29",
@@ -624,7 +670,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-30",
@@ -637,7 +684,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-01-31",
@@ -650,7 +698,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-01",
@@ -663,7 +712,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-02",
@@ -676,7 +726,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-03",
@@ -689,7 +740,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-04",
@@ -702,7 +754,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-05",
@@ -715,7 +768,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-06",
@@ -728,7 +782,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-07",
@@ -741,7 +796,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-08",
@@ -754,7 +810,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-09",
@@ -767,7 +824,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-10",
@@ -780,7 +838,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-11",
@@ -793,7 +852,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-12",
@@ -806,7 +866,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-13",
@@ -819,7 +880,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-14",
@@ -832,7 +894,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-15",
@@ -845,7 +908,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-16",
@@ -858,7 +922,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-17",
@@ -871,7 +936,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-18",
@@ -884,7 +950,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-19",
@@ -897,7 +964,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-20",
@@ -910,7 +978,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-21",
@@ -923,7 +992,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-22",
@@ -936,7 +1006,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-23",
@@ -949,7 +1020,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-24",
@@ -962,7 +1034,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-25",
@@ -975,7 +1048,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-26",
@@ -988,7 +1062,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-27",
@@ -1001,7 +1076,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-02-28",
@@ -1014,7 +1090,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-01",
@@ -1027,7 +1104,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-02",
@@ -1040,7 +1118,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-03",
@@ -1053,7 +1132,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-04",
@@ -1066,7 +1146,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-05",
@@ -1079,7 +1160,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-06",
@@ -1092,7 +1174,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-07",
@@ -1105,7 +1188,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-08",
@@ -1118,7 +1202,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-09",
@@ -1131,7 +1216,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-10",
@@ -1144,7 +1230,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-11",
@@ -1157,7 +1244,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-12",
@@ -1170,7 +1258,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-13",
@@ -1183,7 +1272,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-14",
@@ -1196,7 +1286,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-15",
@@ -1209,7 +1300,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-16",
@@ -1222,7 +1314,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-17",
@@ -1235,7 +1328,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-18",
@@ -1248,7 +1342,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-19",
@@ -1261,7 +1356,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-20",
@@ -1274,7 +1370,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-21",
@@ -1287,7 +1384,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-22",
@@ -1300,7 +1398,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-23",
@@ -1313,7 +1412,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-24",
@@ -1326,7 +1426,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-25",
@@ -1339,7 +1440,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-26",
@@ -1352,7 +1454,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-27",
@@ -1365,7 +1468,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-28",
@@ -1378,7 +1482,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-29",
@@ -1391,7 +1496,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-30",
@@ -1404,7 +1510,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-03-31",
@@ -1417,7 +1524,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-01",
@@ -1430,7 +1538,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-02",
@@ -1443,7 +1552,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-03",
@@ -1456,7 +1566,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-04",
@@ -1469,7 +1580,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-05",
@@ -1482,7 +1594,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-06",
@@ -1495,7 +1608,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-07",
@@ -1508,7 +1622,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-08",
@@ -1521,7 +1636,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-09",
@@ -1534,7 +1650,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-10",
@@ -1547,7 +1664,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-11",
@@ -1560,7 +1678,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-12",
@@ -1573,7 +1692,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-13",
@@ -1586,7 +1706,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-14",
@@ -1599,7 +1720,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-15",
@@ -1612,7 +1734,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-16",
@@ -1625,7 +1748,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-17",
@@ -1638,7 +1762,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-18",
@@ -1651,7 +1776,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-19",
@@ -1664,7 +1790,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-20",
@@ -1677,7 +1804,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-21",
@@ -1690,7 +1818,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-22",
@@ -1703,7 +1832,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-23",
@@ -1716,7 +1846,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-24",
@@ -1729,7 +1860,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-25",
@@ -1742,7 +1874,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-26",
@@ -1755,7 +1888,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-27",
@@ -1768,7 +1902,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-28",
@@ -1781,7 +1916,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-29",
@@ -1794,7 +1930,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-04-30",
@@ -1807,7 +1944,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-01",
@@ -1820,7 +1958,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-02",
@@ -1833,7 +1972,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-03",
@@ -1846,7 +1986,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-04",
@@ -1859,7 +2000,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-05",
@@ -1872,7 +2014,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-06",
@@ -1885,7 +2028,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-07",
@@ -1898,7 +2042,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-08",
@@ -1911,7 +2056,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-09",
@@ -1924,7 +2070,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-10",
@@ -1937,7 +2084,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-11",
@@ -1950,7 +2098,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-12",
@@ -1963,7 +2112,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-13",
@@ -1976,7 +2126,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-14",
@@ -1989,7 +2140,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-15",
@@ -2002,7 +2154,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-16",
@@ -2015,7 +2168,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-17",
@@ -2028,7 +2182,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-18",
@@ -2041,7 +2196,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-19",
@@ -2054,7 +2210,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-20",
@@ -2067,7 +2224,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-21",
@@ -2080,7 +2238,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-22",
@@ -2093,7 +2252,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-23",
@@ -2106,7 +2266,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-24",
@@ -2119,7 +2280,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-25",
@@ -2132,7 +2294,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-26",
@@ -2145,7 +2308,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-27",
@@ -2158,7 +2322,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-28",
@@ -2171,7 +2336,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-29",
@@ -2184,7 +2350,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-30",
@@ -2197,7 +2364,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-05-31",
@@ -2210,7 +2378,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-01",
@@ -2223,7 +2392,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-02",
@@ -2236,7 +2406,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-03",
@@ -2249,7 +2420,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-04",
@@ -2262,7 +2434,8 @@
       "lines": 1,
       "tools": [],
       "languages": [],
-      "level": 1
+      "level": 0,
+      "active": true
     },
     {
       "date": "2026-06-05",
@@ -2275,7 +2448,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-06",
@@ -2288,7 +2462,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-07",
@@ -2301,7 +2476,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-08",
@@ -2314,7 +2490,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-09",
@@ -2327,7 +2504,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-10",
@@ -2340,7 +2518,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-11",
@@ -2353,7 +2532,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-12",
@@ -2366,7 +2546,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-13",
@@ -2379,7 +2560,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-14",
@@ -2392,7 +2574,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-15",
@@ -2405,7 +2588,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-16",
@@ -2418,7 +2602,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-17",
@@ -2431,7 +2616,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-18",
@@ -2444,7 +2630,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-19",
@@ -2457,7 +2644,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-20",
@@ -2470,7 +2658,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-21",
@@ -2483,7 +2672,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-22",
@@ -2496,7 +2686,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-23",
@@ -2509,7 +2700,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-24",
@@ -2522,7 +2714,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-25",
@@ -2535,7 +2728,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-26",
@@ -2548,7 +2742,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-27",
@@ -2561,7 +2756,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-28",
@@ -2574,7 +2770,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-29",
@@ -2587,7 +2784,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-06-30",
@@ -2600,7 +2798,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-01",
@@ -2613,7 +2812,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-02",
@@ -2626,7 +2826,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-03",
@@ -2639,7 +2840,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-04",
@@ -2652,7 +2854,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-05",
@@ -2665,7 +2868,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-06",
@@ -2678,7 +2882,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-07",
@@ -2691,7 +2896,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-08",
@@ -2704,7 +2910,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-09",
@@ -2717,7 +2924,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-10",
@@ -2730,7 +2938,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-11",
@@ -2743,7 +2952,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-12",
@@ -2756,7 +2966,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-13",
@@ -2769,7 +2980,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-14",
@@ -2782,7 +2994,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-15",
@@ -2795,7 +3008,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-16",
@@ -2808,7 +3022,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-17",
@@ -2821,7 +3036,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-18",
@@ -2834,7 +3050,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-19",
@@ -2847,7 +3064,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-20",
@@ -2860,7 +3078,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-21",
@@ -2873,7 +3092,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-22",
@@ -2886,7 +3106,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-23",
@@ -2899,7 +3120,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-24",
@@ -2912,7 +3134,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-25",
@@ -2925,7 +3148,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-26",
@@ -2938,7 +3162,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-27",
@@ -2951,7 +3176,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-28",
@@ -2964,7 +3190,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-29",
@@ -2977,7 +3204,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-30",
@@ -2990,7 +3218,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-07-31",
@@ -3003,7 +3232,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-01",
@@ -3016,7 +3246,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-02",
@@ -3029,7 +3260,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-03",
@@ -3042,7 +3274,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-04",
@@ -3055,7 +3288,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-05",
@@ -3068,7 +3302,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-06",
@@ -3081,7 +3316,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-07",
@@ -3094,7 +3330,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-08",
@@ -3107,7 +3344,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-09",
@@ -3120,7 +3358,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-10",
@@ -3133,7 +3372,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-11",
@@ -3146,7 +3386,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-12",
@@ -3159,7 +3400,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-13",
@@ -3172,7 +3414,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-14",
@@ -3185,7 +3428,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-15",
@@ -3198,7 +3442,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-16",
@@ -3211,7 +3456,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-17",
@@ -3224,7 +3470,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-18",
@@ -3237,7 +3484,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-19",
@@ -3250,7 +3498,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-20",
@@ -3263,7 +3512,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-21",
@@ -3276,7 +3526,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-22",
@@ -3289,7 +3540,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-23",
@@ -3302,7 +3554,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-24",
@@ -3315,7 +3568,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-25",
@@ -3328,7 +3582,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-26",
@@ -3341,7 +3596,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-27",
@@ -3354,7 +3610,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-28",
@@ -3367,7 +3624,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-29",
@@ -3397,7 +3655,8 @@
           "label": "23 lines"
         }
       ],
-      "level": 3
+      "level": 0,
+      "active": true
     },
     {
       "date": "2026-08-30",
@@ -3410,7 +3669,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-08-31",
@@ -3423,7 +3683,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-01",
@@ -3436,7 +3697,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-02",
@@ -3449,7 +3711,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-03",
@@ -3462,7 +3725,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-04",
@@ -3475,7 +3739,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-05",
@@ -3488,7 +3753,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-06",
@@ -3501,7 +3767,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-07",
@@ -3514,7 +3781,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-08",
@@ -3527,7 +3795,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-09",
@@ -3540,7 +3809,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-10",
@@ -3553,7 +3823,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-11",
@@ -3566,7 +3837,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-12",
@@ -3579,7 +3851,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-13",
@@ -3592,7 +3865,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-14",
@@ -3605,7 +3879,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-15",
@@ -3618,7 +3893,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-16",
@@ -3631,7 +3907,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-17",
@@ -3644,7 +3921,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-18",
@@ -3657,7 +3935,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-19",
@@ -3670,7 +3949,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-20",
@@ -3683,7 +3963,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-21",
@@ -3696,7 +3977,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-22",
@@ -3709,7 +3991,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-23",
@@ -3722,7 +4005,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-24",
@@ -3735,7 +4019,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-25",
@@ -3748,7 +4033,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-26",
@@ -3761,7 +4047,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-27",
@@ -3774,7 +4061,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-28",
@@ -3787,7 +4075,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-29",
@@ -3800,7 +4089,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-30",
@@ -3813,7 +4103,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-01",
@@ -3826,7 +4117,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-02",
@@ -3839,7 +4131,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-03",
@@ -3852,7 +4145,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-04",
@@ -3865,7 +4159,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-05",
@@ -3878,7 +4173,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-06",
@@ -3891,7 +4187,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-07",
@@ -3904,7 +4201,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-08",
@@ -3917,7 +4215,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-09",
@@ -3930,7 +4229,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-10",
@@ -3943,7 +4243,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-11",
@@ -3956,7 +4257,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-12",
@@ -3969,7 +4271,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-13",
@@ -3982,7 +4285,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-14",
@@ -3995,7 +4299,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-15",
@@ -4008,7 +4313,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-16",
@@ -4021,7 +4327,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-17",
@@ -4034,7 +4341,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-18",
@@ -4052,7 +4360,8 @@
           "label": "25 lines"
         }
       ],
-      "level": 1
+      "level": 0,
+      "active": true
     },
     {
       "date": "2026-10-19",
@@ -4070,7 +4379,8 @@
           "label": "1,184 lines"
         }
       ],
-      "level": 1
+      "level": 0,
+      "active": true
     },
     {
       "date": "2026-10-20",
@@ -4083,7 +4393,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-21",
@@ -4096,7 +4407,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-22",
@@ -4114,7 +4426,8 @@
           "label": "1,118 lines"
         }
       ],
-      "level": 1
+      "level": 0,
+      "active": true
     },
     {
       "date": "2026-10-23",
@@ -4132,7 +4445,8 @@
           "label": "116 lines"
         }
       ],
-      "level": 1
+      "level": 0,
+      "active": true
     },
     {
       "date": "2026-10-24",
@@ -4145,7 +4459,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-25",
@@ -4158,7 +4473,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-26",
@@ -4171,7 +4487,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-27",
@@ -4184,7 +4501,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-28",
@@ -4197,7 +4515,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-29",
@@ -4210,7 +4529,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-30",
@@ -4223,7 +4543,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-31",
@@ -4236,7 +4557,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-01",
@@ -4249,7 +4571,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-02",
@@ -4262,7 +4585,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-03",
@@ -4275,7 +4599,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-04",
@@ -4288,7 +4613,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-05",
@@ -4301,7 +4627,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-06",
@@ -4314,7 +4641,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-07",
@@ -4327,7 +4655,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-08",
@@ -4340,7 +4669,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-09",
@@ -4353,7 +4683,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-10",
@@ -4366,7 +4697,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-11",
@@ -4379,7 +4711,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-12",
@@ -4397,7 +4730,8 @@
           "label": "838 lines"
         }
       ],
-      "level": 1
+      "level": 0,
+      "active": true
     },
     {
       "date": "2026-11-13",
@@ -4410,7 +4744,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-14",
@@ -4423,7 +4758,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-15",
@@ -4436,7 +4772,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-16",
@@ -4449,7 +4786,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-17",
@@ -4462,7 +4800,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-18",
@@ -4475,7 +4814,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-19",
@@ -4488,7 +4828,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-20",
@@ -4501,7 +4842,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-21",
@@ -4523,7 +4865,8 @@
           "label": "471 lines"
         }
       ],
-      "level": 1
+      "level": 0,
+      "active": true
     },
     {
       "date": "2026-11-22",
@@ -4536,7 +4879,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-23",
@@ -4549,7 +4893,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-24",
@@ -4562,7 +4907,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-25",
@@ -4575,7 +4921,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-26",
@@ -4588,7 +4935,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-27",
@@ -4601,7 +4949,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-28",
@@ -4614,7 +4963,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-29",
@@ -4627,7 +4977,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-30",
@@ -4640,7 +4991,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-12-01",
@@ -4653,7 +5005,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-12-02",
@@ -4675,7 +5028,8 @@
           "label": "497 lines"
         }
       ],
-      "level": 1
+      "level": 0,
+      "active": true
     },
     {
       "date": "2026-12-03",
@@ -4688,7 +5042,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-12-04",
@@ -4701,7 +5056,8 @@
       "lines": 0,
       "tools": [],
       "languages": [],
-      "level": 0
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-12-05",
@@ -4732,7 +5088,8 @@
           "label": "785 lines"
         }
       ],
-      "level": 1
+      "level": 2,
+      "active": true
     },
     {
       "date": "2026-12-06",
@@ -4767,7 +5124,8 @@
           "label": "1 lines"
         }
       ],
-      "level": 1
+      "level": 3,
+      "active": true
     },
     {
       "date": "2026-12-07",
@@ -4806,7 +5164,8 @@
           "label": "17 lines"
         }
       ],
-      "level": 1
+      "level": 2,
+      "active": true
     },
     {
       "date": "2026-12-08",
@@ -4845,7 +5204,8 @@
           "label": "1 lines"
         }
       ],
-      "level": 1
+      "level": 2,
+      "active": true
     },
     {
       "date": "2026-12-09",
@@ -4884,7 +5244,8 @@
           "label": "185 lines"
         }
       ],
-      "level": 1
+      "level": 3,
+      "active": true
     },
     {
       "date": "2026-12-10",
@@ -4915,7 +5276,8 @@
           "label": "1 lines"
         }
       ],
-      "level": 1
+      "level": 1,
+      "active": true
     },
     {
       "date": "2026-12-11",
@@ -4950,7 +5312,8 @@
           "label": "2 lines"
         }
       ],
-      "level": 1
+      "level": 2,
+      "active": true
     },
     {
       "date": "2026-12-12",
@@ -4968,21 +5331,22 @@
         }
       ],
       "languages": [],
-      "level": 1
+      "level": 1,
+      "active": true
     },
     {
       "date": "2026-12-13",
       "weekday": "Sun",
       "long_date": "December 13, 2026",
-      "hours": 7.2,
-      "hours_label": "7.2h",
-      "coding_hours": 1.2,
-      "keys_pressed": 6959,
-      "lines": 0,
+      "hours": 7.5,
+      "hours_label": "7.5h",
+      "coding_hours": 1.4,
+      "keys_pressed": 7338,
+      "lines": 38,
       "tools": [
         {
           "name": "OpenCode",
-          "label": "1.3h"
+          "label": "1.4h"
         },
         {
           "name": "Antigravity",
@@ -4994,7 +5358,8 @@
         }
       ],
       "languages": [],
-      "level": 1
+      "level": 4,
+      "active": true
     }
   ]
 }

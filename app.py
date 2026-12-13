@@ -95,8 +95,17 @@ def build_heatmap(days: list[dict]) -> dict:
     return {"weeks": weeks, "months": months}
 
 
+def day_is_active(day: dict) -> bool:
+    """Any tracked activity — hours, keystrokes or commits.
+
+    Separate from ``level`` so git-only days (before ActivityWatch was
+    installed) keep their detail card while showing as an empty cell.
+    """
+    return bool(day.get("active", day["level"] > 0))
+
+
 def latest_days(days: list[dict], count: int = 7) -> list[dict]:
-    active = [d for d in days if d["level"] > 0]
+    active = [d for d in days if day_is_active(d)]
     return list(reversed(active[-count:]))
 
 

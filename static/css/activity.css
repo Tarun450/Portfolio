@@ -345,20 +345,23 @@
   border-radius: 3px;
   border: 0;
   padding: 0;
-  background: color-mix(in srgb, var(--line) 55%, transparent);
+  background: color-mix(in srgb, var(--line) 45%, transparent);
   transition: transform 120ms var(--ease), outline-color 120ms var(--ease);
 }
 
+/* Four evenly stepped shades of the accent. The levels are absolute slices of
+   tracked hours (see scripts/levels.py), so these stops need to stay clearly
+   apart by eye at 14px: light touch -> full accent. */
 .hm-cell[data-level="1"] {
-  background: color-mix(in srgb, var(--accent) 26%, var(--surface));
+  background: color-mix(in srgb, var(--accent) 30%, var(--surface));
 }
 
 .hm-cell[data-level="2"] {
-  background: color-mix(in srgb, var(--accent) 48%, var(--surface));
+  background: color-mix(in srgb, var(--accent) 54%, var(--surface));
 }
 
 .hm-cell[data-level="3"] {
-  background: color-mix(in srgb, var(--accent) 70%, var(--surface));
+  background: color-mix(in srgb, var(--accent) 78%, var(--surface));
 }
 
 .hm-cell[data-level="4"] {
