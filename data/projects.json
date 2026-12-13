@@ -4,7 +4,7 @@
     "wifi-chat",
     "metrolist",
     "reddit-finder",
-    "n8n-android",
+    "qwen4-fable-opencode",
     "ai-creator-agent"
   ],
   "projects": [
@@ -94,6 +94,29 @@
       "highlight": "Human-in-the-loop automation with deduplication built in."
     },
     {
+      "slug": "qwen4-fable-opencode",
+      "title": "Qwen4 Fable in OpenCode",
+      "status": "Completed",
+      "year": "2026",
+      "summary": "Run a 35B coding model free on Kaggle's dual T4 GPUs and use it inside OpenCode Desktop — no API keys or rented hardware.",
+      "desc": "Builds llama.cpp on Kaggle T4 x2, serves the Q4_K_M quant with its external engram table over an OpenAI-compatible API, and tunnels it to OpenCode Desktop via Pinggy. Two notebook cells and one config file — a $0 coding agent with tool calling intact.",
+      "stack": [
+        "llama.cpp",
+        "Kaggle T4 x2",
+        "GGUF",
+        "OpenCode",
+        "Pinggy tunnel"
+      ],
+      "links": {
+        "repo": "https://github.com/Tarun450/Qwen4-35B-A3B-Fable-In-Opencode",
+        "live": null
+      },
+      "thumb": "projects/qwen4-fable.svg",
+      "badge": "Open source · MIT",
+      "featured": true,
+      "highlight": "A 35B coding model on free GPUs — no API keys, no rented hardware, no local GPU."
+    },
+    {
       "slug": "n8n-android",
       "title": "n8n on Android",
       "status": "Experiment",
@@ -113,7 +136,7 @@
       },
       "thumb": "projects/n8n.svg",
       "badge": null,
-      "featured": true,
+      "featured": false,
       "highlight": "Turns an Android device into a self-hosted automation server."
     },
     {
