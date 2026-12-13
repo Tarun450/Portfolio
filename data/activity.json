@@ -1,33 +1,20 @@
 {
-  "generated": "2026-12-12",
-  "generated_at": "2026-12-12T20:54:01+05:30",
+  "generated": "2026-12-13",
+  "generated_at": "2026-12-13T21:37:47+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 23.1,
-    "coding_hours": 9.3,
-    "keys_pressed": 19942,
-    "lines": 35138,
-    "active_days": 8,
-    "best_day": "2026-12-06"
+    "hours": 30.4,
+    "coding_hours": 10.5,
+    "keys_pressed": 26977,
+    "lines": 35165,
+    "active_days": 9,
+    "best_day": "2026-12-13"
   },
   "days": [
-    {
-      "date": "2025-12-13",
-      "weekday": "Sat",
-      "long_date": "December 13, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "weekday": "Sun",
@@ -4969,15 +4956,41 @@
       "date": "2026-12-12",
       "weekday": "Sat",
       "long_date": "December 12, 2026",
-      "hours": 0.5,
-      "hours_label": "30m",
+      "hours": 0.6,
+      "hours_label": "36m",
       "coding_hours": 0.2,
-      "keys_pressed": 202,
-      "lines": 0,
+      "keys_pressed": 278,
+      "lines": 27,
       "tools": [
         {
           "name": "OpenCode",
           "label": "14m"
+        }
+      ],
+      "languages": [],
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "Sun",
+      "long_date": "December 13, 2026",
+      "hours": 7.2,
+      "hours_label": "7.2h",
+      "coding_hours": 1.2,
+      "keys_pressed": 6959,
+      "lines": 0,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "label": "1.3h"
+        },
+        {
+          "name": "Antigravity",
+          "label": "5m"
+        },
+        {
+          "name": "Unsloth AI Studio",
+          "label": "1m"
         }
       ],
       "languages": [],
