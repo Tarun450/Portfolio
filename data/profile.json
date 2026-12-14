@@ -37,7 +37,7 @@
     "Languages": [
       {
         "name": "Java",
-        "level": "Good"
+        "level": "good"
       },
       {
         "name": "C",
@@ -52,16 +52,8 @@
         "level": "intermediate"
       },
       {
-        "name": "HTML",
-        "level": "Good"
-      },
-      {
-        "name": "CSS",
-        "level": "Good"
-      },
-      {
         "name": "C++",
-        "level": "Intermediate"
+        "level": "intermediate"
       },
       {
         "name": "SQL",
@@ -82,38 +74,42 @@
         "level": "intermediate"
       },
       {
+        "name": "HTML",
+        "level": "good"
+      },
+      {
+        "name": "CSS",
+        "level": "good"
+      },
+      {
         "name": "REST APIs",
-        "level": "Beginner"
+        "level": "beginner"
       },
       {
         "name": "Firebase",
-        "level": "Beginner"
-      },
-      {
-        "name": "Android Studio",
         "level": "beginner"
       }
     ],
     "AI & automation": [
       {
         "name": "OpenCode",
-        "level": "Good"
+        "level": "good"
       },
       {
         "name": "Model Context Protocol",
-        "level": "Intermediate"
+        "level": "intermediate"
       },
       {
         "name": "n8n",
-        "level": "Good"
+        "level": "good"
       },
       {
         "name": "Hermes Agent",
-        "level": "Good"
+        "level": "good"
       },
       {
         "name": "OmniRoute",
-        "level": "Good"
+        "level": "good"
       },
       {
         "name": "Cloudflare Workers AI",
@@ -123,23 +119,27 @@
     "Tools & platforms": [
       {
         "name": "Git & GitHub",
-        "level": "Good"
+        "level": "good"
       },
       {
-        "name": "Linux / Termux",
-        "level": "Intermediate"
+        "name": "Linux (Termux, proot)",
+        "level": "intermediate"
       },
       {
         "name": "Gradle",
-        "level": "Beginner"
+        "level": "beginner"
       },
       {
         "name": "VS Code",
-        "level": "Good"
+        "level": "good"
       },
       {
         "name": "Antigravity",
-        "level": "Good"
+        "level": "good"
+      },
+      {
+        "name": "Android Studio",
+        "level": "beginner"
       }
     ]
   },

@@ -99,7 +99,7 @@
         </div>
         <ul class="sg-list">
           {% for s in items %}
-            <li class="sg-row"><span class="sg-skill">{{ s.name }}</span><span class="sg-level" data-level="{{ s.level }}">{{ s.level }}</span></li>
+            <li class="sg-row"><span class="sg-skill">{{ s.name }}</span><span class="sg-level" data-level="{{ s.level|lower }}">{{ s.level }}</span></li>
           {% endfor %}
         </ul>
       </div>

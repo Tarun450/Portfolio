@@ -22,6 +22,7 @@
   --ink: #15171b;
   --ink-2: #3a3e45;
   --muted: #5c616a;
+  --dim: #838891;
 
   /* lines */
   --line: #d9d3c5;
@@ -70,6 +71,7 @@
   --ink: #ede9e0;
   --ink-2: #c6c2b8;
   --muted: #9aa1aa;
+  --dim: #757d88;
 
   --line: #282d34;
   --line-2: #3e454f;
@@ -737,6 +739,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
 .sg-level::before { content: ""; width: 4px; height: 4px; background: currentColor; flex: none; }
 .sg-level[data-level="good"] { color: var(--good); }
 .sg-level[data-level="intermediate"] { color: var(--info); }
+.sg-level[data-level="beginner"] { color: var(--dim); }
 .sg-level[data-level="learning"] { color: var(--warn); }
 
 /* ---------- project cards ---------- */
