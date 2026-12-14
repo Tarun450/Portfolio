@@ -1,34 +1,20 @@
 {
-  "generated": "2026-12-13",
-  "generated_at": "2026-12-13T21:54:26+05:30",
+  "generated": "2026-12-14",
+  "generated_at": "2026-12-14T22:07:03+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 30.7,
-    "coding_hours": 10.7,
-    "keys_pressed": 27356,
-    "lines": 35203,
-    "active_days": 9,
+    "hours": 34.2,
+    "coding_hours": 11.8,
+    "keys_pressed": 32332,
+    "lines": 36996,
+    "active_days": 10,
     "best_day": "2026-12-13"
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "weekday": "Sun",
-      "long_date": "December 14, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0,
-      "active": false
-    },
     {
       "date": "2025-12-15",
       "weekday": "Mon",
@@ -5338,15 +5324,15 @@
       "date": "2026-12-13",
       "weekday": "Sun",
       "long_date": "December 13, 2026",
-      "hours": 7.5,
-      "hours_label": "7.5h",
-      "coding_hours": 1.4,
-      "keys_pressed": 7338,
-      "lines": 38,
+      "hours": 9.2,
+      "hours_label": "9.2h",
+      "coding_hours": 1.7,
+      "keys_pressed": 10015,
+      "lines": 1831,
       "tools": [
         {
           "name": "OpenCode",
-          "label": "1.4h"
+          "label": "1.8h"
         },
         {
           "name": "Antigravity",
@@ -5357,8 +5343,36 @@
           "label": "1m"
         }
       ],
-      "languages": [],
+      "languages": [
+        {
+          "name": "Python",
+          "label": "681 lines"
+        },
+        {
+          "name": "HTML/CSS",
+          "label": "11 lines"
+        }
+      ],
       "level": 4,
+      "active": true
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "Mon",
+      "long_date": "December 14, 2026",
+      "hours": 1.8,
+      "hours_label": "1.8h",
+      "coding_hours": 0.8,
+      "keys_pressed": 2299,
+      "lines": 0,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "label": "48m"
+        }
+      ],
+      "languages": [],
+      "level": 1,
       "active": true
     }
   ]
