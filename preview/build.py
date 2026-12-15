@@ -879,7 +879,7 @@ def build_activity() -> str:
             {icon('info')}
             <span>
                 Synced {esc(activity['generated'])} from ActivityWatch and local git history — hours and tools from
-              my desktop activity, lines from  commits.
+              my desktop activity, lines from commits.
             </span>
           </p>
         </section>

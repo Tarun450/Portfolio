@@ -210,7 +210,7 @@
           </span>
           {% else %}
           <span>
-            Synced {esc(activity['generated'])} from ActivityWatch and local git history — hours and tools from
+            Synced {{ activity.generated|datelabel }} from ActivityWatch and local git history — hours and tools from
             my desktop activity, lines from commits.
           </span>
           {% endif %}

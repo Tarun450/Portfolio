@@ -289,6 +289,20 @@ def _save_visitors(data: dict) -> None:
 
 # ---------------------------------------------------------------- routes
 
+@app.template_filter("datelabel")
+def datelabel(value) -> str:
+    """ISO date or datetime -> '14 Dec 2026'. Falls back to the raw string."""
+    if not value:
+        return ""
+    text = str(value).strip()
+    date_part = text[:10]
+    try:
+        parsed = datetime.strptime(date_part, "%Y-%m-%d")
+    except (ValueError, TypeError):
+        return text
+    return parsed.strftime("%d %b %Y")
+
+
 @app.context_processor
 def inject_globals():
     return {

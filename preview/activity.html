@@ -1310,10 +1310,10 @@
                 <path d="M12 8v5M12 16h.01" />
               </svg>
               <span>
-                Synced <span id="synced-date">2026-12-07</span> from ActivityWatch and local git history — hours and tools from
+                Synced <span id="synced-date">14 Dec 2026</span> from ActivityWatch and local git history — hours and tools from
                 my desktop activity, lines from commits.
               </span>
-              <script>document.getElementById("synced-date").textContent = new Date().toISOString().slice(0, 10);</script>
+              <script>document.getElementById("synced-date").textContent = new Date().toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" });</script>
             </p>
           </section>
 
