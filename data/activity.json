@@ -1,48 +1,20 @@
 {
-  "generated": "2026-12-15",
-  "generated_at": "2026-12-15T22:10:55+05:30",
+  "generated": "2026-12-17",
+  "generated_at": "2026-12-17T20:41:05+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 38.1,
-    "coding_hours": 13.5,
-    "keys_pressed": 37816,
-    "lines": 37141,
-    "active_days": 11,
+    "hours": 40.3,
+    "coding_hours": 14.2,
+    "keys_pressed": 38970,
+    "lines": 37163,
+    "active_days": 13,
     "best_day": "2026-12-13"
   },
   "days": [
-    {
-      "date": "2025-12-16",
-      "weekday": "Tue",
-      "long_date": "December 16, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0,
-      "active": false
-    },
-    {
-      "date": "2025-12-17",
-      "weekday": "Wed",
-      "long_date": "December 17, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0,
-      "active": false
-    },
     {
       "date": "2025-12-18",
       "weekday": "Thu",
@@ -5370,15 +5342,15 @@
       "date": "2026-12-15",
       "weekday": "Tue",
       "long_date": "December 15, 2026",
-      "hours": 3.5,
-      "hours_label": "3.5h",
-      "coding_hours": 1.4,
-      "keys_pressed": 5267,
-      "lines": 54,
+      "hours": 4.5,
+      "hours_label": "4.5h",
+      "coding_hours": 1.7,
+      "keys_pressed": 5605,
+      "lines": 76,
       "tools": [
         {
           "name": "OpenCode",
-          "label": "1.4h"
+          "label": "1.7h"
         }
       ],
       "languages": [
@@ -5391,7 +5363,45 @@
           "label": "3 lines"
         }
       ],
-      "level": 2,
+      "level": 3,
+      "active": true
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Wed",
+      "long_date": "December 16, 2026",
+      "hours": 0.3,
+      "hours_label": "18m",
+      "coding_hours": 0.1,
+      "keys_pressed": 213,
+      "lines": 0,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "label": "8m"
+        }
+      ],
+      "languages": [],
+      "level": 1,
+      "active": true
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Thu",
+      "long_date": "December 17, 2026",
+      "hours": 0.9,
+      "hours_label": "54m",
+      "coding_hours": 0.3,
+      "keys_pressed": 603,
+      "lines": 0,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "label": "19m"
+        }
+      ],
+      "languages": [],
+      "level": 1,
       "active": true
     }
   ]
