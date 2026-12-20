@@ -1,34 +1,20 @@
 {
-  "generated": "2026-12-19",
-  "generated_at": "2026-12-19T20:45:07+05:30",
+  "generated": "2026-12-20",
+  "generated_at": "2026-12-20T19:59:21+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 41.8,
-    "coding_hours": 14.4,
-    "keys_pressed": 40164,
-    "lines": 37215,
-    "active_days": 14,
+    "hours": 46.8,
+    "coding_hours": 14.9,
+    "keys_pressed": 44540,
+    "lines": 37260,
+    "active_days": 15,
     "best_day": "2026-12-13"
   },
   "days": [
-    {
-      "date": "2025-12-20",
-      "weekday": "Sat",
-      "long_date": "December 20, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0,
-      "active": false
-    },
     {
       "date": "2025-12-21",
       "weekday": "Sun",
@@ -5394,11 +5380,11 @@
       "date": "2026-12-19",
       "weekday": "Sat",
       "long_date": "December 19, 2026",
-      "hours": 1.4,
-      "hours_label": "1.4h",
+      "hours": 1.6,
+      "hours_label": "1.6h",
       "coding_hours": 0.1,
-      "keys_pressed": 1169,
-      "lines": 0,
+      "keys_pressed": 1204,
+      "lines": 45,
       "tools": [
         {
           "name": "OpenCode",
@@ -5407,6 +5393,33 @@
       ],
       "languages": [],
       "level": 1,
+      "active": true
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "Sun",
+      "long_date": "December 20, 2026",
+      "hours": 4.8,
+      "hours_label": "4.8h",
+      "coding_hours": 0.5,
+      "keys_pressed": 4341,
+      "lines": 0,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "label": "1.6h"
+        },
+        {
+          "name": "Antigravity",
+          "label": "13m"
+        },
+        {
+          "name": "Android Studio",
+          "label": "11m"
+        }
+      ],
+      "languages": [],
+      "level": 3,
       "active": true
     }
   ]
