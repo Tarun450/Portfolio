@@ -326,6 +326,7 @@ def home():
         featured=featured_projects(projects),
         experiments=projects["experiments"],
         github=github,
+        activity=get_activity(),
     )
 
 

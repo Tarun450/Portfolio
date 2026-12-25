@@ -1,34 +1,20 @@
 {
-  "generated": "2026-12-24",
-  "generated_at": "2026-12-24T22:10:19+05:30",
+  "generated": "2026-12-25",
+  "generated_at": "2026-12-25T09:02:19+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 55.5,
+    "hours": 55.9,
     "coding_hours": 15.4,
-    "keys_pressed": 53209,
-    "lines": 33205,
-    "active_days": 19,
+    "keys_pressed": 53845,
+    "lines": 33248,
+    "active_days": 20,
     "best_day": "2026-12-13"
   },
   "days": [
-    {
-      "date": "2025-12-25",
-      "weekday": "Thu",
-      "long_date": "December 25, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0,
-      "active": false
-    },
     {
       "date": "2025-12-26",
       "weekday": "Fri",
@@ -5439,15 +5425,15 @@
       "date": "2026-12-24",
       "weekday": "Thu",
       "long_date": "December 24, 2026",
-      "hours": 2.4,
-      "hours_label": "2.4h",
+      "hours": 2.6,
+      "hours_label": "2.6h",
       "coding_hours": 0.0,
-      "keys_pressed": 1777,
-      "lines": 614,
+      "keys_pressed": 2224,
+      "lines": 657,
       "tools": [
         {
           "name": "OpenCode",
-          "label": "1.1h"
+          "label": "1.2h"
         }
       ],
       "languages": [
@@ -5465,6 +5451,25 @@
         }
       ],
       "level": 2,
+      "active": true
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "Fri",
+      "long_date": "December 25, 2026",
+      "hours": 0.2,
+      "hours_label": "12m",
+      "coding_hours": 0.0,
+      "keys_pressed": 189,
+      "lines": 0,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "label": "9m"
+        }
+      ],
+      "languages": [],
+      "level": 1,
       "active": true
     }
   ]

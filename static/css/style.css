@@ -336,6 +336,22 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   background: var(--accent);
 }
 .rail-arrow { margin-left: auto; font-size: 0.8rem; color: var(--muted); }
+.rail-live {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 6px;
+  border-radius: var(--r);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.5625rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.rail-live .live-dot { width: 5px; height: 5px; }
 
 .rail-foot {
   margin-top: auto;
@@ -483,6 +499,13 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   vertical-align: -2px;
   animation: blink 1.2s steps(1) infinite;
 }
+.t-open {
+  color: #f0ece3;
+  text-decoration: none;
+  border-bottom: 1px dashed var(--panel-accent);
+  cursor: pointer;
+}
+.t-open:hover { color: var(--panel-accent); }
 @keyframes blink { 50% { opacity: 0; } }
 
 /* title-block facts */
@@ -598,6 +621,15 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
 .btn-sm { min-height: 38px; padding: 0 14px; font-size: 0.8rem; }
 .btn-icon { width: 44px; min-height: 44px; padding: 0; }
 .btn-icon-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.btn-live:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.live-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  flex: none;
+  background: var(--accent);
+  animation: blink 1.6s steps(1) infinite;
+}
 
 /* ---------- chips / tags / status ---------- */
 
@@ -1761,6 +1793,7 @@ button.hm-cell.is-selected { box-shadow: 0 0 0 2px var(--accent); }
   }
   .dock-link svg { width: 18px; height: 18px; }
   .dock-link.active { color: var(--accent); }
+  .dock-link .live-dot { margin-left: 5px; vertical-align: 1px; }
   .about, .split { grid-template-columns: minmax(0, 1fr); }
   .award { padding: 24px; }
 }
