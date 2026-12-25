@@ -1,16 +1,16 @@
 {
   "generated": "2026-12-25",
-  "generated_at": "2026-12-25T09:02:19+05:30",
+  "generated_at": "2026-12-25T22:10:17+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 55.9,
-    "coding_hours": 15.4,
-    "keys_pressed": 53845,
-    "lines": 33248,
+    "hours": 62.2,
+    "coding_hours": 15.7,
+    "keys_pressed": 61700,
+    "lines": 33317,
     "active_days": 20,
     "best_day": "2026-12-13"
   },
@@ -5457,19 +5457,36 @@
       "date": "2026-12-25",
       "weekday": "Fri",
       "long_date": "December 25, 2026",
-      "hours": 0.2,
-      "hours_label": "12m",
-      "coding_hours": 0.0,
-      "keys_pressed": 189,
-      "lines": 0,
+      "hours": 6.5,
+      "hours_label": "6.5h",
+      "coding_hours": 0.3,
+      "keys_pressed": 8044,
+      "lines": 69,
       "tools": [
         {
           "name": "OpenCode",
-          "label": "9m"
+          "label": "2.6h"
+        },
+        {
+          "name": "Antigravity",
+          "label": "16m"
+        },
+        {
+          "name": "Unsloth AI Studio",
+          "label": "4m"
         }
       ],
-      "languages": [],
-      "level": 1,
+      "languages": [
+        {
+          "name": "HTML/CSS",
+          "label": "38 lines"
+        },
+        {
+          "name": "Python",
+          "label": "1 lines"
+        }
+      ],
+      "level": 4,
       "active": true
     }
   ]
