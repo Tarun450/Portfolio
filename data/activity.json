@@ -1,34 +1,20 @@
 {
-  "generated": "2026-12-26",
-  "generated_at": "2026-12-26T22:49:47+05:30",
+  "generated": "2026-12-27",
+  "generated_at": "2026-12-27T22:12:58+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 65.2,
+    "hours": 68.2,
     "coding_hours": 15.7,
-    "keys_pressed": 65562,
-    "lines": 33347,
-    "active_days": 21,
+    "keys_pressed": 70751,
+    "lines": 33374,
+    "active_days": 22,
     "best_day": "2026-12-13"
   },
   "days": [
-    {
-      "date": "2025-12-27",
-      "weekday": "Sat",
-      "long_date": "December 27, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0,
-      "active": false
-    },
     {
       "date": "2025-12-28",
       "weekday": "Sun",
@@ -5482,12 +5468,35 @@
       "hours": 3.0,
       "hours_label": "3.0h",
       "coding_hours": 0.0,
-      "keys_pressed": 3794,
+      "keys_pressed": 3821,
+      "lines": 27,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "label": "1.3h"
+        }
+      ],
+      "languages": [],
+      "level": 2,
+      "active": true
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": "Sun",
+      "long_date": "December 27, 2026",
+      "hours": 3.0,
+      "hours_label": "3.0h",
+      "coding_hours": 0.0,
+      "keys_pressed": 5162,
       "lines": 0,
       "tools": [
         {
           "name": "OpenCode",
           "label": "1.3h"
+        },
+        {
+          "name": "Unsloth AI Studio",
+          "label": "15m"
         }
       ],
       "languages": [],
