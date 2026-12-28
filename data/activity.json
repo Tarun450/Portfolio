@@ -1,34 +1,20 @@
 {
-  "generated": "2026-12-27",
-  "generated_at": "2026-12-27T22:12:58+05:30",
+  "generated": "2026-12-28",
+  "generated_at": "2026-12-28T22:31:01+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 68.2,
-    "coding_hours": 15.7,
-    "keys_pressed": 70751,
-    "lines": 33374,
-    "active_days": 22,
+    "hours": 71.6,
+    "coding_hours": 15.9,
+    "keys_pressed": 74489,
+    "lines": 33404,
+    "active_days": 23,
     "best_day": "2026-12-13"
   },
   "days": [
-    {
-      "date": "2025-12-28",
-      "weekday": "Sun",
-      "long_date": "December 28, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0,
-      "active": false
-    },
     {
       "date": "2025-12-29",
       "weekday": "Mon",
@@ -4156,16 +4142,11 @@
       "hours_label": "0m",
       "coding_hours": 0.0,
       "keys_pressed": 0,
-      "lines": 25,
+      "lines": 0,
       "tools": [],
-      "languages": [
-        {
-          "name": "Kotlin",
-          "label": "25 lines"
-        }
-      ],
+      "languages": [],
       "level": 0,
-      "active": true
+      "active": false
     },
     {
       "date": "2026-10-19",
@@ -4175,16 +4156,11 @@
       "hours_label": "0m",
       "coding_hours": 0.0,
       "keys_pressed": 0,
-      "lines": 1184,
+      "lines": 0,
       "tools": [],
-      "languages": [
-        {
-          "name": "Kotlin",
-          "label": "1,184 lines"
-        }
-      ],
+      "languages": [],
       "level": 0,
-      "active": true
+      "active": false
     },
     {
       "date": "2026-10-20",
@@ -4222,16 +4198,11 @@
       "hours_label": "0m",
       "coding_hours": 0.0,
       "keys_pressed": 0,
-      "lines": 1118,
+      "lines": 0,
       "tools": [],
-      "languages": [
-        {
-          "name": "Kotlin",
-          "label": "1,118 lines"
-        }
-      ],
+      "languages": [],
       "level": 0,
-      "active": true
+      "active": false
     },
     {
       "date": "2026-10-23",
@@ -4241,16 +4212,11 @@
       "hours_label": "0m",
       "coding_hours": 0.0,
       "keys_pressed": 0,
-      "lines": 116,
+      "lines": 0,
       "tools": [],
-      "languages": [
-        {
-          "name": "Kotlin",
-          "label": "116 lines"
-        }
-      ],
+      "languages": [],
       "level": 0,
-      "active": true
+      "active": false
     },
     {
       "date": "2026-10-24",
@@ -5484,11 +5450,11 @@
       "date": "2026-12-27",
       "weekday": "Sun",
       "long_date": "December 27, 2026",
-      "hours": 3.0,
-      "hours_label": "3.0h",
+      "hours": 3.2,
+      "hours_label": "3.2h",
       "coding_hours": 0.0,
-      "keys_pressed": 5162,
-      "lines": 0,
+      "keys_pressed": 5208,
+      "lines": 30,
       "tools": [
         {
           "name": "OpenCode",
@@ -5497,6 +5463,29 @@
         {
           "name": "Unsloth AI Studio",
           "label": "15m"
+        }
+      ],
+      "languages": [],
+      "level": 2,
+      "active": true
+    },
+    {
+      "date": "2026-12-28",
+      "weekday": "Mon",
+      "long_date": "December 28, 2026",
+      "hours": 3.2,
+      "hours_label": "3.2h",
+      "coding_hours": 0.2,
+      "keys_pressed": 3692,
+      "lines": 0,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "label": "52m"
+        },
+        {
+          "name": "Android Studio",
+          "label": "10m"
         }
       ],
       "languages": [],
