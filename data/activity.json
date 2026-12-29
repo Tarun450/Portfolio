@@ -1,34 +1,20 @@
 {
-  "generated": "2026-12-28",
-  "generated_at": "2026-12-28T22:31:01+05:30",
+  "generated": "2026-12-29",
+  "generated_at": "2026-12-29T23:07:01+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "summary": {
     "days": 365,
     "window_days": 30,
-    "hours": 71.6,
-    "coding_hours": 15.9,
-    "keys_pressed": 74489,
-    "lines": 33404,
-    "active_days": 23,
+    "hours": 75.2,
+    "coding_hours": 16.3,
+    "keys_pressed": 77604,
+    "lines": 33595,
+    "active_days": 24,
     "best_day": "2026-12-13"
   },
   "days": [
-    {
-      "date": "2025-12-29",
-      "weekday": "Mon",
-      "long_date": "December 29, 2025",
-      "hours": 0.0,
-      "hours_label": "0m",
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": [],
-      "level": 0,
-      "active": false
-    },
     {
       "date": "2025-12-30",
       "weekday": "Tue",
@@ -5473,15 +5459,15 @@
       "date": "2026-12-28",
       "weekday": "Mon",
       "long_date": "December 28, 2026",
-      "hours": 3.2,
-      "hours_label": "3.2h",
+      "hours": 3.6,
+      "hours_label": "3.6h",
       "coding_hours": 0.2,
-      "keys_pressed": 3692,
-      "lines": 0,
+      "keys_pressed": 3791,
+      "lines": 46,
       "tools": [
         {
           "name": "OpenCode",
-          "label": "52m"
+          "label": "53m"
         },
         {
           "name": "Android Studio",
@@ -5489,6 +5475,34 @@
         }
       ],
       "languages": [],
+      "level": 2,
+      "active": true
+    },
+    {
+      "date": "2026-12-29",
+      "weekday": "Tue",
+      "long_date": "December 29, 2026",
+      "hours": 3.2,
+      "hours_label": "3.2h",
+      "coding_hours": 0.4,
+      "keys_pressed": 3016,
+      "lines": 145,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "label": "1.4h"
+        },
+        {
+          "name": "Android Studio",
+          "label": "18m"
+        }
+      ],
+      "languages": [
+        {
+          "name": "Kotlin",
+          "label": "145 lines"
+        }
+      ],
       "level": 2,
       "active": true
     }
