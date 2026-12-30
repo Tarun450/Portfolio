@@ -44,7 +44,7 @@ Visit the website to explore my work and learn more about me.
 
 ## 📬 Connect With Me
 
-- **GitHub:** [@Tarun450](https://github.com/Tarun450)
+- **GitHub:** [@Tarun450](https://github.com/taruntripuragiri)
 - **LinkedIn:** [Tarun Tripuragiri](https://www.linkedin.com/in/taruntripuragiri/)
 
 ---

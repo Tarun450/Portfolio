@@ -42,7 +42,7 @@
         "Wi-Fi Direct"
       ],
       "links": {
-        "repo": "https://github.com/Tarun450/wifi-chat",
+        "repo": "https://github.com/taruntripuragiri/wifi-chat",
         "live": null
       },
       "thumb": "projects/wifi.svg",
@@ -63,7 +63,7 @@
         "Design systems"
       ],
       "links": {
-        "repo": "https://github.com/Tarun450/Metrolist",
+        "repo": "https://github.com/taruntripuragiri/Metrolist",
         "live": null
       },
       "thumb": "projects/metrolist.svg",
@@ -85,7 +85,7 @@
         "Google Sheets"
       ],
       "links": {
-        "repo": "https://github.com/Tarun450/Reddit-pulse",
+        "repo": "https://github.com/taruntripuragiri/Reddit-pulse",
         "live": null
       },
       "thumb": "projects/reddit.svg",
@@ -108,7 +108,7 @@
         "Pinggy tunnel"
       ],
       "links": {
-        "repo": "https://github.com/Tarun450/Qwen4-35B-A3B-Fable-In-Opencode",
+        "repo": "https://github.com/taruntripuragiri/Qwen4-35B-A3B-Fable-In-Opencode",
         "live": null
       },
       "thumb": "projects/qwen4-fable.svg",
@@ -131,7 +131,7 @@
         "MCP"
       ],
       "links": {
-        "repo": "https://github.com/Tarun450/N8N-on-Android",
+        "repo": "https://github.com/taruntripuragiri/N8N-on-Android",
         "live": null
       },
       "thumb": "projects/n8n.svg",
@@ -153,7 +153,7 @@
         "GitHub Pages"
       ],
       "links": {
-        "repo": "https://github.com/Tarun450/olive-oak-menu",
+        "repo": "https://github.com/taruntripuragiri/olive-oak-menu",
         "live": "https://tarun450.github.io/olive-oak-menu/"
       },
       "thumb": "projects/olive.svg",
@@ -175,7 +175,7 @@
         "Cloudflare Workers AI"
       ],
       "links": {
-        "repo": "https://github.com/Tarun450/Hermes-Agent-Mobile-Setup",
+        "repo": "https://github.com/taruntripuragiri/Hermes-Agent-Mobile-Setup",
         "live": null
       },
       "thumb": "projects/hermes.svg",
@@ -197,7 +197,7 @@
         "JavaScript"
       ],
       "links": {
-        "repo": "https://github.com/Tarun450/AI-creator-agent",
+        "repo": "https://github.com/taruntripuragiri/AI-creator-agent",
         "live": null
       },
       "thumb": "projects/ai-creator.svg",
