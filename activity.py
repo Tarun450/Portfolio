@@ -76,10 +76,31 @@ def summarize(days: list[dict]) -> dict:
         "coding_hours": round(sum(d.get("coding_hours", 0) for d in last30), 1),
         "keys_pressed": sum(d.get("keys_pressed", 0) for d in last30),
         "lines": sum(d.get("lines", 0) for d in last30),
-        "active_days": sum(1 for d in last30 if d.get("hours", 0) > 0),
+        "active_days": sum(1 for d in last30 if is_active(d)),
         "best_day": max(last30, key=lambda d: d.get("hours", 0))["date"]
         if any(d.get("hours", 0) > 0 for d in last30)
         else None,
+    }
+
+
+def raw_day(day: date, *, hours: float, coding_hours: float, keys_pressed: int,
+            lines: int, tools: list[dict] | None = None,
+            languages: list[dict] | None = None) -> dict:
+    """One writer-side day record: raw measurements only, no derived fields.
+
+    Derived display fields (weekday, long_date, labels, level, active,
+    summary) are computed at load by the content seam — writers never
+    compute them. ``tools`` entries are ``{name, seconds}`` and
+    ``languages`` entries are ``{name, lines}``.
+    """
+    return {
+        "date": day.isoformat(),
+        "hours": round(float(hours), 1),
+        "coding_hours": round(float(coding_hours), 1),
+        "keys_pressed": int(keys_pressed),
+        "lines": int(lines),
+        "tools": [{"name": t["name"], "seconds": t["seconds"]} for t in (tools or [])],
+        "languages": [{"name": l["name"], "lines": int(l["lines"])} for l in (languages or [])],
     }
 
 

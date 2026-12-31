@@ -23,8 +23,8 @@
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">{{ icons[name] | safe }}</svg>
 {%- endmacro %}
 
-{% macro status_chip(status) -%}
-  {% set cls = {
+{% macro status_chip(status, cls=None) -%}
+  {% set cls = cls if cls is not none else {
     'Awarded': 'chip-good',
     'Completed': 'chip-good',
     'In progress': 'chip-info',
@@ -46,7 +46,7 @@
     </div>
     <div class="pcard-body">
       <div class="pcard-top">
-        {{ status_chip(p.status) }}
+        {{ status_chip(p.status, p.status_class) }}
         <span class="pcard-year">{{ p.year }}</span>
       </div>
       {% if detailed %}

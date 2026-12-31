@@ -45,7 +45,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from activity import apply_levels, fmt_hours, fmt_minutes, summarize  # noqa: E402
+from activity import raw_day, summarize  # noqa: E402
 DATA = ROOT / "data"
 OUT = DATA / "activity.json"
 CONFIG = DATA / "tracker.json"
@@ -472,44 +472,42 @@ def git_activity(repos: list[Path], start: date, end: date, tz, authors: list[st
 
 def build_entries(aw: dict, git_lines: dict, git_langs: dict,
                   start_day: date, end_day: date) -> list[dict]:
-    """Pure: collected AW/git data -> per-day entries with levels applied."""
+    """Pure: collected AW/git data -> raw per-day entries (measurements only).
+
+    Display derivation (labels, levels, summary) happens at load in
+    content.py; writers never compute it.
+    """
     entries = []
     day = start_day
     while day <= end_day:
-        active_seconds = aw["active_by_day"].get(day, 0.0)
-        coding = aw["coding_seconds"].get(day, 0.0)
-        keys = aw["keys_by_day"].get(day, 0)
-        lines = git_lines.get(day, 0)
-
-        tools = sorted(
-            aw["tool_seconds"].get(day, {}).items(),
-            key=lambda kv: kv[1],
-            reverse=True,
-        )[:5]
-        languages = sorted(
-            git_langs.get(day, {}).items(),
-            key=lambda kv: kv[1],
-            reverse=True,
-        )[:4]
-
-        hours = round(active_seconds / 3600, 1)
-        entries.append({
-            "date": day.isoformat(),
-            "weekday": day.strftime("%a"),
-            "long_date": f"{day.strftime('%B')} {day.day}, {day.year}",
-            "hours": hours,
-            "hours_label": fmt_hours(hours),
-            "coding_hours": round(coding / 3600, 1),
-            "keys_pressed": int(keys),
-            "lines": int(lines),
-            "tools": [{"name": name, "label": fmt_minutes(secs)} for name, secs in tools],
-            "languages": [
-                {"name": name, "label": f"{count:,} lines"} for name, count in languages
-            ],
-        })
+        tools = [
+            {"name": name, "seconds": secs}
+            for name, secs in sorted(
+                aw["tool_seconds"].get(day, {}).items(),
+                key=lambda kv: kv[1],
+                reverse=True,
+            )[:5]
+        ]
+        languages = [
+            {"name": name, "lines": int(count)}
+            for name, count in sorted(
+                git_langs.get(day, {}).items(),
+                key=lambda kv: kv[1],
+                reverse=True,
+            )[:4]
+        ]
+        entries.append(raw_day(
+            day,
+            hours=aw["active_by_day"].get(day, 0.0) / 3600,
+            coding_hours=aw["coding_seconds"].get(day, 0.0) / 3600,
+            keys_pressed=aw["keys_by_day"].get(day, 0),
+            lines=git_lines.get(day, 0),
+            tools=tools,
+            languages=languages,
+        ))
         day += timedelta(days=1)
 
-    return apply_levels(entries)
+    return entries
 
 
 def build_payload(days: int, aw_url: str, repos: list[Path], tz,
@@ -550,9 +548,9 @@ def build_payload(days: int, aw_url: str, repos: list[Path], tz,
             "source": "activitywatch+git",
             "demo": False,
             "note": "Live data synced from ActivityWatch and local git history.",
-            "summary": summary,
             "days": entries,
         },
+        "summary": summary,  # for CLI printing only; derived again at load
         "skipped_repos": skipped,
         "window_count": aw["window_count"],
     }
@@ -643,11 +641,10 @@ def main() -> int:
             "source": "activitywatch+git",
             "demo": False,
             "note": "Live data synced from ActivityWatch and local git history.",
-            "summary": {**summarize([]), "days": args.days},
             "days": [],
         }
 
-    summary = payload["summary"]
+    summary = result.get("summary") or {**summarize([]), "days": args.days}
     print(f"Window: last {args.days} days · {len(payload['days'])} day records")
     print(f"Repos:  {len(repos)}")
     for repo in repos:

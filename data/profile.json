@@ -14,7 +14,7 @@
     "graduation": "2028",
     "cgpa": "7.15"
   },
-  "intro": "I'm a Computer Science Engineering student who likes building things that actually get used — web apps, Android experiments, and AI-powered workflows. I learn by taking projects apart, understanding how they work, and shipping small improvements.",
+  "intro": "I'm a Computer Science Engineering student who likes building things that actually get used \u2014 web apps, Android experiments, and AI-powered workflows. I learn by taking projects apart, understanding how they work, and shipping small improvements.",
   "bio": [
     "I started programming in 2023, mostly out of curiosity about how the software I used every day was put together. That curiosity turned into a habit: pick a project, build a small version of it, break it, and learn why it broke.",
     "Most of my work sites where web development meets AI tooling. I've built Android experiments, automation workflows, and UI customizations of open-source apps. I'm comfortable reading unfamiliar codebases and changing them carefully rather than starting from zero.",
@@ -177,7 +177,7 @@
     },
     {
       "year": "2025",
-      "title": "3rd place — MVGR Genz Pulse Hackathon",
+      "title": "3rd place \u2014 MVGR Genz Pulse Hackathon",
       "desc": "Led a four-member team to build the Real-Time Scam Simulator, an awareness tool for digital arrest scams."
     },
     {
@@ -193,12 +193,12 @@
     },
     {
       "name": "Introduction to Model Context Protocol",
-      "issuer": "Anthropic · Skilljar"
+      "issuer": "Anthropic \u00b7 Skilljar"
     }
   ],
   "achievements": [
     {
-      "title": "3rd Place — MVGR Genz Pulse Hackathon",
+      "title": "3rd Place \u2014 MVGR Genz Pulse Hackathon",
       "year": "2025",
       "detail": "Team leader of a four-member team. Built the Real-Time Scam Simulator. Conducted in collaboration with HackerRank.",
       "chips": [
@@ -206,7 +206,9 @@
         "4 members",
         "HackerRank",
         "MVGR"
-      ]
+      ],
+      "kicker": "Hackathon \u00b7 2025",
+      "place": "3rd place"
     }
   ],
   "learning": [

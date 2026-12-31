@@ -13,7 +13,7 @@
       "title": "Real-Time Scam Simulator",
       "status": "Awarded",
       "year": "2025",
-      "summary": "An awareness tool that simulates digital arrest scams so people — especially elderly users — can recognise fraud techniques safely.",
+      "summary": "An awareness tool that simulates digital arrest scams so people \u2014 especially elderly users \u2014 can recognise fraud techniques safely.",
       "desc": "A simulated mobile operating-system interface with AI-powered calls and messages, built to walk users through a scam scenario without any real risk. A vulnerability score shows how a user responded and turns the experience into a teaching moment about social engineering.",
       "stack": [
         "Web interface",
@@ -25,8 +25,7 @@
         "live": null
       },
       "thumb": "projects/scam.svg",
-      "badge": "3rd place · Genz Pulse 2025",
-      "featured": true,
+      "badge": "3rd place \u00b7 Genz Pulse 2025",
       "highlight": "Team leader of a four-member team at the MVGR Genz Pulse Hackathon, conducted with HackerRank."
     },
     {
@@ -34,7 +33,7 @@
       "title": "WiFi Chat",
       "status": "In progress",
       "year": "2025",
-      "summary": "An Android messaging app that lets nearby devices talk over Wi-Fi Direct — no internet connection required.",
+      "summary": "An Android messaging app that lets nearby devices talk over Wi-Fi Direct \u2014 no internet connection required.",
       "desc": "Built around Android's Wi-Fi Direct APIs, the app discovers nearby peers and opens a local messaging channel between them. The initial working stage is complete: device discovery, connection setup, and message exchange.",
       "stack": [
         "Android",
@@ -47,16 +46,15 @@
       },
       "thumb": "projects/wifi.svg",
       "badge": null,
-      "featured": true,
       "highlight": "Offline-first messaging concept for places without reliable connectivity."
     },
     {
       "slug": "metrolist",
-      "title": "Metrolist — UI Redesign",
+      "title": "Metrolist \u2014 UI Redesign",
       "status": "In progress",
       "year": "2026",
       "summary": "A customized fork of the open-source Metrolist music app, redesigned with a Spotify-inspired interface while keeping its backend intact.",
-      "desc": "The goal is a full visual overhaul — a consistent design system, custom UI components, and an Obsidian & Emerald theme — without touching playback, the database, or the existing APIs. Stage 2A theme tokens are done; the redesign continues component by component.",
+      "desc": "The goal is a full visual overhaul \u2014 a consistent design system, custom UI components, and an Obsidian & Emerald theme \u2014 without touching playback, the database, or the existing APIs. Stage 2A theme tokens are done; the redesign continues component by component.",
       "stack": [
         "Android",
         "Kotlin",
@@ -68,7 +66,6 @@
       },
       "thumb": "projects/metrolist.svg",
       "badge": "Open source fork",
-      "featured": true,
       "highlight": "Preserves upstream functionality while rebuilding the interface from the ground up."
     },
     {
@@ -77,7 +74,7 @@
       "status": "Live",
       "year": "2026",
       "summary": "An automation workflow that finds useful opportunities on Reddit, filters duplicates, and delivers results to Telegram and Google Sheets.",
-      "desc": "Collects relevant Reddit posts, processes them with AI, avoids duplicate links, and sends curated results through Telegram. A manual review step stays in the loop by design — the workflow assists a human rather than replacing one.",
+      "desc": "Collects relevant Reddit posts, processes them with AI, avoids duplicate links, and sends curated results through Telegram. A manual review step stays in the loop by design \u2014 the workflow assists a human rather than replacing one.",
       "stack": [
         "n8n",
         "AI processing",
@@ -90,7 +87,6 @@
       },
       "thumb": "projects/reddit.svg",
       "badge": null,
-      "featured": true,
       "highlight": "Human-in-the-loop automation with deduplication built in."
     },
     {
@@ -98,8 +94,8 @@
       "title": "Qwen4 Fable in OpenCode",
       "status": "Completed",
       "year": "2026",
-      "summary": "Run a 35B coding model free on Kaggle's dual T4 GPUs and use it inside OpenCode Desktop — no API keys or rented hardware.",
-      "desc": "Builds llama.cpp on Kaggle T4 x2, serves the Q4_K_M quant with its external engram table over an OpenAI-compatible API, and tunnels it to OpenCode Desktop via Pinggy. Two notebook cells and one config file — a $0 coding agent with tool calling intact.",
+      "summary": "Run a 35B coding model free on Kaggle's dual T4 GPUs and use it inside OpenCode Desktop \u2014 no API keys or rented hardware.",
+      "desc": "Builds llama.cpp on Kaggle T4 x2, serves the Q4_K_M quant with its external engram table over an OpenAI-compatible API, and tunnels it to OpenCode Desktop via Pinggy. Two notebook cells and one config file \u2014 a $0 coding agent with tool calling intact.",
       "stack": [
         "llama.cpp",
         "Kaggle T4 x2",
@@ -112,9 +108,8 @@
         "live": null
       },
       "thumb": "projects/qwen4-fable.svg",
-      "badge": "Open source · MIT",
-      "featured": true,
-      "highlight": "A 35B coding model on free GPUs — no API keys, no rented hardware, no local GPU."
+      "badge": "Open source \u00b7 MIT",
+      "highlight": "A 35B coding model on free GPUs \u2014 no API keys, no rented hardware, no local GPU."
     },
     {
       "slug": "n8n-android",
@@ -136,15 +131,14 @@
       },
       "thumb": "projects/n8n.svg",
       "badge": null,
-      "featured": false,
       "highlight": "Turns an Android device into a self-hosted automation server."
     },
     {
       "slug": "olive-oak",
-      "title": "Olive & Oak — Menu Card",
+      "title": "Olive & Oak \u2014 Menu Card",
       "status": "Live",
       "year": "2026",
-      "summary": "A static restaurant menu website deployed on GitHub Pages — a real-world UI/UX demo and freelance portfolio piece.",
+      "summary": "A static restaurant menu website deployed on GitHub Pages \u2014 a real-world UI/UX demo and freelance portfolio piece.",
       "desc": "A warm, typography-led menu card for a restaurant: sections, prices, and dish descriptions arranged for quick scanning on a phone. Built as a static site and deployed through GitHub Pages.",
       "stack": [
         "HTML",
@@ -158,8 +152,7 @@
       },
       "thumb": "projects/olive.svg",
       "badge": "Live",
-      "featured": true,
-      "highlight": "Deployed and publicly accessible — designed as a freelance demo."
+      "highlight": "Deployed and publicly accessible \u2014 designed as a freelance demo."
     },
     {
       "slug": "hermes-mobile",
@@ -180,7 +173,6 @@
       },
       "thumb": "projects/hermes.svg",
       "badge": null,
-      "featured": false,
       "highlight": "Agent skills and model configuration on a phone."
     },
     {
@@ -188,7 +180,7 @@
       "title": "AI Creator Agent",
       "status": "Completed",
       "year": "2026",
-      "summary": "An n8n workflow that turns four tech feeds into one daily post for X — and publishes nothing when a draft fails its quality gate.",
+      "summary": "An n8n workflow that turns four tech feeds into one daily post for X \u2014 and publishes nothing when a draft fails its quality gate.",
       "desc": "A single workflow you import into n8n: it pulls candidates from Hacker News, GitHub, arXiv and a security feed, removes duplicates, and has a model write one post in a fixed editorial voice. A deterministic gate then checks self-scores, factual risk, banned phrasing, hashtags, length and overlap with earlier posts before anything reaches X. It runs locally or on a hosted n8n instance, and rejected drafts are logged rather than published.",
       "stack": [
         "n8n",
@@ -201,9 +193,8 @@
         "live": null
       },
       "thumb": "projects/ai-creator.svg",
-      "badge": "Open source · MIT",
-      "featured": true,
-      "highlight": "The gate is code the model can't argue past — if a post fails a check, that day publishes nothing."
+      "badge": "Open source \u00b7 MIT",
+      "highlight": "The gate is code the model can't argue past \u2014 if a post fails a check, that day publishes nothing."
     }
   ],
   "experiments": [

@@ -350,7 +350,7 @@
 }
 
 /* Four evenly stepped shades of the accent. The levels are absolute slices of
-   tracked hours (see scripts/levels.py), so these stops need to stay clearly
+   tracked hours (see activity.py), so these stops need to stay clearly
    apart by eye at 14px: light touch -> full accent. */
 .hm-cell[data-level="1"] {
   background: color-mix(in srgb, var(--accent) 30%, var(--surface));

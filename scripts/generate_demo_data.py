@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from activity import apply_levels, fmt_hours, summarize  # noqa: E402
+from activity import raw_day, summarize  # noqa: E402
 OUT = ROOT / "data" / "activity.json"
 
 END = date(2026, 12, 5)  # today
@@ -66,7 +66,6 @@ def main():
     days = []
     for offset in range(DAYS - 1, -1, -1):
         d = END - timedelta(days=offset)
-        weekday = d.strftime("%a")
         weekend = d.weekday() >= 5
 
         # ~8% off days (travel, exams, rest) — keep the latest day active
@@ -90,7 +89,7 @@ def main():
             shares = sorted((random.uniform(0.4, 1.0) for _ in tool_names), reverse=True)
             total_share = sum(shares)
             tools = [
-                {"name": name, "label": fmt_hours(hours * share / total_share * random.uniform(0.75, 1.0))}
+                {"name": name, "seconds": hours * share / total_share * random.uniform(0.75, 1.0) * 3600}
                 for name, share in zip(tool_names, shares)
             ]
 
@@ -100,45 +99,25 @@ def main():
                 lang_shares = sorted((random.uniform(0.4, 1.0) for _ in lang_names), reverse=True)
                 total_lang = sum(lang_shares)
                 languages = [
-                    {"name": name, "label": fmt_hours(coding * share / total_lang)}
+                    {"name": name, "lines": int(lines * share / total_lang)}
                     for name, share in zip(lang_names, lang_shares)
                 ]
             else:
                 languages = []
 
-        # intensity level is filled in by apply_levels() after the loop,
-        # from tracked hours — never from keys/lines.
-        days.append(
-            {
-                "date": d.isoformat(),
-                "weekday": weekday,
-                "long_date": "",
-                "hours": hours,
-                "hours_label": f"{hours:.1f}h",
-                "coding_hours": coding,
-                "keys_pressed": keys,
-                "lines": lines,
-                "tools": tools,
-                "languages": languages,
-            }
-        )
+        # Raw measurements only; labels/levels/summary are derived at load.
+        days.append(raw_day(
+            d, hours=hours, coding_hours=coding, keys_pressed=keys, lines=lines,
+            tools=tools, languages=languages,
+        ))
 
-    days = apply_levels(days)
-
-    # long_date formatting is platform dependent with %-d; rebuild portably
-    for day in days:
-        y, m, dd = day["date"].split("-")
-        d = date(int(y), int(m), int(dd))
-        day["long_date"] = f"{d.strftime('%B')} {d.day}, {d.year}"
-
-    summary = summarize(days)
+    summary = summarize(days)  # for the printout only; not stored
 
     payload = {
         "generated": END.isoformat(),
         "source": "demo",
         "demo": True,
         "note": "Demo data generated for design preview. Replace with a real tracker export.",
-        "summary": summary,
         "days": days,
     }
 

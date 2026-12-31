@@ -19,7 +19,7 @@
       </p>
     </div>
     {% if is_demo %}
-    <span class="chip chip-amber">Demo data</span>
+    <span class="chip chip-warn">Demo data</span>
     {% elif can_sync %}
     <div class="activity-actions">
       <span class="chip chip-accent"><span class="chip-dot" aria-hidden="true"></span>Live · ActivityWatch + git</span>
@@ -273,7 +273,7 @@
             <div class="oc-top">
               <span class="mono muted">{{ e.kind }}</span>
               <span
-                class="chip {{ 'chip-accent' if e.status == 'Building' else ('chip-amber' if e.status in ['Exploring', 'Planned'] else 'chip-blue') }}">{{
+                class="chip {{ e.status_class }}">{{
                 e.status }}</span>
             </div>
             <h3 class="oc-title">{{ e.title }}</h3>
