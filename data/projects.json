@@ -2,7 +2,7 @@
   "featured": [
     "scam-simulator",
     "wifi-chat",
-    "metrolist",
+    "limeonic",
     "reddit-finder",
     "qwen4-fable-opencode",
     "ai-creator-agent"
@@ -49,23 +49,23 @@
       "highlight": "Offline-first messaging concept for places without reliable connectivity."
     },
     {
-      "slug": "metrolist",
-      "title": "Metrolist \u2014 UI Redesign",
-      "status": "In progress",
+      "slug": "limeonic",
+      "title": "Limeonic \u2014 Lime-themed Music Client",
+      "status": "Completed",
       "year": "2026",
-      "summary": "A customized fork of the open-source Metrolist music app, redesigned with a Spotify-inspired interface while keeping its backend intact.",
-      "desc": "The goal is a full visual overhaul \u2014 a consistent design system, custom UI components, and an Obsidian & Emerald theme \u2014 without touching playback, the database, or the existing APIs. Stage 2A theme tokens are done; the redesign continues component by component.",
+      "summary": "A lime-themed Android YouTube Music client forked from Metrolist (GPLv3), with its own identity, package and signing key.",
+      "desc": "Forked from the open-source Metrolist music app and rebranded with a lime identity, its own package name and signing key. The redesign keeps the playback backend intact while giving the app a distinct look and feel.",
       "stack": [
         "Android",
         "Kotlin",
         "Design systems"
       ],
       "links": {
-        "repo": "https://github.com/taruntripuragiri/Metrolist",
+        "repo": "https://github.com/taruntripuragiri/Limeonic",
         "live": null
       },
-      "thumb": "projects/metrolist.svg",
-      "badge": "Open source fork",
+      "thumb": "projects/limeonic.svg",
+      "badge": "Completed",
       "highlight": "Preserves upstream functionality while rebuilding the interface from the ground up."
     },
     {
@@ -219,8 +219,8 @@
       "desc": "Reverse-engineering editing styles and turning them into reusable workflows."
     },
     {
-      "title": "Music recommendations for Metrolist",
-      "desc": "Research into recommendation approaches for the Metrolist fork."
+      "title": "Music recommendations for Limeonic",
+      "desc": "Research into recommendation approaches for the Limeonic fork."
     }
   ]
 }

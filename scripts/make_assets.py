@@ -15,6 +15,7 @@ if str(_SCRIPTS) not in sys.path:
 from palette import (  # noqa: E402
     BLUE,
     BLUE_SOFT,
+    LIME,
     GREEN,
     GREEN_SOFT,
     INK,
@@ -103,20 +104,20 @@ def build_assets() -> dict[Path, str]:
 """
     )
 
-    # ---------------------------------------------------------------- metrolist
-    metrolist = frame(
+    # ---------------------------------------------------------------- limeonic
+    limeonic = frame(
         f"""
-  {label("METROLIST FORK", 56, 64, 12, GREEN)}
-  <text x="56" y="108" font-family="Georgia, serif" font-size="36" fill="{INK}">Obsidian</text>
-  <text x="56" y="146" font-family="Georgia, serif" font-size="36" font-style="italic" fill="{INK}">&amp; Emerald.</text>
-  {label("UI REDESIGN IN PROGRESS", 56, 196, 10)}
-  {card(330, 56, 250, 300, "#0E1116", 22)}
-  <rect x="346" y="72" width="218" height="118" rx="14" fill="{GREEN}" opacity=".85"/>
-  <circle cx="455" cy="131" r="30" fill="#0E1116" opacity=".35"/>
+  {label("LIMEONIC FORK", 56, 64, 12, LIME)}
+  <text x="56" y="108" font-family="Georgia, serif" font-size="36" fill="{INK}">Lime</text>
+  <text x="56" y="146" font-family="Georgia, serif" font-size="36" font-style="italic" fill="{INK}">&amp; Fresh.</text>
+  {label("LIME IDENTITY · OWN SIGNING KEY", 56, 196, 10)}
+  {card(330, 56, 250, 300, "#0F1A0A", 22)}
+  <rect x="346" y="72" width="218" height="118" rx="14" fill="{LIME}" opacity=".85"/>
+  <circle cx="455" cy="131" r="30" fill="#0F1A0A" opacity=".35"/>
   <path d="M449 118l20 13-20 13z" fill="#fff"/>
   <rect x="346" y="206" width="140" height="9" rx="4.5" fill="#FFFFFF" opacity=".85"/>
   <rect x="346" y="224" width="90" height="7" rx="3.5" fill="#FFFFFF" opacity=".4"/>
-  <g fill="{GREEN}">
+  <g fill="{LIME}">
     <rect x="346" y="262" width="8" height="26" rx="3"/>
     <rect x="360" y="252" width="8" height="36" rx="3"/>
     <rect x="374" y="266" width="8" height="22" rx="3"/>
@@ -124,7 +125,7 @@ def build_assets() -> dict[Path, str]:
     <rect x="402" y="258" width="8" height="30" rx="3"/>
   </g>
   <rect x="346" y="308" width="218" height="6" rx="3" fill="#FFFFFF" opacity=".2"/>
-  <rect x="346" y="308" width="132" height="6" rx="3" fill="{GREEN}"/>
+  <rect x="346" y="308" width="132" height="6" rx="3" fill="{LIME}"/>
   {label("STAGE 2A · THEME TOKENS", 56, 356, 11, INK)}
 """
     )
@@ -287,7 +288,7 @@ def build_assets() -> dict[Path, str]:
     files = {
         PROJ / "scam.svg": scam,
         PROJ / "wifi.svg": wifi,
-        PROJ / "metrolist.svg": metrolist,
+        PROJ / "limeonic.svg": limeonic,
         PROJ / "reddit.svg": reddit,
         PROJ / "n8n.svg": n8n,
         PROJ / "olive.svg": olive,
