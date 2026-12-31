@@ -28,6 +28,27 @@
     "Open-source software",
     "Android development"
   ],
+  "currently": [
+    "Learning dynamic programming",
+    "Local LLM command assistant"
+  ],
+  "terminal_projects": [
+    {
+      "left": "scam-simulator/",
+      "right": "wifi-chat/",
+      "gap": 1
+    },
+    {
+      "left": "metrolist/",
+      "right": "reddit-finder/",
+      "gap": 5
+    },
+    {
+      "left": "qwen4-fable/",
+      "right": "olive-oak/",
+      "gap": 2
+    }
+  ],
   "links": {
     "github": "https://github.com/taruntripuragiri",
     "discord": "https://discord.com/users/1416301358042054737",
@@ -179,7 +200,13 @@
     {
       "title": "3rd Place — MVGR Genz Pulse Hackathon",
       "year": "2025",
-      "detail": "Team leader of a four-member team. Built the Real-Time Scam Simulator. Conducted in collaboration with HackerRank."
+      "detail": "Team leader of a four-member team. Built the Real-Time Scam Simulator. Conducted in collaboration with HackerRank.",
+      "chips": [
+        "Team lead",
+        "4 members",
+        "HackerRank",
+        "MVGR"
+      ]
     }
   ],
   "learning": [

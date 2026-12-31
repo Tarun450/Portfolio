@@ -141,8 +141,8 @@ document.addEventListener("DOMContentLoaded", function () {
       selectForTap(cell);
       return;
     }
-    if (cell.classList.contains("has-detail") && window.openDayModal) {
-      window.openDayModal(cell.dataset.date);
+    if (cell.classList.contains("has-detail")) {
+      document.dispatchEvent(new CustomEvent("activity:open-day", { detail: { date: cell.dataset.date } }));
     }
   });
 

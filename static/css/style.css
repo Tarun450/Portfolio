@@ -1,7 +1,7 @@
 /* ============================================================
-   TASTE PREVIEW — "Field dossier / redline" direction
+   Portfolio stylesheet — "Field dossier / redline" direction
    Tokens first, then shell, then components.
-   Nothing here is wired into the Flask app yet.
+   Loaded by templates/base.html (activity.css adds the activity page).
    ============================================================ */
 
 :root {

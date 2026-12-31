@@ -9,14 +9,15 @@ Run:  python scripts/generate_demo_data.py
 
 import json
 import random
+import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-from levels import apply_levels
-
-random.seed(42)
-
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from activity import apply_levels, fmt_hours, summarize  # noqa: E402
 OUT = ROOT / "data" / "activity.json"
 
 END = date(2026, 12, 5)  # today
@@ -60,13 +61,8 @@ def weighted_pick(pairs, k):
     return picked
 
 
-def label(hours):
-    if hours >= 1:
-        return f"{hours:.1f}h"
-    return f"{int(hours * 60)}m"
-
-
 def main():
+    random.seed(42)
     days = []
     for offset in range(DAYS - 1, -1, -1):
         d = END - timedelta(days=offset)
@@ -94,7 +90,7 @@ def main():
             shares = sorted((random.uniform(0.4, 1.0) for _ in tool_names), reverse=True)
             total_share = sum(shares)
             tools = [
-                {"name": name, "label": label(hours * share / total_share * random.uniform(0.75, 1.0))}
+                {"name": name, "label": fmt_hours(hours * share / total_share * random.uniform(0.75, 1.0))}
                 for name, share in zip(tool_names, shares)
             ]
 
@@ -104,7 +100,7 @@ def main():
                 lang_shares = sorted((random.uniform(0.4, 1.0) for _ in lang_names), reverse=True)
                 total_lang = sum(lang_shares)
                 languages = [
-                    {"name": name, "label": label(coding * share / total_lang)}
+                    {"name": name, "label": fmt_hours(coding * share / total_lang)}
                     for name, share in zip(lang_names, lang_shares)
                 ]
             else:
@@ -127,7 +123,7 @@ def main():
             }
         )
 
-    apply_levels(days)
+    days = apply_levels(days)
 
     # long_date formatting is platform dependent with %-d; rebuild portably
     for day in days:
@@ -135,17 +131,7 @@ def main():
         d = date(int(y), int(m), int(dd))
         day["long_date"] = f"{d.strftime('%B')} {d.day}, {d.year}"
 
-    last30 = days[-30:]
-    summary = {
-        "days": len(days),
-        "window_days": 30,
-        "hours": round(sum(d["hours"] for d in last30), 1),
-        "coding_hours": round(sum(d["coding_hours"] for d in last30), 1),
-        "keys_pressed": sum(d["keys_pressed"] for d in last30),
-        "lines": sum(d["lines"] for d in last30),
-        "active_days": sum(1 for d in last30 if d["hours"] > 0),
-        "best_day": max(last30, key=lambda d: d["hours"])["date"],
-    }
+    summary = summarize(days)
 
     payload = {
         "generated": END.isoformat(),

@@ -2,6 +2,8 @@
 (function () {
   var els = document.querySelectorAll("[data-visitor-count]");
   if (!els.length) return;
+  // Static preview (preview/build.py) has no /api/visit endpoint; keep the dash.
+  if (document.documentElement.hasAttribute("data-preview")) return;
 
   var KEY = "tt_visited";
   var storageOk = true;

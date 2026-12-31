@@ -117,15 +117,22 @@
     }
     var canvas = document.getElementById("activityChart");
     if (!canvas || typeof Chart === "undefined") return;
-    if (typeof initialDaysData === "undefined" || !initialDaysData.length) return;
 
-    // The day objects are already inlined for the heatmap and modal; reuse them.
+    // Day data ships in the page as a JSON block (see activity.html);
+    // the chart and modal each parse it directly — no shared global.
+    var daysData = [];
+    try {
+      var daysEl = document.getElementById("activity-days-data");
+      daysData = daysEl ? JSON.parse(daysEl.textContent || "[]") : [];
+    } catch (e) { daysData = []; }
+    if (!daysData.length) return;
+
     all = {
-      dates: initialDaysData.map(function (d) { return d.date; }),
-      keys: initialDaysData.map(function (d) { return d.keys_pressed; }),
-      lines: initialDaysData.map(function (d) { return d.lines; }),
-      hours: initialDaysData.map(function (d) { return d.hours; }),
-      coding: initialDaysData.map(function (d) { return d.coding_hours; })
+      dates: daysData.map(function (d) { return d.date; }),
+      keys: daysData.map(function (d) { return d.keys_pressed; }),
+      lines: daysData.map(function (d) { return d.lines; }),
+      hours: daysData.map(function (d) { return d.hours; }),
+      coding: daysData.map(function (d) { return d.coding_hours; })
     };
 
     var idx = slice(range);

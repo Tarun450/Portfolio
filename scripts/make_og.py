@@ -6,20 +6,21 @@ static/img/og-cover.svg with system fonts and writes a PNG next to it.
 Run:  python scripts/make_og.py
 """
 
+import sys
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
+_SCRIPTS = Path(__file__).resolve().parent
+if str(_SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(_SCRIPTS))
+
+from palette import GREEN, INK, LINE, MUTED, PAPER  # noqa: E402
+
 OUT = ROOT / "static" / "img" / "og-cover.png"
 
 W, H = 1200, 630
-PAPER = "#F6F3EC"
-GRID = "#DCD6C9"
-INK = "#17171B"
-MUTED = "#8A867D"
-ACCENT = "#0E7C5A"
-HALO = "#D8EEE4"
 
 FONTS = Path("C:/Windows/Fonts")
 GEORGIA = FONTS / "georgia.ttf"
@@ -43,11 +44,11 @@ def main():
 
     # graph-paper grid
     for y in range(105, H, 105):
-        draw.line([(0, y), (W, y)], fill=GRID, width=1)
+        draw.line([(0, y), (W, y)], fill=LINE, width=1)
     for x in range(100, W, 200):
-        draw.line([(x, 0), (x, H)], fill=GRID, width=1)
+        draw.line([(x, 0), (x, H)], fill=LINE, width=1)
 
-    # soft accent halo (drawn as a translucent overlay for the same tint)
+    # soft accent halo: GREEN_SOFT (#D8EEE4 = 216, 238, 228) as a translucent overlay
     halo = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(halo).ellipse([910, 20, 1150, 260], fill=(216, 238, 228, 180))
     img = Image.alpha_composite(img.convert("RGBA"), halo).convert("RGB")
@@ -59,7 +60,7 @@ def main():
     sans = ImageFont.truetype(str(SEGOE), 25)
     mono_small = ImageFont.truetype(str(CONSOLAS), 17)
 
-    draw_spaced(draw, (90, 124), "PORTFOLIO — 2026", mono, ACCENT, 3.5)
+    draw_spaced(draw, (90, 124), "PORTFOLIO — 2026", mono, GREEN, 3.5)
     draw.text((84, 190), "Tarun", font=display, fill=INK)
     draw.text((84, 284), "Tripuragiri", font=display_italic, fill=INK)
     draw.text((88, 446), "Developer · CS student · AI tooling & automation", font=sans, fill=MUTED)

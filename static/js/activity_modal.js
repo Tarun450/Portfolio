@@ -1,4 +1,6 @@
-/* Day modal: builds an index-card style summary from initialDaysData. */
+/* Day modal: builds an index-card style summary from the page's JSON data
+   block (#activity-days-data). Opens via [data-open-day] clicks and the
+   "activity:open-day" CustomEvent dispatched by the heatmap. */
 document.addEventListener("DOMContentLoaded", function () {
   var modal = document.getElementById("toolModal");
   if (!modal) return;
@@ -6,7 +8,11 @@ document.addEventListener("DOMContentLoaded", function () {
   var card = modal.querySelector(".tool-modal-card");
   var body = modal.querySelector(".tool-modal-body");
   var closeBtn = modal.querySelector(".tool-modal-close");
-  var days = typeof initialDaysData !== "undefined" && initialDaysData ? initialDaysData : [];
+  var days = [];
+  try {
+    var daysEl = document.getElementById("activity-days-data");
+    days = daysEl ? JSON.parse(daysEl.textContent || "[]") : [];
+  } catch (e) { days = []; }
   var daysByDate = new Map(days.map(function (day) { return [day.date, day]; }));
   var returnFocus = null;
 
@@ -98,5 +104,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (e.key === "Escape") close();
   });
 
-  window.openDayModal = open;
+  document.addEventListener("activity:open-day", function (e) {
+    if (e.detail && e.detail.date) open(e.detail.date);
+  });
 });

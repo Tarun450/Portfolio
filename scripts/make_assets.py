@@ -4,23 +4,29 @@ Run: python scripts/make_assets.py
 Creates project thumbnails, an avatar, and an OG cover under static/img/.
 """
 
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+_SCRIPTS = Path(__file__).resolve().parent
+if str(_SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(_SCRIPTS))
+
+from palette import (  # noqa: E402
+    BLUE,
+    BLUE_SOFT,
+    GREEN,
+    GREEN_SOFT,
+    INK,
+    LINE,
+    MUTED,
+    PAPER,
+    RED,
+    RED_SOFT,
+)
+
 IMG = ROOT / "static" / "img"
 PROJ = IMG / "projects"
-PROJ.mkdir(parents=True, exist_ok=True)
-
-PAPER = "#F6F3EC"
-INK = "#17171B"
-MUTED = "#8A867D"
-LINE = "#DCD6C9"
-GREEN = "#0E7C5A"
-GREEN_SOFT = "#D8EEE4"
-RED = "#C2410C"
-RED_SOFT = "#FBE7DC"
-BLUE = "#1D4ED8"
-BLUE_SOFT = "#DDE7FB"
 
 W, H = 640, 400
 
@@ -50,9 +56,10 @@ def card(x: int, y: int, w: int, h: int, fill: str = "#FFFFFF", r: int = 18) -> 
     )
 
 
-# ---------------------------------------------------------------- scam simulator
-scam = frame(
-    f"""
+def build_assets() -> dict[Path, str]:
+    # ---------------------------------------------------------------- scam simulator
+    scam = frame(
+        f"""
   {card(380, 46, 176, 312, "#FFFFFF", 26)}
   <rect x="396" y="62" width="144" height="280" rx="16" fill="#FAF8F3"/>
   <rect x="444" y="70" width="48" height="7" rx="3.5" fill="{INK}" opacity=".18"/>
@@ -73,11 +80,11 @@ scam = frame(
   <rect x="56" y="210" width="96" height="8" rx="4" fill="{RED}"/>
   {label("3RD PLACE · GENZ PULSE 2025", 56, 356, 11, INK)}
 """
-)
+    )
 
-# ---------------------------------------------------------------- wifi chat
-wifi = frame(
-    f"""
+    # ---------------------------------------------------------------- wifi chat
+    wifi = frame(
+        f"""
   {label("WI-FI DIRECT", 56, 64, 12, GREEN)}
   <text x="56" y="108" font-family="Georgia, serif" font-size="36" fill="{INK}">Chat without</text>
   <text x="56" y="146" font-family="Georgia, serif" font-size="36" font-style="italic" fill="{INK}">the internet.</text>
@@ -94,11 +101,11 @@ wifi = frame(
   <text x="352" y="290" font-family="ui-sans-serif, system-ui" font-size="16" fill="{INK}">Nearby devices only.</text>
   {label("ANDROID · JAVA · OFFLINE", 56, 356, 11, INK)}
 """
-)
+    )
 
-# ---------------------------------------------------------------- metrolist
-metrolist = frame(
-    f"""
+    # ---------------------------------------------------------------- metrolist
+    metrolist = frame(
+        f"""
   {label("METROLIST FORK", 56, 64, 12, GREEN)}
   <text x="56" y="108" font-family="Georgia, serif" font-size="36" fill="{INK}">Obsidian</text>
   <text x="56" y="146" font-family="Georgia, serif" font-size="36" font-style="italic" fill="{INK}">&amp; Emerald.</text>
@@ -120,11 +127,11 @@ metrolist = frame(
   <rect x="346" y="308" width="132" height="6" rx="3" fill="{GREEN}"/>
   {label("STAGE 2A · THEME TOKENS", 56, 356, 11, INK)}
 """
-)
+    )
 
-# ---------------------------------------------------------------- reddit finder
-reddit = frame(
-    f"""
+    # ---------------------------------------------------------------- reddit finder
+    reddit = frame(
+        f"""
   {label("AUTOMATION", 56, 64, 12, GREEN)}
   <text x="56" y="108" font-family="Georgia, serif" font-size="36" fill="{INK}">Find</text>
   <text x="56" y="146" font-family="Georgia, serif" font-size="36" font-style="italic" fill="{INK}">opportunities.</text>
@@ -145,11 +152,11 @@ reddit = frame(
   {label("HUMAN REVIEW STAYS IN THE LOOP", 56, 300, 10)}
   {label("N8N · TELEGRAM · SHEETS", 56, 356, 11, INK)}
 """
-)
+    )
 
-# ---------------------------------------------------------------- n8n android
-n8n = frame(
-    f"""
+    # ---------------------------------------------------------------- n8n android
+    n8n = frame(
+        f"""
   {label("SELF-HOSTED", 56, 64, 12, GREEN)}
   <text x="56" y="108" font-family="Georgia, serif" font-size="36" fill="{INK}">n8n on</text>
   <text x="56" y="146" font-family="Georgia, serif" font-size="36" font-style="italic" fill="{INK}">Android.</text>
@@ -166,11 +173,11 @@ n8n = frame(
   <rect x="316" y="250" width="252" height="1" fill="#2A303A"/>
   {label("TERMUX · DEBIAN PROOT", 56, 356, 11, INK)}
 """
-)
+    )
 
-# ---------------------------------------------------------------- olive & oak
-olive = frame(
-    f"""
+    # ---------------------------------------------------------------- olive & oak
+    olive = frame(
+        f"""
   {card(56, 56, 250, 300, "#FFFFFF", 16)}
   {label("OLIVE &amp; OAK", 80, 96, 11, GREEN)}
   <text x="80" y="136" font-family="Georgia, serif" font-size="30" fill="{INK}">Menu</text>
@@ -186,11 +193,11 @@ olive = frame(
   {label("STATIC · GITHUB PAGES", 330, 300, 11, INK)}
   {label("FREELANCE DEMO", 330, 324, 10)}
 """
-)
+    )
 
-# ---------------------------------------------------------------- hermes
-hermes = frame(
-    f"""
+    # ---------------------------------------------------------------- hermes
+    hermes = frame(
+        f"""
   {label("AGENT SETUP", 56, 64, 12, GREEN)}
   <text x="56" y="108" font-family="Georgia, serif" font-size="36" fill="{INK}">Hermes</text>
   <text x="56" y="146" font-family="Georgia, serif" font-size="36" font-style="italic" fill="{INK}">on a phone.</text>
@@ -204,11 +211,11 @@ hermes = frame(
   <g fill="{GREEN}"><circle cx="440" cy="112" r="5"/><circle cx="440" cy="248" r="5"/><circle cx="372" cy="180" r="5"/><circle cx="508" cy="180" r="5"/></g>
   {label("TERMUX · CLOUDFLARE WORKERS AI", 56, 356, 11, INK)}
 """
-)
+    )
 
-# ---------------------------------------------------------------- ai creator agent
-ai_creator = frame(
-    f"""
+    # ---------------------------------------------------------------- ai creator agent
+    ai_creator = frame(
+        f"""
   {label("EDITORIAL PIPELINE", 56, 64, 12, GREEN)}
   <text x="56" y="112" font-family="Georgia, serif" font-size="34" fill="{INK}">One post,</text>
   <text x="56" y="148" font-family="Georgia, serif" font-size="34" font-style="italic" fill="{INK}">or nothing.</text>
@@ -246,10 +253,10 @@ ai_creator = frame(
   <rect x="366" y="316" width="154" height="5" rx="2.5" fill="{GREEN}"/>
   {label("N8N · LLM · X API", 56, 356, 11, INK)}
 """
-)
+    )
 
-# ---------------------------------------------------------------- avatar
-avatar = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Tarun Tripuragiri monogram">
+    # ---------------------------------------------------------------- avatar
+    avatar = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Tarun Tripuragiri monogram">
   <defs>
     <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0E7C5A"/>
@@ -262,8 +269,8 @@ avatar = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role=
   <circle cx="150" cy="150" r="7" fill="{GREEN}"/>
 </svg>"""
 
-# ---------------------------------------------------------------- og cover
-og = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img">
+    # ---------------------------------------------------------------- og cover
+    og = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img">
   <rect width="1200" height="630" fill="{PAPER}"/>
   <g stroke="{LINE}" stroke-width="1" opacity=".5">
     <path d="M0 105h1200M0 210h1200M0 315h1200M0 420h1200M0 525h1200"/>
@@ -277,19 +284,28 @@ og = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="im
   <text x="90" y="560" font-family="ui-monospace, Menlo, monospace" font-size="16" letter-spacing="2" fill="{INK}">github.com/Tarun450</text>
 </svg>"""
 
-files = {
-    PROJ / "scam.svg": scam,
-    PROJ / "wifi.svg": wifi,
-    PROJ / "metrolist.svg": metrolist,
-    PROJ / "reddit.svg": reddit,
-    PROJ / "n8n.svg": n8n,
-    PROJ / "olive.svg": olive,
-    PROJ / "hermes.svg": hermes,
-    PROJ / "ai-creator.svg": ai_creator,
-    IMG / "avatar.svg": avatar,
-    IMG / "og-cover.svg": og,
-}
+    files = {
+        PROJ / "scam.svg": scam,
+        PROJ / "wifi.svg": wifi,
+        PROJ / "metrolist.svg": metrolist,
+        PROJ / "reddit.svg": reddit,
+        PROJ / "n8n.svg": n8n,
+        PROJ / "olive.svg": olive,
+        PROJ / "hermes.svg": hermes,
+        PROJ / "ai-creator.svg": ai_creator,
+        IMG / "avatar.svg": avatar,
+        IMG / "og-cover.svg": og,
+    }
 
-for path, content in files.items():
-    path.write_text(content, encoding="utf-8")
-    print("wrote", path.relative_to(ROOT))
+    return files
+
+
+def main() -> None:
+    PROJ.mkdir(parents=True, exist_ok=True)
+    for path, content in build_assets().items():
+        path.write_text(content, encoding="utf-8")
+        print("wrote", path.relative_to(ROOT))
+
+
+if __name__ == "__main__":
+    main()

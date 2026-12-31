@@ -41,9 +41,11 @@ from collections import defaultdict
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
-from levels import apply_levels
-
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from activity import apply_levels, fmt_hours, fmt_minutes, summarize  # noqa: E402
 DATA = ROOT / "data"
 OUT = DATA / "activity.json"
 CONFIG = DATA / "tracker.json"
@@ -196,19 +198,6 @@ def clip(events: list[tuple], active: list[tuple[float, float]] | None) -> list[
     return out
 
 
-def fmt_minutes(seconds: float) -> str:
-    minutes = int(round(seconds / 60))
-    if minutes < 60:
-        return f"{minutes}m"
-    return f"{minutes / 60:.1f}h"
-
-
-def fmt_hours(hours: float) -> str:
-    if hours >= 1:
-        return f"{hours:.1f}h"
-    return f"{int(round(hours * 60))}m"
-
-
 def normalise_app(raw: str, aliases: dict[str, str]) -> str:
     key = (raw or "").strip()
     if not key:
@@ -226,25 +215,26 @@ def normalise_app(raw: str, aliases: dict[str, str]) -> str:
 
 # ---------------------------------------------------------------- activitywatch
 
-def aw_buckets(base: str) -> dict:
-    return fetch_json(f"{base}/api/0/buckets/")
+def aw_buckets(base: str, fetch=fetch_json) -> dict:
+    return fetch(f"{base}/api/0/buckets/")
 
 
-def aw_events(base: str, bucket_id: str, start: datetime, end: datetime) -> list[dict]:
+def aw_events(base: str, bucket_id: str, start: datetime, end: datetime, fetch=fetch_json) -> list[dict]:
     query = urllib.parse.urlencode({
         "start": start.isoformat(),
         "end": end.isoformat(),
         "limit": -1,
     })
     bucket = urllib.parse.quote(bucket_id, safe="")
-    return fetch_json(f"{base}/api/0/buckets/{bucket}/events?{query}")
+    return fetch(f"{base}/api/0/buckets/{bucket}/events?{query}")
 
 
 def collect_activitywatch(base: str, start: datetime, end: datetime, tz,
                           coding_apps: set[str], aliases: dict[str, str],
                           tool_filter: set[str] | None = None,
-                          title_rules: dict[str, str] | None = None):
-    buckets = aw_buckets(base)
+                          title_rules: dict[str, str] | None = None,
+                          fetch=fetch_json):
+    buckets = aw_buckets(base, fetch)
 
     window_buckets = [b for b in buckets.values() if b.get("type") == "currentwindow"]
     afk_buckets = [b for b in buckets.values() if b.get("type") == "afkstatus"]
@@ -256,7 +246,7 @@ def collect_activitywatch(base: str, start: datetime, end: datetime, tz,
     # --- window events (app + title)
     windows: list[tuple[float, float, str, str]] = []
     for bucket in window_buckets:
-        for event in aw_events(base, bucket["id"], start, end):
+        for event in aw_events(base, bucket["id"], start, end, fetch):
             try:
                 event_start = parse_ts(event["timestamp"])
                 duration = float(event.get("duration") or 0)
@@ -275,7 +265,7 @@ def collect_activitywatch(base: str, start: datetime, end: datetime, tz,
     active: list[tuple[float, float]] | None = None
     afk_raw: list[tuple[float, float]] = []
     for bucket in afk_buckets:
-        for event in aw_events(base, bucket["id"], start, end):
+        for event in aw_events(base, bucket["id"], start, end, fetch):
             if (event.get("data") or {}).get("status") != "not-afk":
                 continue
             try:
@@ -291,7 +281,7 @@ def collect_activitywatch(base: str, start: datetime, end: datetime, tz,
     # --- keystrokes
     keys_by_day: dict[date, int] = defaultdict(int)
     for bucket in input_buckets:
-        for event in aw_events(base, bucket["id"], start, end):
+        for event in aw_events(base, bucket["id"], start, end, fetch):
             data = event.get("data") or {}
             presses = data.get("presses", data.get("keystrokes", 0))
             try:
@@ -391,24 +381,28 @@ def language_for(path: str) -> str | None:
     return LANGUAGE_BY_EXT.get(Path(name).suffix.lower())
 
 
-def detect_authors(repos: list[Path]) -> list[str]:
+def _run_git(args: list[str], timeout: int | None = None):
+    """Default git Adapter runner; tests inject a fake with the same shape."""
+    return subprocess.run(
+        args,
+        capture_output=True, text=True, encoding="utf-8", errors="replace",
+        timeout=timeout,
+    )
+
+
+def detect_authors(repos: list[Path], run=None) -> list[str]:
     """Emails that count as you, so cloned repos don't inflate your line count."""
+    run = run or _run_git
     authors: list[str] = []
     try:
-        result = subprocess.run(
-            ["git", "config", "--global", "user.email"],
-            capture_output=True, text=True, encoding="utf-8", errors="replace",
-        )
+        result = run(["git", "config", "--global", "user.email"])
         if result.returncode == 0 and result.stdout.strip():
             authors.append(result.stdout.strip())
     except OSError:
         pass
     for repo in repos:
         try:
-            result = subprocess.run(
-                ["git", "-C", str(repo), "config", "user.email"],
-                capture_output=True, text=True, encoding="utf-8", errors="replace",
-            )
+            result = run(["git", "-C", str(repo), "config", "user.email"])
             if result.returncode == 0 and result.stdout.strip():
                 authors.append(result.stdout.strip())
         except OSError:
@@ -416,7 +410,7 @@ def detect_authors(repos: list[Path]) -> list[str]:
     return list(dict.fromkeys(authors))
 
 
-def git_activity(repos: list[Path], start: date, end: date, tz, authors: list[str]):
+def git_activity(repos: list[Path], start: date, end: date, tz, authors: list[str], run=None):
     """Return (lines_by_day, lines_by_day_and_language)."""
     lines_by_day: dict[date, int] = defaultdict(int)
     lang_by_day: dict[date, dict[str, int]] = defaultdict(lambda: defaultdict(int))
@@ -431,14 +425,13 @@ def git_activity(repos: list[Path], start: date, end: date, tz, authors: list[st
             skipped.append(str(repo))
             continue
         try:
-            result = subprocess.run(
+            result = (run or _run_git)(
                 [
                     "git", "-C", str(repo), "log",
                     f"--since={since}", f"--until={until}",
                     *author_args,
                     "--numstat", "--pretty=format:\x01%aI",
                 ],
-                capture_output=True, text=True, encoding="utf-8", errors="replace",
                 timeout=120,
             )
         except (OSError, subprocess.SubprocessError) as exc:
@@ -477,31 +470,9 @@ def git_activity(repos: list[Path], start: date, end: date, tz, authors: list[st
 
 # ---------------------------------------------------------------- build
 
-def build_payload(days: int, aw_url: str, repos: list[Path], tz,
-                  coding_apps: set[str], aliases: dict[str, str],
-                  authors: list[str],
-                  tool_filter: set[str] | None = None,
-                  title_rules: dict[str, str] | None = None) -> dict:
-    end_day = date.today()
-    start_day = end_day - timedelta(days=days - 1)
-    start_dt = datetime.combine(start_day, time.min, tz)
-    end_dt = datetime.combine(end_day + timedelta(days=1), time.min, tz)
-
-    aw = collect_activitywatch(
-        aw_url,
-        start_dt.astimezone(tz),
-        end_dt.astimezone(tz),
-        tz, coding_apps, aliases, tool_filter, title_rules,
-    )
-    git_lines, git_langs, skipped = git_activity(repos, start_day, end_day, tz, authors)
-
-    if aw["window_count"] == 0 and not git_lines and not aw["keys_by_day"]:
-        return {
-            "empty": True,
-            "reason": "ActivityWatch returned no window events and git found no commits.",
-            "skipped_repos": skipped,
-        }
-
+def build_entries(aw: dict, git_lines: dict, git_langs: dict,
+                  start_day: date, end_day: date) -> list[dict]:
+    """Pure: collected AW/git data -> per-day entries with levels applied."""
     entries = []
     day = start_day
     while day <= end_day:
@@ -538,21 +509,38 @@ def build_payload(days: int, aw_url: str, repos: list[Path], tz,
         })
         day += timedelta(days=1)
 
-    apply_levels(entries)
+    return apply_levels(entries)
 
-    last30 = entries[-30:]
-    summary = {
-        "days": len(entries),
-        "window_days": 30,
-        "hours": round(sum(d["hours"] for d in last30), 1),
-        "coding_hours": round(sum(d["coding_hours"] for d in last30), 1),
-        "keys_pressed": sum(d["keys_pressed"] for d in last30),
-        "lines": sum(d["lines"] for d in last30),
-        "active_days": sum(1 for d in last30 if d["hours"] > 0),
-        "best_day": max(last30, key=lambda d: d["hours"])["date"] if any(
-            d["hours"] > 0 for d in last30
-        ) else None,
-    }
+
+def build_payload(days: int, aw_url: str, repos: list[Path], tz,
+                  coding_apps: set[str], aliases: dict[str, str],
+                  authors: list[str],
+                  tool_filter: set[str] | None = None,
+                  title_rules: dict[str, str] | None = None,
+                  fetch=fetch_json, git_run=None) -> dict:
+    end_day = date.today()
+    start_day = end_day - timedelta(days=days - 1)
+    start_dt = datetime.combine(start_day, time.min, tz)
+    end_dt = datetime.combine(end_day + timedelta(days=1), time.min, tz)
+
+    aw = collect_activitywatch(
+        aw_url,
+        start_dt.astimezone(tz),
+        end_dt.astimezone(tz),
+        tz, coding_apps, aliases, tool_filter, title_rules,
+        fetch=fetch,
+    )
+    git_lines, git_langs, skipped = git_activity(repos, start_day, end_day, tz, authors, run=git_run)
+
+    if aw["window_count"] == 0 and not git_lines and not aw["keys_by_day"]:
+        return {
+            "empty": True,
+            "reason": "ActivityWatch returned no window events and git found no commits.",
+            "skipped_repos": skipped,
+        }
+
+    entries = build_entries(aw, git_lines, git_langs, start_day, end_day)
+    summary = summarize(entries)
 
     return {
         "empty": False,
@@ -655,10 +643,7 @@ def main() -> int:
             "source": "activitywatch+git",
             "demo": False,
             "note": "Live data synced from ActivityWatch and local git history.",
-            "summary": {
-                "days": args.days, "window_days": 30, "hours": 0, "coding_hours": 0,
-                "keys_pressed": 0, "lines": 0, "active_days": 0, "best_day": None,
-            },
+            "summary": {**summarize([]), "days": args.days},
             "days": [],
         }
 
