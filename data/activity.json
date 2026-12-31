@@ -1,19 +1,10 @@
 {
-  "generated": "2026-12-30",
-  "generated_at": "2026-12-30T23:38:09+05:30",
+  "generated": "2026-12-31",
+  "generated_at": "2026-12-31T22:02:08+05:30",
   "source": "activitywatch+git",
   "demo": false,
   "note": "Live data synced from ActivityWatch and local git history.",
   "days": [
-    {
-      "date": "2025-12-31",
-      "hours": 0.0,
-      "coding_hours": 0.0,
-      "keys_pressed": 0,
-      "lines": 0,
-      "tools": [],
-      "languages": []
-    },
     {
       "date": "2026-01-01",
       "hours": 0.0,
@@ -3105,7 +3096,7 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 2880.0
+          "seconds": 2866.0739999999996
         }
       ],
       "languages": [
@@ -3132,15 +3123,15 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 5760.0
+          "seconds": 5857.636999999997
         },
         {
           "name": "Antigravity",
-          "seconds": 2220.0
+          "seconds": 2213.739
         },
         {
           "name": "VS Code",
-          "seconds": 780.0
+          "seconds": 781.695
         }
       ],
       "languages": [
@@ -3163,15 +3154,15 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 2220.0
+          "seconds": 2195.9310000000005
         },
         {
           "name": "Antigravity",
-          "seconds": 840.0
+          "seconds": 842.6330000000002
         },
         {
           "name": "Unsloth AI Studio",
-          "seconds": 600.0
+          "seconds": 602.0090000000001
         }
       ],
       "languages": [
@@ -3198,19 +3189,19 @@
       "tools": [
         {
           "name": "Antigravity",
-          "seconds": 1920.0
+          "seconds": 1937.3470000000011
         },
         {
           "name": "Unsloth AI Studio",
-          "seconds": 960.0
+          "seconds": 955.1180000000002
         },
         {
           "name": "VS Code",
-          "seconds": 60.0
+          "seconds": 70.80600000000001
         },
         {
           "name": "OpenCode",
-          "seconds": 60.0
+          "seconds": 31.916999999999998
         }
       ],
       "languages": [
@@ -3233,19 +3224,19 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 5040.0
+          "seconds": 4897.248000000001
         },
         {
           "name": "Antigravity",
-          "seconds": 1980.0
+          "seconds": 1982.861
         },
         {
           "name": "VS Code",
-          "seconds": 60.0
+          "seconds": 59.974000000000004
         },
         {
           "name": "Unsloth AI Studio",
-          "seconds": 0.0
+          "seconds": 20.644
         }
       ],
       "languages": [
@@ -3268,7 +3259,7 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 1920.0
+          "seconds": 1949.8399999999997
         }
       ],
       "languages": [
@@ -3295,15 +3286,15 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 4320.0
+          "seconds": 4377.937
         },
         {
           "name": "Antigravity",
-          "seconds": 1800.0
+          "seconds": 1778.4399999999996
         },
         {
           "name": "Unsloth AI Studio",
-          "seconds": 540.0
+          "seconds": 550.8120000000001
         }
       ],
       "languages": [
@@ -3326,7 +3317,7 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 840.0
+          "seconds": 838.784
         }
       ],
       "languages": []
@@ -3340,15 +3331,15 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 6480.0
+          "seconds": 6502.890000000006
         },
         {
           "name": "Antigravity",
-          "seconds": 300.0
+          "seconds": 288.158
         },
         {
           "name": "Unsloth AI Studio",
-          "seconds": 60.0
+          "seconds": 54.532
         }
       ],
       "languages": [
@@ -3371,7 +3362,7 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 3960.0000000000005
+          "seconds": 3794.695000000002
         }
       ],
       "languages": [
@@ -3390,7 +3381,7 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 6120.0
+          "seconds": 6043.420999999994
         }
       ],
       "languages": [
@@ -3413,7 +3404,7 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 480.0
+          "seconds": 460.712
         }
       ],
       "languages": []
@@ -3427,7 +3418,7 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 1140.0
+          "seconds": 1111.0419999999995
         }
       ],
       "languages": []
@@ -3450,7 +3441,7 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 660.0
+          "seconds": 683.093
         }
       ],
       "languages": []
@@ -3464,15 +3455,15 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 5760.0
+          "seconds": 5680.520000000003
         },
         {
           "name": "Antigravity",
-          "seconds": 780.0
+          "seconds": 799.64
         },
         {
           "name": "Android Studio",
-          "seconds": 660.0
+          "seconds": 634.518
         }
       ],
       "languages": []
@@ -3486,11 +3477,11 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 3240.0
+          "seconds": 3212.999
         },
         {
           "name": "Unsloth AI Studio",
-          "seconds": 60.0
+          "seconds": 41.015
         }
       ],
       "languages": []
@@ -3504,11 +3495,11 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 4680.0
+          "seconds": 4721.899999999999
         },
         {
           "name": "Unsloth AI Studio",
-          "seconds": 840.0
+          "seconds": 860.919
         }
       ],
       "languages": []
@@ -3522,11 +3513,11 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 1380.0
+          "seconds": 1363.3529999999998
         },
         {
           "name": "Android Studio",
-          "seconds": 1020.0
+          "seconds": 1023.4430000000001
         }
       ],
       "languages": []
@@ -3540,7 +3531,7 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 4320.0
+          "seconds": 4477.445000000001
         }
       ],
       "languages": [
@@ -3567,15 +3558,15 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 9360.0
+          "seconds": 9415.655999999995
         },
         {
           "name": "Antigravity",
-          "seconds": 960.0
+          "seconds": 933.8100000000002
         },
         {
           "name": "Unsloth AI Studio",
-          "seconds": 240.0
+          "seconds": 255.118
         }
       ],
       "languages": [
@@ -3598,7 +3589,7 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 4680.0
+          "seconds": 4819.780000000001
         }
       ],
       "languages": []
@@ -3612,11 +3603,11 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 4680.0
+          "seconds": 4608.9270000000015
         },
         {
           "name": "Unsloth AI Studio",
-          "seconds": 900.0
+          "seconds": 892.6509999999997
         }
       ],
       "languages": []
@@ -3630,11 +3621,11 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 3180.0
+          "seconds": 3200.198000000001
         },
         {
           "name": "Android Studio",
-          "seconds": 600.0
+          "seconds": 609.5000000000001
         }
       ],
       "languages": []
@@ -3648,11 +3639,11 @@
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 5040.0
+          "seconds": 5002.777999999999
         },
         {
           "name": "Android Studio",
-          "seconds": 1080.0
+          "seconds": 1069.0669999999998
         }
       ],
       "languages": [
@@ -3664,20 +3655,55 @@
     },
     {
       "date": "2026-12-30",
-      "hours": 1.7,
+      "hours": 2.0,
       "coding_hours": 0.0,
-      "keys_pressed": 329,
-      "lines": 131,
+      "keys_pressed": 745,
+      "lines": 727,
       "tools": [
         {
           "name": "OpenCode",
-          "seconds": 4680.0
+          "seconds": 5351.329
+        },
+        {
+          "name": "Antigravity",
+          "seconds": 12.414
         }
       ],
       "languages": [
         {
+          "name": "HTML/CSS",
+          "lines": 549
+        },
+        {
           "name": "Kotlin",
-          "lines": 6
+          "lines": 10
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "hours": 3.1,
+      "coding_hours": 0.0,
+      "keys_pressed": 3274,
+      "lines": 7508,
+      "tools": [
+        {
+          "name": "OpenCode",
+          "seconds": 4776.225
+        }
+      ],
+      "languages": [
+        {
+          "name": "HTML/CSS",
+          "lines": 5365
+        },
+        {
+          "name": "Python",
+          "lines": 1388
+        },
+        {
+          "name": "JavaScript",
+          "lines": 29
         }
       ]
     }
